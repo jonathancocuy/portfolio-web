@@ -1,5 +1,5 @@
 import "./about-style.scss"
 
-export const about = () => {
+export const About = () => {
     return <h1>Page about</h1>
 }

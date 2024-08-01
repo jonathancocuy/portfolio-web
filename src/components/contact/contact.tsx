@@ -1,5 +1,5 @@
 import "./contact-style.scss"
 
-export const contact = () => {
+export const Contact = () => {
     return <h1>Page contact</h1>
 }
