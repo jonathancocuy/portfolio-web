@@ -1,7 +1,24 @@
-import { Navbar } from './layout/Navbar';
-import './App.css';
+import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import { Home } from "./components/home/home";
+import { About } from "./components/about/about";
+import { Projects } from "./components/projects/projects";
+import { Experience } from "./components/experience/experience";
+import { Contact } from "./components/contact/contact";
+import { Navbar } from "./layout/Navbar";
 
-function App() {
-  return <Navbar />
-}
+function App () {
+  return (
+    <Router>
+      <Navbar />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/projects" element={<Projects />} />
+        <Route path="/experience" element={<Experience />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+    </Router>
+  );
+};
+
 export default App;
