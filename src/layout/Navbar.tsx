@@ -2,9 +2,10 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 
 import data from "../translation/translate-es.json";
-import "./Navbar-style.scss";
+import "./navbar-style.scss";
 
 export const Navbar = () => { 
+  const text = data.header
   const location = useLocation();
   const [active, setActive] = useState("");
   
@@ -13,7 +14,6 @@ export const Navbar = () => {
     setActive(activeItem ? activeItem.content : "/");
   }, [location.pathname]);
   
-  const text = data.header
   const itemClick = (item: string) => setActive(item);
   const getNavLink = (content: string) => {
     if (content === "Inicio" || content === "Home") return "/";
