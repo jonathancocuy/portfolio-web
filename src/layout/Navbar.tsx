@@ -5,7 +5,7 @@ import data from "../translation/translate-es.json";
 import "./navbar-style.scss";
 
 export const Navbar = () => { 
-  const text = data.header
+  const header = data.header
   const location = useLocation();
   const [active, setActive] = useState("");
   
@@ -27,14 +27,14 @@ export const Navbar = () => {
   return (
     <div className="navbar_container">
       <ul className="navbar_list">
-        {text.map((item, index) => (
+        {header.map((text, index) => (
           <li className="list" key={index}>
             <Link
-              className={`navbar_option ${active === item.content ? "active" : ""}`}
-              to={getNavLink(item.content)}
-              onClick={() => itemClick(item.content)}
+              className={`navbar_option ${active === text.content ? "active" : ""}`}
+              to={getNavLink(text.content)}
+              onClick={() => itemClick(text.content)}
             >
-              {item.content.toUpperCase()}
+              {text.content.toUpperCase()}
             </Link>
           </li>
         ))}
