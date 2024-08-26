@@ -15,5 +15,13 @@
     {
       "content": "Contacto"
     }
+  ],
+  "home": [
+    {
+      "title": "Hola, 👋,"
+    },
+    {
+      "subtitle": "Soy un Desarrollador de Software"
+    }
   ]
 }
