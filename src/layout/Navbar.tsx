@@ -30,7 +30,7 @@ export const Navbar = () => {
         {header.map((text, index) => (
           <li className="list" key={index}>
             <Link
-              className={`navbar_option ${active === text.content ? "active" : ""}`}
+              className={`option ${active === text.content ? "active" : ""}`}
               to={getNavLink(text.content)}
               onClick={() => itemClick(text.content)}
             >

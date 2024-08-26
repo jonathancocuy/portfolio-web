@@ -1,4 +1,8 @@
 {
+  "urls": {
+    "github": "https://github.com/jonathanCocuy",
+    "linkedin": "https://www.linkedin.com/in/jonathan-cocuy-bbb952212/"
+  },
   "header": [
     {
       "content": "Inicio"
@@ -18,10 +22,9 @@
   ],
   "home": [
     {
-      "title": "Hola, 👋,"
-    },
-    {
-      "subtitle": "Soy un Desarrollador de Software"
+      "title": "Hola👋,",
+      "subtitle": "Soy Desarrollador de Software",
+      "paragraph": "Amante de todo lo que hago"
     }
   ]
 }

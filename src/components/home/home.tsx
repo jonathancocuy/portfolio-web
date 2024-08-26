@@ -1,30 +1,32 @@
-import data from "../../translation/translate-es.json";
+import React from "react";
 import GithubImg from "../../images/github.png";
 import LinkedInImg from "../../images/linkedin.png";
+import data from "../../translation/translate-es.json";
 import "./home-style.scss";
 
 export const Home = () => {
   const home = data.home;
-  const githubURL = "https://github.com/jonathanCocuy";
-  const linkedInURL = "https://www.linkedin.com/in/jonathan-cocuy-bbb952212/";
+  const URL = data.urls
   return (
-    <div className="container_home">
-      <section className="text">
-        {home.map((text, index) => (
-          <div className="">
-            <p key={index}>{text.title}</p>
-            <span key={index}>{text.subtitle}</span>
-            <p key={index}>{}</p>
-            <div>
-              <a href={githubURL}>
-                <img src={GithubImg} alt="Github Icon" className="" width={30}/>
-              </a>
-              <a href={linkedInURL}>
-                <img src={LinkedInImg} alt="LinkedIn Icon" className="" width={30}/>
-              </a>
-            </div>
-          </div>
-        ))}
+    <div className="home_container">
+      <section className="content_section">
+        <div className="texts_container">
+          {home.map((text, index) => (
+            <React.Fragment key={index}>
+              <p className="title">{text.title}</p>
+              <span className="subtitle">{text.subtitle}</span>
+              <p className="paragraph">{text.paragraph}</p>
+            </React.Fragment>
+          ))}
+        </div>
+        <div className="icons_container">
+          <a href={URL.github} className="url_icon" target="_blank" rel="noopener noreferrer">
+            <img src={GithubImg} alt="Github Icon" className="icon" width={30}/>
+          </a>
+          <a href={URL.linkedin} className="url_icon" target="_blank" rel="noopener noreferrer">
+            <img src={LinkedInImg} alt="LinkedIn Icon" className="ucon" width={30}/>
+          </a>
+        </div>
       </section>
       <aside className="three">
         <h1>This is the THREE container</h1>

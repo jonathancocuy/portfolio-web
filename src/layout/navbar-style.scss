@@ -1,42 +1,40 @@
-@import "../style/Colors.scss";
+@import "../style/styles.scss";
 
 .navbar_container {
   display: flex;
   justify-content: center;
   
   .navbar_list {
-      width: 80%;
-      height: 50px;
-      display: flex;
-      gap: 30px;
-      list-style: none;
-      align-items: center;
-      justify-content: center;
-      background: linear-gradient(to right, $purple, $dark_purple);
+    width: 100%;
+    height: 70px;
+    display: flex;
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, $purple, $dark_purple);
 
     .list {
       height: 100%;
       display: flex;
       align-items: center;
       justify-content: center;
-
-      .navbar_option {
+      
+      .option {
         width: 100%;
         height: 100%;
-        padding: 10px;
+        padding: 0 32px;
         color: $white;
         text-align: center;
         align-items: center;
         align-content: center;
         text-decoration: none;
-      }
-
-      .navbar_option:hover {
-        background: $purple;
-      }
       
-      .navbar_option.active {
-        background-color: $purple;
+        &:hover, &.active{
+          font-weight: 600;
+          background-color: $purple;
+          text-shadow: $shadow_text;
+          transition: background-color 0.3s ease-in-out;
+        }
       }
     }
   }
