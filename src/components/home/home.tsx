@@ -6,7 +6,7 @@ import "./home-style.scss";
 
 export const Home = () => {
   const home = data.home;
-  const URL = data.urls
+  const URL = data.urls;
   return (
     <div className="home_container">
       <section className="content_section">
@@ -21,10 +21,10 @@ export const Home = () => {
         </div>
         <div className="icons_container">
           <a href={URL.github} className="url_icon" target="_blank" rel="noopener noreferrer">
-            <img src={GithubImg} alt="Github Icon" className="icon" width={30}/>
+            <img src={GithubImg} alt="Github Icon" className="icon" />
           </a>
           <a href={URL.linkedin} className="url_icon" target="_blank" rel="noopener noreferrer">
-            <img src={LinkedInImg} alt="LinkedIn Icon" className="ucon" width={30}/>
+            <img src={LinkedInImg} alt="LinkedIn Icon" className="icon" />
           </a>
         </div>
       </section>

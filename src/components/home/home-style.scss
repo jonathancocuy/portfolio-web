@@ -34,9 +34,29 @@
     }
 
     .icons_container {
+      height: 50px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+
       .url_icon {
+        background: $white;
+        border-radius: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        &:hover {
+          background: $purple;
+          transition: background-color 0.3s ease-in-out;
+          border-radius: 100%;
+          transform: scale(1.1);
+        }
+
         .icon {
-          width: 30px;
+          width: 40px;
+          padding: 8px;
+          background: transparent;
         }
       }
     }
