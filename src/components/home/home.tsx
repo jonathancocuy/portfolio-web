@@ -1,6 +1,7 @@
 import React from "react";
-import GithubImg from "../../images/github.png";
-import LinkedInImg from "../../images/linkedin.png";
+import XImg from "../../images/x.webp"
+import GithubImg from "../../images/github.webp";
+import LinkedInImg from "../../images/linkedin.webp";
 import data from "../../translation/translate-es.json";
 import "./home-style.scss";
 
@@ -25,6 +26,9 @@ export const Home = () => {
           </a>
           <a href={URL.linkedin} className="url_icon" target="_blank" rel="noopener noreferrer">
             <img src={LinkedInImg} alt="LinkedIn Icon" className="icon" />
+          </a>
+          <a href={URL.x} className="url_icon" target="_blank" rel="noopener noreferrer">
+            <img src={XImg} alt="X Icon" className="x_icon" />
           </a>
         </div>
       </section>

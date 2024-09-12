@@ -1,18 +1,34 @@
 @import "../style/styles.scss";
 
 .navbar_container {
+  top: 0;
+  left: 0;
+  width: 100%;
+  position: fixed;
   display: flex;
   justify-content: center;
   
   .navbar_list {
     width: 100%;
     height: 70px;
-    display: flex;
     list-style: none;
-    align-items: center;
-    justify-content: center;
     background: linear-gradient(to right, $purple, $dark_purple);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 10px;
 
+    .logo_container {
+      padding-left: 15%;
+      padding-right: 10%;
+
+      .logo {
+        height: 60px;
+      }
+    }
+
+    
+    
     .list {
       height: 100%;
       display: flex;
@@ -21,18 +37,52 @@
       
       .option {
         width: 100%;
-        height: 100%;
-        padding: 0 32px;
+        height: 50%;
         color: $white;
+        padding: 0 32px;
+        border-radius: 16px;
         text-align: center;
-        align-items: center;
         align-content: center;
         text-decoration: none;
       
         &:hover, &.active{
-          font-weight: 600;
+          color: $black;
+          text-shadow: $shadow_text;
+          background-color: $light_purple;
+          transition: background-color 0.3s ease-in-out;
+        }
+      }
+    }
+
+    .contact_list {
+      height: 100%;
+      padding-left: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      .contact_option {
+        width: 100%;
+        height: 50%;
+        color: $black;
+        padding: 0 32px;
+        border-radius: 16px;
+        text-decoration: none;
+        background-color: $white;
+        display: flex;
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+
+        .contact_icon {
+          width: 20px; 
+        }
+      
+        &:hover, &.active{
           background-color: $purple;
           text-shadow: $shadow_text;
+          color: $white;
           transition: background-color 0.3s ease-in-out;
         }
       }
