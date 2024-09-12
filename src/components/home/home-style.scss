@@ -87,3 +87,18 @@
     border: 1px solid $white;
   }
 }
+
+/* 
+? Laptops
+*/
+@media (min-width: 1534px) {
+  .home_container {
+    .content_section {
+      .texts_container {
+        .subtitle {
+          width: 70%;
+        }
+      }
+    }
+  }
+}
