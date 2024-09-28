@@ -2,7 +2,8 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 
 import data from "../translation/translate-es.json";
-import ContactIcon from "../images/contact.webp"
+import ContactIconWhite from "../images/contact-icon-white.png"
+import ContactIconBlack from "../images/contact-icon-black.png"
 import PortfolioLogo from "../images/portfolio-logo.webp"
 import "./navbar-style.scss";
 
@@ -11,6 +12,7 @@ export const Navbar = () => {
   const contact = data.contact_navbar
   const location = useLocation();
   const [active, setActive] = useState("");
+  const [isHovered, setIsHovered] = useState(false);
   
   useEffect(() => {
     const activeItem = data.header.find(item => getNavLink(item.content) === location.pathname);
@@ -21,6 +23,7 @@ export const Navbar = () => {
   const getNavLink = (content: string) => {
     if (content === "Inicio" || content === "Home") return "/";
     if (content === "Sobre Mí" || content === "About") return "/about";
+    if (content === "Contáctame" || content === "Contact") return "/contact";
     if (content === "Proyectos" || content === "Projects") return "/projects";
     if (content === "Experiencia" || content === "Experience")return "/experience";
     return "/notfound";
@@ -50,8 +53,14 @@ export const Navbar = () => {
               className={`contact_option ${active === text.content ? "active" : ""}`}
               onClick={() => itemClick(text.content)}
               to={getNavLink(text.content)}
+              onMouseEnter={() => setIsHovered(true)}
+              onMouseLeave={() => setIsHovered(false)}
             >
-              <img src={ContactIcon} alt="Contact Icon" className="contact_icon"/>
+              <img
+                src={isHovered ? ContactIconWhite : ContactIconBlack}
+                alt="Contact Icon"
+                className="contact_icon"
+              />
               {text.content.toUpperCase()}
             </Link>
           </li>

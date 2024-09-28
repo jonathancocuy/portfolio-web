@@ -4,6 +4,7 @@
     "linkedin": "https://www.linkedin.com/in/jonathan-cocuy-bbb952212/",
     "x": "https://x.com/CocuyPorra83924?t=rpCs1F1YioQ29XVINVsZMA&s=09"
   },
+
   "header": [
     {
       "content": "Inicio"
@@ -26,6 +27,12 @@
       "title": "Hola👋,",
       "subtitle": "Soy Desarrollador de Software",
       "paragraph": "“Apasionado por crear soluciones innovadoras que mejoren la experiencia del usuario.”"
+    }
+  ],
+
+  "footer": [
+    {
+      "title": "Hecho por Jonathan Cocuy"
     }
   ]
 }

@@ -27,8 +27,6 @@
       }
     }
 
-    
-    
     .list {
       height: 100%;
       display: flex;
@@ -47,7 +45,6 @@
       
         &:hover, &.active{
           color: $black;
-          text-shadow: $shadow_text;
           background-color: $light_purple;
           transition: background-color 0.3s ease-in-out;
         }
@@ -80,9 +77,8 @@
         }
       
         &:hover, &.active{
-          background-color: $purple;
-          text-shadow: $shadow_text;
           color: $white;
+          background-color: $purple;
           transition: background-color 0.3s ease-in-out;
         }
       }

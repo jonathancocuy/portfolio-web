@@ -35,6 +35,7 @@
         font-size: 62px;
         font-weight: 700;
         font-style: normal;
+        color: $light_purple;
         font-family: "Russo One", sans-serif;
       }
 
@@ -54,13 +55,14 @@
 
       .url_icon {
         border-radius: 100%;
+        background: transparent;
         display: flex;
         align-items: center;
         justify-content: start;
 
         &:hover {
-          border-radius: 100%;
           transform: scale(1.1);
+          background: transparent;
           box-shadow: $shadow_icons;
           transition: transform 0.3s ease-in-out;
         }
@@ -68,11 +70,6 @@
         .icon {
           width: 50px;
           border-radius: 100%;
-          background-color: $white;
-        }
-
-        .x_icon {
-          width: 50px;
         }
       }
     }
@@ -91,7 +88,7 @@
 /* 
 ? Laptops
 */
-@media (min-width: 1534px) {
+@media (max-width: 1714px) {
   .home_container {
     .content_section {
       .texts_container {
