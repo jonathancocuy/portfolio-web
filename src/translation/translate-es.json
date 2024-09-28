@@ -32,7 +32,11 @@
 
   "footer": [
     {
-      "title": "Hecho por Jonathan Cocuy"
+      "title": "Hecho por Jonathan Cocuy",
+      "location": "Bogotá, Colombia",
+      "phone_number": "+57 3058754602",
+      "email": "jonathancp145@gmail.com",
+      "description": "Todos los derechos reservados."
     }
   ]
 }

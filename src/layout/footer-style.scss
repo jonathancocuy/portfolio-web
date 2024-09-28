@@ -1,7 +1,36 @@
+@import "../style/styles.scss";
+
 .container-footer {
+  width: 100%;
+  text-align: center;
+  align-content: center;
+  background-color: mediumorchid;
+
+  .icons_container {
     width: 100%;
-    height: 80px;
-    text-align: center;
-    align-content: center;
-    background-color: mediumorchid;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    .url_icon {
+      border-radius: 100%;
+      background: transparent;
+      display: flex;
+      align-items: center;
+      justify-content: start;
+
+      &:hover {
+        transform: scale(1.1);
+        background: transparent;
+        box-shadow: $shadow_icons;
+        transition: transform 0.3s ease-in-out;
+      }
+
+      .icon {
+        width: 50px;
+        border-radius: 100%;
+      }
+    }
+  }
 }
