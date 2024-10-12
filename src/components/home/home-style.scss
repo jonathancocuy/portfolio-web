@@ -100,3 +100,19 @@
     }
   }
 }
+
+@media (min-width: 1350px) {
+  .home_container {
+    .content_section {
+      .texts_container {
+        .subtitle {
+          width: 80%;
+        }
+        
+        .paragraph {
+          width: 75%;
+        }
+      }
+    }
+  }
+}
