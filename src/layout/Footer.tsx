@@ -12,6 +12,9 @@ export function Footer() {
     <div className="container_footer">
       {footer.map((text, index) => (
         <div key={index} className="footer_content">
+          <div className="phrase">
+            
+          </div>
           <div className="contact">
             <h3 className="title">{text.contact.title}</h3>
             <div className="contact_text">
