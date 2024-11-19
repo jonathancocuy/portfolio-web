@@ -20,7 +20,7 @@ export default function App({ spheres }) {
         </Instances>
       </Aquarium>
 
-      <AccumulativeShadows color="black" temporal scale={60} opacity={0} frames={100} position={[0, -5, 0]} >
+      <AccumulativeShadows color="transparent" temporal scale={60} opacity={0} frames={100} position={[0, -5, 0]} >
         <RandomizedLight size={20} amount={8} radius={15} ambient={0.5} intensity={1} position={[-5, 10, -5]}/>
       </AccumulativeShadows>
 

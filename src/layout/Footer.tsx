@@ -4,6 +4,7 @@ import { Icons } from "../components/home/home";
 import PhoneIcon from "../images/phone.webp";
 import EmailIcon from "../images/email.webp";
 import LocationIcon from "../images/location.webp";
+import PortfolioLogo from "../images/portfolio-logo.webp";
 
 export function Footer() {
   const footer = data.footer;
@@ -13,13 +14,14 @@ export function Footer() {
       {footer.map((text, index) => (
         <div key={index} className="footer_content">
           <div className="phrase">
-            
+            <img src={PortfolioLogo} alt="Portfolio Logo" className="logo" />
+            <p className="text">{text.phrase}</p>
           </div>
           <div className="contact">
             <h3 className="title">{text.contact.title}</h3>
             <div className="contact_text">
               <p className="text">
-                <img src={PhoneIcon} alt="Phone Icon" className="icon" /> 
+                <img src={PhoneIcon} alt="Phone Icon" className="icon" />
                 {text.contact.phone_number}
               </p>
               <p className="text">

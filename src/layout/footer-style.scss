@@ -10,9 +10,25 @@
     width: 100%;
     padding: 10px;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
     text-align: center;
     align-content: center;
+    grid-template-columns: repeat(3, 1fr);
+
+    .phrase {
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+
+      .logo {
+        height: 50px;
+      }
+
+      .text {
+        width: 60%;
+        font-size: 18px;
+      }
+    }
 
     .contact {
       display: flex;
@@ -25,19 +41,19 @@
         font-size: 20px;
         font-weight: bold;
       }
-  
+
       .text {
         display: flex;
         align-items: center;
         justify-content: left;
         gap: 5px;
-  
+
         .icon {
           width: 25px;
         }
       }
     }
-  
+
     .follow {
       display: flex;
       flex-direction: column;
@@ -50,25 +66,25 @@
 
       .icons_container {
         width: 100%;
-        height: 50px;
+        height: 40px;
         display: flex;
         justify-content: center;
         gap: 20px;
-    
+
         .url_icon {
           border-radius: 100%;
           background: transparent;
           display: flex;
           align-items: center;
           justify-content: start;
-    
+
           &:hover {
             transform: scale(1.1);
             background: transparent;
             box-shadow: $shadow_icons;
             transition: transform 0.3s ease-in-out;
           }
-    
+
           .icon {
             width: 40px;
             border-radius: 100%;
@@ -80,19 +96,10 @@
 
   .copyright {
     height: 30px;
+    color: $white;
+    background-color: $dark_purple;
     display: flex;
     align-items: center;
     justify-content: center;
-
-    background-color: $dark_purple;
-    color: $white;
-    .text {
-      .icon {
-        width: 25px;
-      }
-
-    }
-
   }
-
 }
