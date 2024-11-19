@@ -3,6 +3,8 @@ import XImg from "../../images/x.webp"
 import GithubImg from "../../images/github.webp";
 import LinkedInImg from "../../images/linkedin.webp";
 import data from "../../translation/translate-es.json";
+import Three from "../three/Three";
+import { Overlay } from "../three";
 import "./home-style.scss";
 
 const home = data.home;
@@ -39,8 +41,26 @@ export const Home = () => {
         </div>
         <Icons />
       </section>
-      <aside className="three">
-        <h1>This is the THREE container</h1>
+      <aside className="three" id="three-container">
+      <>
+        <Three
+          spheres={[
+            [1, 'orange', 0.05, [-4, -1, -1]],
+            [0.75, 'hotpink', 0.1, [-4, 2, -2]],
+            [1.25, 'aquamarine', 0.2, [4, -3, 2]],
+            [1.5, 'lightblue', 0.3, [-4, -2, -3]],
+            [2, 'pink', 0.3, [-4, 2, -4]],
+            [2, 'skyblue', 0.3, [-4, 2, -4]],
+            [1.5, 'orange', 0.05, [-4, -1, -1]],
+            [2, 'hotpink', 0.1, [-4, 2, -2]],
+            [1.5, 'aquamarine', 0.2, [4, -3, 2]],
+            [1.25, 'lightblue', 0.3, [-4, -2, -3]],
+            [1, 'pink', 0.3, [-4, 2, -4]],
+            [1, 'skyblue', 0.3, [-4, 2, -4]]
+          ]}
+        />
+        <Overlay />
+      </>
       </aside>
     </div>
   );
