@@ -35,6 +35,14 @@ export const About = () => {
     return partStrong;
   }
 
+  const downloadCV = () => {
+    const url = '/Jonathan-Cocuy-CVH.pdf'
+    const link = document.createElement('a');
+    link.href = url
+    link.download = 'Jonathan Cocuy CV'
+    link.click()
+  }
+
   return (
     <div className="about_container">
       <img
@@ -57,7 +65,7 @@ export const About = () => {
             </div>
           </div>
           <div className="button_container">
-            <button className="button">{text.button}</button>
+            <button className="button" onClick={downloadCV}>{text.button}</button>
           </div>
         </div>
       ))}

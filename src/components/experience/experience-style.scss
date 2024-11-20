@@ -1,0 +1,38 @@
+@import "../../style/styles.scss";
+@import url("https://fonts.googleapis.com/css2?family=Russo+One&display=swap");
+
+.experience_container {
+  width: 100%;
+  height: auto;
+  padding-top: 70px;
+  background: linear-gradient(to bottom left, $very_dark_purple, $purple);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4%;
+
+  .jobs_container {
+    display: flex;
+    flex-direction: column;
+
+    .title_container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .job_title {
+        font-weight: 600;
+        font-size: 24px;
+        color: $light_purple;
+      }
+    }
+
+    .description {
+      width: 1200px;
+      padding: 16px;
+      color: $white_light_purple;
+      font-size: 18px;
+    }
+  }
+}
