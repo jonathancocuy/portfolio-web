@@ -20,13 +20,26 @@
     }
   ],
 
-  "contact_navbar": [{"content": "Contáctame"}],
+  "contact_navbar": [{ "content": "Contáctame" }],
 
   "home": [
     {
       "title": "Hola👋,",
       "subtitle": "Soy Desarrollador de Software",
       "paragraph": "“Apasionado por crear soluciones innovadoras que mejoren la experiencia del usuario.”"
+    }
+  ],
+
+  "about": [
+    {
+      "title": "Quién soy?",
+      "subtitle": "Yo soy Jonathan Cocuy, un Desarrollador de Software Junior enfocado en el Front-End",
+      "paragraph": "Soy desarrollador con más de un año de experiencia en desarrollo web, centrado en crear interfaces intuitivas y funcionales que brinden una experiencia de usuario excepcional. Mi pasión por el diseño y la tecnología me motiva a mantenerme actualizado con las últimas tendencias del sector, mejorando constantemente mis habilidades técnicas y mi capacidad para abordar problemas complejos.<br><br> Me caracterizo por una atención minuciosa al detalle, facilidad para aprender rápidamente nuevas herramientas y lenguajes, y por mi habilidad para trabajar en equipo. Estas cualidades me han permitido adaptarme y contribuir eficazmente en proyectos colaborativos. Mi objetivo profesional es seguir creciendo y aportar valor en proyectos innovadores que desafíen mi creatividad y conocimientos técnicos.",
+      "item1": "<b>Nombre: </b> Jonathan Cocuy Porras",
+      "item2": "<b>De: </b>Bogotá, Colombia",
+      "item3": "<b>Edad: </b> 22",
+      "item4": "<b>Email :</b> jonathancp145@gmail.com",
+      "button": "Descargar CV"
     }
   ],
 

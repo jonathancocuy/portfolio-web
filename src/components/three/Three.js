@@ -55,13 +55,13 @@ function Aquarium({ children, ...props }) {
           backside
           samples={4}
           thickness={3}
-          chromaticAberration={0.025}
+          iridescence={1}
           anisotropy={0.1}
           distortion={0.1}
+          iridescenceIOR={1}
           distortionScale={0.1}
           temporalDistortion={0.2}
-          iridescence={1}
-          iridescenceIOR={1}
+          chromaticAberration={0.025}
           iridescenceThicknessRange={[0, 1400]}
         />
       </mesh>
