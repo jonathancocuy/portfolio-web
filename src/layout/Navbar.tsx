@@ -2,8 +2,8 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 
 import data from "../translation/translate-es.json";
-import ContactIconWhite from "../images/contact-icon-white.png"
-import ContactIconBlack from "../images/contact-icon-black.png"
+import ContactIconWhite from "../images/contact-icon-white.webp"
+import ContactIconBlack from "../images/contact-icon-black.webp"
 import PortfolioLogo from "../images/portfolio-logo.webp"
 import "./navbar-style.scss";
 

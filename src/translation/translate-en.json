@@ -1,19 +1,19 @@
 {
   "header": [
     {
-      "content": "Inicio"
+      "content": "Home"
     },
     {
-      "content": "Sobre Mí"
+      "content": "About me"
     },
     {
-      "content": "Proyectos"
+      "content": "Projects"
     },
     {
-      "content": "Experiencia"
+      "content": "Experience"
     },
     {
-      "content": "Contacto"
+      "content": "Contact"
     }
   ]
 }

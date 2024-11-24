@@ -37,9 +37,10 @@
       "paragraph": "Soy desarrollador con más de un año de experiencia en desarrollo web, centrado en crear interfaces intuitivas y funcionales que brinden una experiencia de usuario excepcional. Mi pasión por el diseño y la tecnología me motiva a mantenerme actualizado con las últimas tendencias del sector, mejorando constantemente mis habilidades técnicas y mi capacidad para abordar problemas complejos.<br><br> Me caracterizo por una atención minuciosa al detalle, facilidad para aprender rápidamente nuevas herramientas y lenguajes, y por mi habilidad para trabajar en equipo. Estas cualidades me han permitido adaptarme y contribuir eficazmente en proyectos colaborativos. Mi objetivo profesional es seguir creciendo y aportar valor en proyectos innovadores que desafíen mi creatividad y conocimientos técnicos.",
       "item1": "<b>Nombre: </b> Jonathan Cocuy Porras",
       "item2": "<b>De: </b>Bogotá, Colombia",
-      "item3": "<b>Edad: </b> 22",
+      "item3": "<b>Edad: </b> <age>",
       "item4": "<b>Email :</b> jonathancp145@gmail.com",
-      "button": "Descargar CV"
+      "button": "Descargar CV",
+      "birthDate": "2002-04-03"
     }
   ],
 
@@ -49,17 +50,20 @@
       {
         "titleJob": "Kuepa Edutech",
         "dateJob": "Febrero 2024 - Actualidad",
-        "textJob": "<b>Desarrollo de juegos educativos: </b> Creación de juegos interactivos para educación primaria, como juegos de relacionar, seleccionar, arrastrar y memoria, utilizando React, TypeScript y SCSS. <br><br> <b>Diseño e implementación: </b> Desarrollo de lógica de juego e interfaces atractivas para mejorar la experiencia educativa. <br><br> <b>Corrección de funcionalidades: </b> Identificación y resolución de errores, asegurando una experiencia de usuario fluida. <br><br> <b>Optimización y mantenimiento: </b>Mejora continua del rendimiento y mantenimiento del código para garantizar eficiencia y escalabilidad."
+        "textJob": "<b>Desarrollo de juegos educativos: </b> Creación de juegos interactivos para educación primaria, como juegos de relacionar, seleccionar, arrastrar y memoria, utilizando React, TypeScript y SCSS. <br><br> <b>Diseño e implementación: </b> Desarrollo de lógica de juego e interfaces atractivas para mejorar la experiencia educativa. <br><br> <b>Corrección de funcionalidades: </b> Identificación y resolución de errores, asegurando una experiencia de usuario fluida. <br><br> <b>Optimización y mantenimiento: </b>Mejora continua del rendimiento y mantenimiento del código para garantizar eficiencia y escalabilidad.",
+        "urlJob": "https://www.kuepa.com/"
       },
       {
         "titleJob": "DapMarket",
         "dateJob": "Diciembre 2023 - Febrero 2024",
-        "textJob": "<b>Creación de páginas web: </b>Desarrollo de sitios web utilizando WordPress y Elementor, asegurando diseños atractivos, funcionales y adaptados a las necesidades del cliente. <br><br> <b>Implementación de SEO y diagnósticos UX: </b>Optimización para motores de búsqueda y análisis de experiencia del usuario, mejorando la usabilidad y accesibilidad de los sitios. <br><br> <b>Administración de servidores y correos: </b>Gestión de servidores, correos electrónicos y contraseñas, garantizando la operatividad y seguridad de los sistemas. <br><br> <b>Gestión de hosting y dominios: </b>Configuración y administración de hosting, dominios y subdominios para optimizar la infraestructura web. <br><br> <b>Optimización de sitios web: </b>Mejora del rendimiento y velocidad de los sitios, proporcionando una experiencia de usuario fluida y eficiente."
+        "textJob": "<b>Creación de páginas web: </b>Desarrollo de sitios web utilizando WordPress y Elementor, asegurando diseños atractivos, funcionales y adaptados a las necesidades del cliente. <br><br> <b>Implementación de SEO y diagnósticos UX: </b>Optimización para motores de búsqueda y análisis de experiencia del usuario, mejorando la usabilidad y accesibilidad de los sitios. <br><br> <b>Administración de servidores y correos: </b>Gestión de servidores, correos electrónicos y contraseñas, garantizando la operatividad y seguridad de los sistemas. <br><br> <b>Gestión de hosting y dominios: </b>Configuración y administración de hosting, dominios y subdominios para optimizar la infraestructura web. <br><br> <b>Optimización de sitios web: </b>Mejora del rendimiento y velocidad de los sitios, proporcionando una experiencia de usuario fluida y eficiente.",
+        "urlJob": "https://dapmarket.com.co/"
       },
       {
         "titleJob": "Valemas",
         "dateJob": "Enero 2023 - Julio 2023",
-        "textJob": "<b>Solución de bugs: </b>Identificación y resolución de errores técnicos en aplicaciones desarrolladas con Angular, mejorando el rendimiento y la estabilidad del sistema. <br><br> <b>Desarrollo de funcionalidades y estilos: </b>Implementación de nuevas funcionalidades y estilos utilizando Angular, TypeScript, y CSS, cumpliendo con los requisitos del proyecto. <br><br> <b>Gestión de datos y herramientas: </b> Administración de bases de datos y carga de insumos mediante SQL Server, manejo de almacenamiento en la nube con AWS (S3), y soluciones en WordPress. Uso de Flipsnack para la creación y distribución de contenido interactivo. <br><br> <b>Documentación técnica: </b>Redacción y mantenimiento de documentación en Word para facilitar la comprensión y el mantenimiento de las funcionalidades implementadas."
+        "textJob": "<b>Solución de bugs: </b>Identificación y resolución de errores técnicos en aplicaciones desarrolladas con Angular, mejorando el rendimiento y la estabilidad del sistema. <br><br> <b>Desarrollo de funcionalidades y estilos: </b>Implementación de nuevas funcionalidades y estilos utilizando Angular, TypeScript, y CSS, cumpliendo con los requisitos del proyecto. <br><br> <b>Gestión de datos y herramientas: </b> Administración de bases de datos y carga de insumos mediante SQL Server, manejo de almacenamiento en la nube con AWS (S3), y soluciones en WordPress. Uso de Flipsnack para la creación y distribución de contenido interactivo. <br><br> <b>Documentación técnica: </b>Redacción y mantenimiento de documentación en Word para facilitar la comprensión y el mantenimiento de las funcionalidades implementadas.",
+        "urlJob": "https://www.valemas.com/"
       }
     ]
   },

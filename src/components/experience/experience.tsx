@@ -1,6 +1,10 @@
 import React from "react";
-import "./experience-style.scss";
 import data from "../../translation/translate-es.json";
+import "./experience-style.scss";
+
+import Kuepa from "../../images/kuepa.webp"
+import DapMarket from "../../images/dapmarket.webp"
+import Valemas from "../../images/valemas.webp"
 
 export const Experience = () => {
   const experience = data.experience.jobs;
@@ -33,16 +37,40 @@ export const Experience = () => {
     return formattedParts;
   }
 
+  const imagesJobs = (id: number) => {
+    switch (id) {
+      case 0:
+        return Kuepa;
+      case 1:
+        return DapMarket;
+      case 2:
+        return Valemas;
+      default:
+        return undefined;
+    }
+  };
+
+  const urlJob = (id: number) => {
+    return experience[id]?.urlJob || "#";
+  };
+  
   return (
     <div className="experience_container">
-      <h1>{data.experience.title}</h1>
+      <h1 className="experience_title">{data.experience.title}</h1>
       {experience.map((text, id) => (
         <div key={id} className="jobs_container">
           <div className="title_container">
-            <h3 className="job_title">{text.titleJob}</h3>
+          <a className="url_title" href={urlJob(id)} target="_blank" rel="noopener noreferrer">
+            <h3 className="job_title">{text.titleJob}</h3>  
+          </a>
             <p className="job_date">{text.dateJob}</p>
           </div>
-          <p className="description">{formatText(text.textJob)}</p>
+          <div className="description_container">
+            <a href={urlJob(id)} target="_blank" rel="noopener noreferrer">
+              <img className="image_job" src={imagesJobs(id)} alt={text.titleJob} />
+            </a>
+            <p className="description">{formatText(text.textJob)}</p>
+          </div>
         </div>
       ))}
     </div>
