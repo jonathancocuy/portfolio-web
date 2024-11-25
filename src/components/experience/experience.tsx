@@ -56,23 +56,25 @@ export const Experience = () => {
   
   return (
     <div className="experience_container">
-      <h1 className="experience_title">{data.experience.title}</h1>
-      {experience.map((text, id) => (
-        <div key={id} className="jobs_container">
-          <div className="title_container">
-          <a className="url_title" href={urlJob(id)} target="_blank" rel="noopener noreferrer">
-            <h3 className="job_title">{text.titleJob}</h3>  
-          </a>
-            <p className="job_date">{text.dateJob}</p>
-          </div>
-          <div className="description_container">
-            <a href={urlJob(id)} target="_blank" rel="noopener noreferrer">
-              <img className="image_job" src={imagesJobs(id)} alt={text.titleJob} />
+      <div className="job_experience_container">
+        <h1 className="experience_title">{data.experience.title}</h1>
+        {experience.map((text, id) => (
+          <div key={id} className="jobs_container">
+            <div className="title_container">
+            <a className="url_title" href={urlJob(id)} target="_blank" rel="noopener noreferrer">
+              <h3 className="job_title">{text.titleJob}</h3>  
             </a>
-            <p className="description">{formatText(text.textJob)}</p>
+              <p className="job_date">{text.dateJob}</p>
+            </div>
+            <div className="description_container">
+              <a href={urlJob(id)} target="_blank" rel="noopener noreferrer">
+                <img className="image_job" src={imagesJobs(id)} alt={text.titleJob} />
+              </a>
+              <p className="description">{formatText(text.textJob)}</p>
+            </div>
           </div>
-        </div>
-      ))}
+        ))}
+      </div>
     </div>
   );
 };

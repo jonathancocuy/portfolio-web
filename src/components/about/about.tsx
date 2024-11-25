@@ -76,7 +76,7 @@ export const About = () => {
           <div className="items_container">
             <p className="item">{textBold(about.item1)}</p>
             <p className="item">{textBold(about.item2)}</p>
-            <p className="item">Edad: <span style={{ fontWeight: "600", color: "#C184FC" }}>{age}</span></p>
+            <p className="item">{textBold(about.item3)}<span>{age}</span></p>
             <p className="item">{textBold(about.item4)}</p>
           </div>
         </div>
