@@ -1,10 +1,10 @@
-@import "../style/styles.scss";
+@use "../style/styles.scss" as vars;
 
 .container_footer {
   width: 100%;
   text-align: center;
   align-content: center;
-  background-color: $heart_purple;
+  background-color: vars.$heart_purple;
 
   .footer_content {
     width: 100%;
@@ -81,7 +81,7 @@
           &:hover {
             transform: scale(1.1);
             background: transparent;
-            box-shadow: $shadow_icons;
+            box-shadow: vars.$shadow_icons;
             transition: transform 0.3s ease-in-out;
           }
 
@@ -96,8 +96,8 @@
 
   .copyright {
     height: 30px;
-    color: $white;
-    background-color: $dark_purple;
+    color: vars.$white;
+    background-color: vars.$dark_purple;
     display: flex;
     align-items: center;
     justify-content: center;

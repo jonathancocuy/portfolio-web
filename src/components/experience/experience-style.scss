@@ -1,11 +1,11 @@
-@import "../../style/styles.scss";
+@use "../../style/styles.scss" as vars;
 @import url("https://fonts.googleapis.com/css2?family=Russo+One&display=swap");
 
 .experience_container {
   width: 100%;
   height: auto;
   padding-top: 70px;
-  background: linear-gradient(to bottom left, $very_dark_purple, $purple);
+  background: linear-gradient(to bottom left, vars.$very_dark_purple, vars.$purple);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -21,7 +21,7 @@
     
     .experience_title {
       font-size: 32px;
-      color: $white;
+      color: vars.$white;
       padding: 82px;
       font-weight: 600;
     }
@@ -42,12 +42,12 @@
           .job_title {
             font-weight: 600;
             font-size: 24px;
-            color: $light_purple;
+            color: vars.$light_purple;
           }
         }
 
         .job_date {
-          color: $white;
+          color: vars.$white;
         }
       }
 
@@ -63,7 +63,7 @@
           &:hover {
             transform: scale(1.05);
             background: transparent;
-            box-shadow: $shadow_icons;
+            box-shadow: vars.$shadow_icons;
             transition: transform 0.3s ease-in-out;
           }
         }
@@ -71,7 +71,7 @@
         .description {
           width: 1200px;
           padding: 16px;
-          color: $white_light_purple;
+          color: vars.$white_light_purple;
           font-size: 18px;
         }
       }
