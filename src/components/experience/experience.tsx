@@ -1,5 +1,6 @@
 import React from "react";
 import data from "../../translation/translate-es.json";
+import { imageMap } from "../image";
 import "./experience-style.scss";
 
 import Kuepa from "../../images/kuepa.webp"
@@ -39,14 +40,10 @@ export const Experience = () => {
 
   const imagesJobs = (id: number) => {
     switch (id) {
-      case 0:
-        return Kuepa;
-      case 1:
-        return DapMarket;
-      case 2:
-        return Valemas;
-      default:
-        return undefined;
+      case 0: return Kuepa;
+      case 1: return DapMarket;
+      case 2: return Valemas;
+      default: return undefined;
     }
   };
 
@@ -56,8 +53,25 @@ export const Experience = () => {
   
   return (
     <div className="experience_container">
+      <div className="knowledge_container">
+        <h2 className="knowledge_title">{data.experience.title1}</h2>
+        <div className="knowledge_items_container">
+          {imageMap.map((item, index) => (
+            <div key={index} className="items_container">
+              <img 
+                src={item.image} 
+                alt={item.text} 
+                className="image_logo" 
+                style={{ borderRadius: item.borderRadius }}
+              />
+              <p className="item_text">{item.text}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+  
       <div className="job_experience_container">
-        <h1 className="experience_title">{data.experience.title}</h1>
+        <h2 className="experience_title">{data.experience.title2}</h2>
         {experience.map((text, id) => (
           <div key={id} className="jobs_container">
             <div className="title_container">

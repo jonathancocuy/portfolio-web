@@ -45,12 +45,13 @@
   ],
 
   "experience": {
-    "title": "Experiencia Profesional",
+    "title1": "Conocimientos",
+    "title2": "Experiencia Profesional",
     "jobs": [
       {
         "titleJob": "Kuepa Edutech",
         "dateJob": "Febrero 2024 - Actualidad",
-        "textJob": "<b>Desarrollo de juegos educativos: </b> Creación de juegos interactivos para educación primaria, como juegos de relacionar, seleccionar, arrastrar y memoria, utilizando React, TypeScript y SCSS. <br><br> <b>Diseño e implementación: </b> Desarrollo de lógica de juego e interfaces atractivas para mejorar la experiencia educativa. <br><br> <b>Corrección de funcionalidades: </b> Identificación y resolución de errores, asegurando una experiencia de usuario fluida. <br><br> <b>Optimización y mantenimiento: </b>Mejora continua del rendimiento y mantenimiento del código para garantizar eficiencia y escalabilidad.",
+        "textJob": "<b>Desarrollo de juegos educativos: </b> Creación de juegos interactivos para educación primaria, como juegos de relacionar, seleccionar, arrastrar y memoria, utilizando React, TypeScript y SASS. <br><br> <b>Diseño e implementación: </b> Desarrollo de lógica de juego e interfaces atractivas para mejorar la experiencia educativa. <br><br> <b>Corrección de funcionalidades: </b> Identificación y resolución de errores, asegurando una experiencia de usuario fluida. <br><br> <b>Optimización y mantenimiento: </b>Mejora continua del rendimiento y mantenimiento del código para garantizar eficiencia y escalabilidad.",
         "urlJob": "https://www.kuepa.com/"
       },
       {
