@@ -69,6 +69,37 @@
     ]
   },
 
+  "projects": {
+    "title": "Mis proyectos",
+    "description": "En esta sección muestro proyectos que reflejan mi experiencia como desarrollador frontend, creando interfaces funcionales, atractivas y optimizadas",
+    "project": [
+      {
+        "title": "Arrastre",
+        "description": "Juego interactivo que desafía a los usuarios a arrastrar y soltar elementos en posiciones específicas. Diseñado para mejorar habilidades como la coordinación, el pensamiento lógico y la memoria, este juego combina una interfaz intuitiva con dinámicas entretenidas para una experiencia envolvente y educativa.",
+        "title_link": "Github Link",
+        "link": "www.google.com"
+      },
+      {
+        "title": "Selección",
+        "description": "Juego interactivo donde los usuarios deben seleccionar opciones correctas entre varias alternativas. Diseñado para poner a prueba conocimientos o habilidades, este juego combina dinámicas simples con un enfoque entretenido, ofreciendo una experiencia educativa y desafiante.",
+        "title_link": "Github Link",
+        "link": "www.google.com"
+      },
+      {
+        "title": "Selección",
+        "description": "Juego interactivo donde los usuarios deben seleccionar opciones correctas entre varias alternativas. Diseñado para poner a prueba conocimientos o habilidades, este juego combina dinámicas simples con un enfoque entretenido, ofreciendo una experiencia educativa y desafiante.",
+        "title_link": "Github Link",
+        "link": "www.google.com"
+      },
+      {
+        "title": "Selección",
+        "description": "Juego interactivo donde los usuarios deben seleccionar opciones correctas entre varias alternativas. Diseñado para poner a prueba conocimientos o habilidades, este juego combina dinámicas simples con un enfoque entretenido, ofreciendo una experiencia educativa y desafiante.",
+        "title_link": "Github Link",
+        "link": "www.google.com"
+      }
+    ]
+  },
+
   "footer": [
     {
       "phrase": "“Construyendo el futuro, una línea de código a la vez”",

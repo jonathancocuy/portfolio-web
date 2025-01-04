@@ -1,0 +1,89 @@
+@use "../../style/styles.scss" as vars;
+
+.projects_container {
+  width: 100%;
+  height: auto;
+  padding-top: 70px;
+  background: linear-gradient(
+    to bottom left,
+    vars.$very_dark_purple,
+    vars.$purple
+  );
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2%;
+
+  .title {
+    padding: 82px;
+    font-size: 32px;
+    font-weight: 600;
+    color: vars.$white;
+    text-align: center;
+  }
+
+  .description {
+    width: 50%;
+    font-size: 20px;
+    line-height: 1.5;
+    color: vars.$white;
+    text-align: center;
+  }
+
+  .projects_grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+
+    .projects {
+      width: 300px;
+      padding: 10px;
+      display: flex;
+      text-align: start;
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+      border: 1px solid black;
+      border-radius: 8px;
+      gap: 10px;
+
+      .project_image {
+        width: 200px;
+      }
+
+      .container_title {
+        width: 100%;
+        display: flex;
+        justify-content: start;
+
+        .project_title {
+          color: vars.$white;
+          padding-bottom: 20px;
+        }
+      }
+
+      .description_image {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 2%;
+
+        .project_description {
+          color: vars.$white;
+        }
+      }
+
+      .link {
+        font-size: 18px;
+        text-decoration: none;
+        width: 100%;
+        text-align: center;
+        background-color: purple;
+
+        &:hover {
+          color: vars.$white;
+        }
+      }
+    }
+  }
+}

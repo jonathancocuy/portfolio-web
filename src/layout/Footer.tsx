@@ -42,7 +42,7 @@ export function Footer() {
       ))}
       <div className="copyright">
         <p className="text">
-          &copy; {new Date().getFullYear()} &nbsp; {footer[0].description}
+          &copy;{new Date().getFullYear()} &nbsp; {footer[0].description}
         </p>
       </div>
     </div>
