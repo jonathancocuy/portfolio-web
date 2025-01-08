@@ -1,5 +1,6 @@
 import "./projects-style.scss";
 import data from "../../translation/translate-es.json";
+import GHBoxIcon from "../../images/github-boxicon.webp"
 
 export const Projects = () => {
   const project = data.projects.project;
@@ -9,11 +10,7 @@ export const Projects = () => {
       link.href = url;
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
-      document.body.appendChild(link);
       link.click();
-      document.body.removeChild(link);
-    } else {
-      console.error('URL no válida.');
     }
   };
   
@@ -31,10 +28,8 @@ export const Projects = () => {
             />
             <h2 className="project_title">{text.title}</h2>
             <p className="project_description">{text.description}</p>
-            <button
-              className="link"
-              onClick={() => linkGitHub(text.link)}
-            >
+            <button className="link" onClick={() => linkGitHub(text.link)}>
+              <img className="link_image" src={GHBoxIcon} alt={text.title_link}/>
               {text.title_link}
             </button>
           </div>

@@ -4,6 +4,7 @@
   top: 0;
   left: 0;
   width: 100%;
+  z-index: 100;
   position: fixed;
   display: flex;
   justify-content: center;
@@ -44,7 +45,8 @@
         text-decoration: none;
       
         &:hover, &.active{
-          color: vars.$black;
+          font-weight: 600;
+          color: vars.$very_dark_purple;
           background-color: vars.$light_purple;
           transition: background-color 0.3s ease-in-out;
         }
@@ -61,10 +63,10 @@
       .contact_option {
         width: 100%;
         height: 50%;
-        color: vars.$black;
         padding: 0 32px;
         border-radius: 16px;
         text-decoration: none;
+        color: vars.$very_dark_purple;
         background-color: vars.$white;
         display: flex;
         text-align: center;
@@ -77,8 +79,9 @@
         }
       
         &:hover, &.active{
-          color: vars.$white;
-          background-color: vars.$purple;
+          font-weight: 600;
+          color: vars.$very_dark_purple;
+          background-color: vars.$light_purple;
           transition: background-color 0.3s ease-in-out;
         }
       }

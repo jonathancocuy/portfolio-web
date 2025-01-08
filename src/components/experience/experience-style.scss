@@ -7,36 +7,36 @@
   padding-top: 70px;
   background: linear-gradient(to bottom left, vars.$very_dark_purple, vars.$purple);
   display: flex;
-  flex-direction: column;
   align-items: center;
+  flex-direction: column;
   justify-content: center;
   gap: 4%;
 
   .knowledge_container {
+    width: 90%;
     display: flex;
+    align-items: center;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    width: 90%;
     
     .knowledge_title {
-      font-size: 32px;
-      color: vars.$white;
       padding: 82px;
+      font-size: 32px;
       font-weight: 600;
       text-align: center;
+      color: vars.$white;
     }
 
     .knowledge_items_container {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      row-gap: 50px;
       width: 80%;
+      display: grid;
+      row-gap: 50px;
+      grid-template-columns: repeat(4, 1fr);
 
       .items_container {
         display: flex;
-        flex-direction: column;
         align-items: center;
+        flex-direction: column;
         justify-content: center;
         gap: 12px;
 
@@ -59,16 +59,16 @@
 
   .job_experience_container {
     display: flex;
-    flex-direction: column;
     align-items: center;
+    flex-direction: column;
     justify-content: center;
     gap: 4%;
 
     .experience_title {
-      font-size: 32px;
-      color: vars.$white;
       padding: 82px;
+      font-size: 32px;
       font-weight: 600;
+      color: vars.$white;
     }
 
     .jobs_container {
@@ -85,28 +85,28 @@
           text-decoration: none;
 
           .job_title {
-            font-weight: 600;
             font-size: 24px;
+            font-weight: 600;
             color: vars.$light_purple;
           }
         }
 
         .job_date {
-          color: vars.$white;
           font-size: 18px;
           font-weight: 600;
+          color: vars.$white;
         }
       }
 
       .description_container {
         display: flex;
-        gap: 30px;
         align-items: center;
+        gap: 30px;
 
         .image_job {
-          border-radius: 100%;
           height: 70px;
-
+          border-radius: 100%;
+          
           &:hover {
             transform: scale(1.05);
             background: transparent;
@@ -118,8 +118,8 @@
         .description {
           width: 1200px;
           padding: 16px;
-          color: vars.$white_light_purple;
           font-size: 18px;
+          color: vars.$white_light_purple;
         }
       }
     }

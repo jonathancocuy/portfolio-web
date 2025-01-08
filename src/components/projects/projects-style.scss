@@ -4,11 +4,7 @@
   width: 100%;
   height: auto;
   padding-top: 70px;
-  background: linear-gradient(
-    to bottom left,
-    vars.$very_dark_purple,
-    vars.$purple
-  );
+  background: linear-gradient(to bottom left, vars.$very_dark_purple, vars.$purple);
   display: flex;
   align-items: center;
   flex-direction: column;
@@ -31,10 +27,10 @@
   }
 
   .projects_grid {
+    padding: 10px;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    padding: 10px;
+    gap: 20px;
 
     .projects {
       width: 300px;
@@ -47,10 +43,11 @@
       align-items: center;
       flex-direction: column;
       justify-content: space-between;
-      gap: 10px;
+      gap: 5px;
 
       .project_image {
-        width: 200px;
+        width: 280px;
+        border-radius: 8px;
       }
 
       .container_title {
@@ -78,13 +75,30 @@
       .link {
         width: 100%;
         padding: 4px;
-        font-size: 18px;
+        border: none;
+        font-size: 16px;
+        margin-top: 10px;
+        color: vars.$white;
+        border-radius: 8px;
         text-align: center;
-        text-decoration: none;
+        text-decoration: underline;
         background-color: vars.$box_purple;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
 
         &:hover {
-          color: vars.$white;
+          cursor: pointer;
+          transition: 0.5s ease;
+          transform: scale(1.03);
+        }
+
+        .link_image {
+          width: 15px;
+          border: none;
+          border-radius: 100%;
+          background-color: vars.$white;
         }
       }
     }
