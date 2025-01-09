@@ -24,6 +24,7 @@
     "react-i18next": "^15.0.1",
     "react-router-dom": "^6.25.1",
     "react-scripts": "^5.0.1",
+    "sweetalert": "^2.1.2",
     "three": "^0.167.1",
     "typescript": "^4.9.5",
     "web-vitals": "^2.1.4"

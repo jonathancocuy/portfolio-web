@@ -3,7 +3,6 @@
 
 .about_container {
   width: 100%;
-  height: 100vh;
   padding-top: 70px;
   background: linear-gradient(to top right, vars.$dark_purple, vars.$other_purple);
   display: flex;
@@ -18,6 +17,10 @@
 
   .text_container {
     width: 50%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 
     .text {
       width: 90%;
