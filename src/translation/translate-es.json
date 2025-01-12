@@ -118,6 +118,28 @@
     ]
   },
 
+  "contact": {
+    "title": "¡Hablemos!",
+    "description": "¿Tienes un proyecto en mente o necesitas ayuda con desarrollo web? <br> No dudes en escribirme. ¡Estoy listo para colaborar contigo!",
+    "gmail": [
+      {
+        "name": "👤 Tu nombre",
+        "email": "✉️ Tu correo electrónico",
+        "number": "☎️ Tu número de teléfono",
+        "message": "💬 Tu mensaje..."
+      }
+    ],
+    "whatsApp": {
+      "title": "WhatsApp",
+      "message": "Mensaje..."
+    },
+    "send": "Enviar",
+    "info": [
+      { "data": "jonathancp145@gmail.com" },
+      { "data": "jonathancp145@gmail.com" }
+    ]
+  },
+
   "footer": [
     {
       "phrase": "“Construyendo el futuro, una línea de código a la vez”",
