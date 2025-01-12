@@ -78,7 +78,7 @@
 
   .three {
     width: 40%;
-    height: 600px;
+    height: 500px;
     color: vars.$white;
     text-align: center;
     border-radius: 100%;
@@ -105,14 +105,32 @@
   .home_container {
     .content_section {
       .texts_container {
+        .title {
+          font-size: 45px;
+        }
+
         .subtitle {
-          width: 80%;
+          width: 85%;
+          font-size: 70px;
         }
         
         .paragraph {
-          width: 75%;
+          width: 80%;
+          font-size: 28px;
         }
       }
+
+      .icons_container {
+        .url_icon {
+          .icon {
+            width: 45px;
+          }
+        }
+      }
+    }
+
+    .three {
+      height: 400px;
     }
   }
 }

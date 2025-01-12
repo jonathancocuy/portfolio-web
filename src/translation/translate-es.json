@@ -129,10 +129,6 @@
         "message": "💬 Tu mensaje..."
       }
     ],
-    "whatsApp": {
-      "title": "WhatsApp",
-      "message": "Mensaje..."
-    },
     "send": "Enviar",
     "info": [
       { "data": "jonathancp145@gmail.com" },

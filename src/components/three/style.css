@@ -8,6 +8,7 @@
 }
 
 .canvas {
+  width: 00px;
   background: transparent;
   animation: fade-in 5s ease 1s;
 }
@@ -20,3 +21,5 @@
   height: 100%;
   pointer-events: none;
 }
+
+
