@@ -3,8 +3,8 @@ import XImg from "../../images/x.webp"
 import GithubImg from "../../images/github.webp";
 import LinkedInImg from "../../images/linkedin.webp";
 import data from "../../translation/translate-es.json";
-import Three from "../three/Three";
-import { Overlay } from "../three";
+/* import Three from "../three/Three";
+import { Overlay } from "../three"; */
 import "./home-style.scss";
 
 const home = data.home;
@@ -41,7 +41,7 @@ export const Home = () => {
         </div>
         <Icons />
       </section>
-      <aside className="three" id="three-container">
+      {/* <aside className="three" id="three-container">
         <>
           <Three
             spheres={[
@@ -61,7 +61,7 @@ export const Home = () => {
           />
           <Overlay />
         </>
-      </aside>
+      </aside> */}
     </div>
   );
 };

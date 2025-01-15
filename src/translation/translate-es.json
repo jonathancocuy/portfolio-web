@@ -130,9 +130,11 @@
       }
     ],
     "send": "Enviar",
+    "title_info": "Ponte en contacto",
     "info": [
-      { "data": "jonathancp145@gmail.com" },
-      { "data": "jonathancp145@gmail.com" }
+      { "data": "<span>📧</span> jonathancp145@gmail.com" },
+      { "data": "<span>📞</span> +57 3058754602" },
+      { "data": "<span>📍</span> Bogotá, Colombia" }
     ]
   },
 
