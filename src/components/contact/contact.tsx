@@ -44,6 +44,8 @@ export const Contact = () => {
     return partSpan;
   }
 
+  
+
   return (
     <div className="contact_container">
       <h1 className="contact_title">{contact.title}</h1>
