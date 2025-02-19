@@ -11,15 +11,31 @@ export const Navbar = () => {
   const header = data.header
   const contact = data.contact_navbar
   const location = useLocation();
-  const [active, setActive] = useState("");
-  const [isHovered, setIsHovered] = useState(false);
+  const [ active, setActive ] = useState("");
+  const [ isHovered, setIsHovered ] = useState(false);
+  const [ isMenuOpen, setIsMenuOpen ] = useState(false);
   
   useEffect(() => {
     const activeItem = data.header.find(item => getNavLink(item.content) === location.pathname);
     setActive(activeItem ? activeItem.content : "/");
   }, [location.pathname]);
-  
-  const itemClick = (item: string) => setActive(item);
+
+  const sideBar = () => {
+    const nav: any = document.querySelector(".navbar_list");
+    nav.classList.toggle("open");
+    setIsMenuOpen(!isMenuOpen);
+  };
+
+  const closeAutoSB = () => {
+    const nav: any = document.querySelector(".navbar_list");
+    nav.classList.remove("open");
+    setIsMenuOpen(false);
+  };
+
+  const itemClick = (item: string) => {
+    closeAutoSB();
+    setActive(item)
+  };
   const getNavLink = (content: string) => {
     if (content === "Inicio" || content === "Home") return "/";
     if (content === "Sobre Mí" || content === "About") return "/about";
@@ -31,12 +47,13 @@ export const Navbar = () => {
   
   return (
     <div className="navbar_container">
+      <div className={isMenuOpen ? "menu_toggle_close" : "menu_toggle_open"} onClick={sideBar}>{ isMenuOpen ? "✖" : "☰" }</div>
       <ul className="navbar_list">
         <a href="/" className="logo_container">
           <img src={PortfolioLogo} alt="Portfolio Logo" className="logo" />
         </a>
         {header.map((text, index) => (
-          <li className="list" key={index}>
+          <li className={`list ${isMenuOpen ? "open" : ""}`} key={index}>
             <Link
               id={text.content === "Contacto" ? "contact" : text.content === "Contact" ? "contact" : ""}
               className={`option ${active === text.content ? "active" : ""}`}

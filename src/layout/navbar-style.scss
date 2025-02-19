@@ -8,6 +8,30 @@
   position: fixed;
   display: flex;
   justify-content: center;
+
+  .menu_toggle_open {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-size: 40px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: white;
+    display: none;
+  }
+
+  .menu_toggle_close {
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-size: 40px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: white;
+    display: none;
+  }
   
   .navbar_list {
     width: 100%;
@@ -83,6 +107,47 @@
           color: vars.$very_dark_purple;
           background-color: vars.$light_purple;
           transition: background-color 0.3s ease-in-out;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 500px) {
+  .navbar_container {
+    .menu_toggle_open {
+      display: block;
+      
+      .navbar_list {
+        flex-direction: column;
+        
+        .logo_container {
+          padding-left: 0;
+          padding-right: 0;
+        }
+        
+        .contact_list {
+          display: flex;
+          gap: 10px;
+        }
+      }
+      
+    }
+
+    .menu_toggle_close {
+      display: block;
+
+      .navbar_list {
+        flex-direction: column;
+        
+        .logo_container {
+          padding-left: 0;
+          padding-right: 0;
+        }
+        
+        .contact_list {
+          display: flex;
+          gap: 10px;
         }
       }
     }
