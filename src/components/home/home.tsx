@@ -40,7 +40,6 @@ export const Home = () => {
         </div>
         <Icons />
       </section>
-      
       <aside className="image_container">
         <img className="image_principal" src={ImagePrincipal} alt="principal" />
       </aside>

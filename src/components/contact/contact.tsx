@@ -23,11 +23,11 @@ export const Contact = () => {
   function spanStyle(text: string) {
     const part = text.split("<span>");
     const style = {
-      fontSize: "25px",
-      border: "2px solid #C184FC",
-      borderRadius: "100%",
       padding: "6px",
-      marginRight: "16px" 
+      fontSize: "25px",
+      marginRight: "16px" ,
+      borderRadius: "100%",
+      border: "2px solid #C184FC"
     }
     const partSpan = part.map((part: string, id: number) => {
       if (id !== 0) {
@@ -39,12 +39,12 @@ export const Contact = () => {
           </React.Fragment>
         );
       }
+
       return part;
     });
+
     return partSpan;
   }
-
-  
 
   return (
     <div className="contact_container">

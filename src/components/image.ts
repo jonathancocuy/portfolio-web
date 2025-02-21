@@ -1,14 +1,14 @@
-import Angular from "../images/angular.webp";
-import Css from "../images/css.webp";
-import GitHub from "../images/github-logo.webp";
-import Html from "../images/html.webp";
 import Js from "../images/js.webp";
-import MySQL from "../images/mysql.webp";
-import Node from "../images/node-logo.webp";
-import React from "../images/react.webp";
+import Css from "../images/css.webp";
 import Scss from "../images/scss.webp";
-import Sql from "../images/sql-server.webp";
+import Html from "../images/html.webp";
+import MySQL from "../images/mysql.webp";
+import React from "../images/react.webp";
 import Ts from "../images/typescript.webp";
+import Sql from "../images/sql-server.webp";
+import Node from "../images/node-logo.webp";
+import Angular from "../images/angular.webp";
+import GitHub from "../images/github-logo.webp";
 import Wordpress from "../images/wordpress.webp";
 
 export const imageMap = [

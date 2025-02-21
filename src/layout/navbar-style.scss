@@ -9,28 +9,17 @@
   display: flex;
   justify-content: center;
 
-  .menu_toggle_open {
+  .menu_toggle_open, .menu_toggle_close {
     position: absolute;
-    left: 10px;
     top: 10px;
-    font-size: 40px;
+    right: 10px;
+    font-size: 35px;
+    border: none;
+    display: none;
+    color: white;
     cursor: pointer;
     background: none;
-    border: none;
-    color: white;
-    display: none;
-  }
-
-  .menu_toggle_close {
-    position: absolute;
-    left: 10px;
-    top: 10px;
-    font-size: 40px;
-    cursor: pointer;
-    background: none;
-    border: none;
-    color: white;
-    display: none;
+    transition: 1s;
   }
   
   .navbar_list {
@@ -76,86 +65,87 @@
         }
       }
     }
-
-    .contact_list {
-      height: 100%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-
-      .contact_option {
-        width: 100%;
-        height: 50%;
-        padding: 0 32px;
-        border-radius: 16px;
-        text-decoration: none;
-        color: vars.$very_dark_purple;
-        background-color: vars.$white;
-        display: flex;
-        text-align: center;
-        align-items: center;
-        justify-content: center;
-        gap: 10px;
-
-        .contact_icon {
-          width: 20px; 
-        }
-      
-        &:hover, &.active{
-          font-weight: 600;
-          color: vars.$very_dark_purple;
-          background-color: vars.$light_purple;
-          transition: background-color 0.3s ease-in-out;
-        }
-      }
-    }
   }
 }
 
 @media (max-width: 500px) {
   .navbar_container {
+    width: 100%;
+    min-height: 75px;
+    z-index: 10000;
+    align-items: start;
+  
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      backdrop-filter: blur(10px);
+      z-index: -1;
+    }
+
     .menu_toggle_open {
-      display: block;
+      display: flex;
+      justify-content: end;
     }
 
     .menu_toggle_close {
       z-index: 10000;
-      width: 90%;
+      right: 250px;
       display: flex;
       justify-content: end;
-
     }
 
     .navbar_list {
-      position: fixed;
       top: 0;
-      left: -400px;
-      width: 100%;
+      width: 80%;
+      right: -350px;
       height: 100%;
-      background-color: #0760c5;
-      overflow-x: hidden;
-      transition: 0.3s;
       z-index: 1000;
+      position: fixed;
+      transition: 0.9s;
+      padding-top: 70px;
+      overflow-x: hidden;
+      background-color: #0760c5;
+      align-items: start;
       flex-direction: column;
       justify-content: space-evenly;
-      align-items: center;
 
       &.open {
-        left: 0;
+        right: 0;
+      }
+
+      .list {
+        width: 90%;
+        height: 20%;
+
+        .option {
+          height: 100%;
+
+          &:hover, &.active {
+            width: 100%;
+            height: 100%;
+          }
+        }
       }
     }
       
-      .logo_container {
-        padding-left: 0;
-        padding-right: 0;
-      }
-      
-      .contact_list {
-        display: flex;
-        gap: 10px;
-        padding-left: 0 !important;
-      }
-
-
+    .logo_container {
+      display: none;
     }
+    
+    .contact_list {
+      min-height: 20%;
+      height: auto !important;
+      padding-left: 0 !important;
+      display: flex;
+      gap: 10px;
+
+      .contact_option {
+        height: 10px;
+      }
+    }
+  }
 }

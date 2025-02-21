@@ -1,20 +1,20 @@
 import React, { useState, useEffect } from "react";
-import data from "../../translation/translate-es.json";
 import "./about-style.scss";
+import AboutIMG from "../../images/neymar.webp"
+import data from "../../translation/translate-es.json";
 
 export const About = () => {
   const about = data.about[0];
   const [age, setAge] = useState(0);
 
-  // Función para calcular la edad
+  // Function for CalculateAge
   const calculateAge = (birthDate: any) => {
     const today = new Date();
     const birthDateObj = new Date(birthDate);
     let age = today.getFullYear() - birthDateObj.getFullYear();
     const monthDifference = today.getMonth() - birthDateObj.getMonth();
-    if (monthDifference < 0 || (monthDifference === 0 && today.getDate() < birthDateObj.getDate())) {
-      age--;
-    }
+
+    if (monthDifference < 0 || (monthDifference === 0 && today.getDate() < birthDateObj.getDate())) { age-- }
     return age;
   };
 
@@ -40,9 +40,7 @@ export const About = () => {
         const textoSinB = part.split("</b>")[0];
         return (
           <React.Fragment key={index}>
-            <span style={{ fontWeight: "600", color: "#C184FC" }}>
-              {textoSinB}
-            </span>
+            <span style={{ fontWeight: "600", color: "#C184FC" }}> {textoSinB} </span>
             {part.slice(textoSinB.length + 4)}
           </React.Fragment>
         );
@@ -62,11 +60,7 @@ export const About = () => {
 
   return (
     <div className="about_container">
-      <img
-        className="image_about"
-        src="https://media.revistagq.com/photos/5ca5fa83f4648860e1f49d9d/master/w_1600,c_limit/neymar_6785.jpg"
-        alt="Jonathan Cocuy"
-      />
+      <img className="image_about" src={AboutIMG} alt="Jonathan Cocuy" />
       <div className="text_container">
         <div className="text">
           <h3 className="title">{about.title}</h3>

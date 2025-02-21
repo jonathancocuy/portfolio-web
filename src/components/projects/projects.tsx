@@ -1,6 +1,7 @@
 import "./projects-style.scss";
 import data from "../../translation/translate-es.json";
 import GHBoxIcon from "../../images/github-boxicon.webp"
+import gameEdu from "../../images/gameEdutech.jpg"
 
 export const Projects = () => {
   const devs = data.projects.devs;
@@ -25,7 +26,7 @@ export const Projects = () => {
         <div className="projects_grid">
           {games.map((text) => (
             <div className="projects">
-              <img className="project_image" src="https://universidadeuropea.com/resources/media/images/juego-educacion-infantil-1200x630.original.jpg" alt={text.title} />
+              <img className="project_image" src={gameEdu} alt={text.title} />
               <h2 className="project_title">{text.title}</h2>
               <p className="project_description">{text.description}</p>
               <button className="link" onClick={() => linkGitHub(text.link)}>
@@ -41,7 +42,7 @@ export const Projects = () => {
         <div className="projects_grid">
           {devs.map((text) => (
             <div className="projects">
-              <img className="project_image" src="https://universidadeuropea.com/resources/media/images/juego-educacion-infantil-1200x630.original.jpg" alt={text.title} />
+              <img className="project_image" src={gameEdu} alt={text.title} />
               <h2 className="project_title">{text.title}</h2>
               <p className="project_description">{text.description}</p>
               <button className="link" onClick={() => linkGitHub(text.link)}>

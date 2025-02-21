@@ -140,12 +140,13 @@
 
 @media (max-width: 500px) {
   .home_container {
-    height: 100%;
-    padding-top: 120px;
+    height: 100vh;
+    padding-top: 100px;
     flex-direction: column;
 
     .content_section {
       width: 100%;
+      height: auto;
       padding: 20px;
 
       .texts_container {
@@ -172,7 +173,7 @@
 
     .image_container {
       .image_principal {
-        width: 340px;
+        width: 350px;
       }
     }
   }

@@ -2,17 +2,13 @@ import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 
 import data from "../translation/translate-es.json";
-import ContactIconWhite from "../images/contact-icon-white.webp"
-import ContactIconBlack from "../images/contact-icon-black.webp"
 import PortfolioLogo from "../images/portfolio-logo.webp"
 import "./navbar-style.scss";
 
 export const Navbar = () => { 
   const header = data.header
-  const contact = data.contact_navbar
   const location = useLocation();
   const [ active, setActive ] = useState("");
-  const [ isHovered, setIsHovered ] = useState(false);
   const [ isMenuOpen, setIsMenuOpen ] = useState(false);
   
   useEffect(() => {
@@ -60,24 +56,6 @@ export const Navbar = () => {
               onClick={() => itemClick(text.content)}
               to={getNavLink(text.content)}
             >
-              {text.content.toUpperCase()}
-            </Link>
-          </li>
-        ))}
-        {contact.map((text, index) => (
-          <li className="contact_list" key={index}>
-            <Link
-              className={`contact_option ${active === text.content ? "active" : ""}`}
-              onClick={() => itemClick(text.content)}
-              to={getNavLink(text.content)}
-              onMouseEnter={() => setIsHovered(true)}
-              onMouseLeave={() => setIsHovered(false)}
-            >
-              <img
-                src={isHovered ? ContactIconWhite : ContactIconBlack}
-                alt="Contact Icon"
-                className="contact_icon"
-              />
               {text.content.toUpperCase()}
             </Link>
           </li>

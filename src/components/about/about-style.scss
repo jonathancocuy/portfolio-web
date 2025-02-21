@@ -85,3 +85,50 @@
     }
   }
 }
+
+@media (max-width: 500px) {
+  .about_container {
+    height: 100%;
+    padding: 100px 10px 0 10px;
+    flex-direction: column;
+
+    .image_about {
+      width: 200px;
+    }
+
+    .text_container {
+      width: 100%;
+      height: 100%;
+      align-items: center;
+
+      .text {
+        width: 100%;
+
+        .title, .subtitle {
+          font-size: 26px;
+        }
+
+        .paragraph {
+          font-size: 16px;
+        }
+
+        .items_container {
+          grid-template-columns: repeat(1, 1fr);
+
+          .item {
+            font-size: 16px;
+          }
+        }
+
+      }
+
+      .button_container {
+        justify-content: center;
+
+        .button {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
