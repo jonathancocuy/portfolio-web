@@ -75,9 +75,12 @@ export const Experience = () => {
               <h3 className="job_title">{text.titleJob}</h3>  
             </a>
               <p className="job_date">{text.dateJob}</p>
+              <a className="url_image_job" href={urlJob(id)} target="_blank" rel="noopener noreferrer">
+                <img className="image_job" src={imgJobs(id)} alt={text.titleJob} />
+              </a>
             </div>
             <div className="description_container">
-              <a href={urlJob(id)} target="_blank" rel="noopener noreferrer">
+              <a className="url_image_job" href={urlJob(id)} target="_blank" rel="noopener noreferrer">
                 <img className="image_job" src={imgJobs(id)} alt={text.titleJob} />
               </a>
               <p className="description">{formatText(text.textJob)}</p>

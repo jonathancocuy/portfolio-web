@@ -212,3 +212,39 @@
     }
   }
 }
+
+@media (max-width: 500px) {
+  .projects_container {
+    .title {
+      padding: 24px;
+    }
+
+    .description {
+      width: 90%;
+    }
+
+    .games_section {
+      .games_title {
+        width: 100%;
+        padding-top: 50px;
+        text-align: center;
+      }
+
+      .projects_grid {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+
+    .other_projects {
+      .other_projects_title {
+        width: 100%;
+        padding-top: 50px;
+        text-align: center;
+      }
+
+      .projects_grid {
+        grid-template-columns: repeat(1, 1fr)
+      };
+    }
+  }
+}

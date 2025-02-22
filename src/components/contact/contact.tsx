@@ -69,7 +69,7 @@ export const Contact = () => {
             <input className="input_form" id="email" type="email" placeholder={text.email} required />
             <input className="input_form" id="number" type="number" placeholder={text.number} required />
             <textarea className="input_form" id="message" placeholder={text.message} required />
-            <button className="button">{contact.send}</button>
+            <button className="button">{ contact.send }</button>
           </form>
         ))}
       </div>

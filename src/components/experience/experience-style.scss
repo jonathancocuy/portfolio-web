@@ -96,6 +96,10 @@
           font-weight: 600;
           color: vars.$white;
         }
+
+        .url_image_job {
+          display: none;
+        }
       }
 
       .description_container {
@@ -124,4 +128,79 @@
       }
     }
   }
+}
+
+@media (max-width: 500px) {
+  .experience_container {
+    .knowledge_container {
+      .knowledge_title {
+        padding: 0 0 50px;
+      }
+
+      .knowledge_items_container {
+        width: 90%;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+
+        .items_container {
+          .image_logo {
+            width: 70px;
+          }
+
+          .item_text {
+            font-size: 16px;
+          }
+        }
+      }
+    }
+
+    .job_experience_container {
+      width: 100%;
+
+      .experience_title {
+        width: 100%;
+        padding: 50px 0;
+        font-size: 26px;
+        text-align: center;
+      }
+      
+      .jobs_container {
+        width: 90%;
+
+        .title_container {
+          flex-direction: column;
+
+          .url_image_job {
+            padding-top: 20px;
+            display: block;
+
+            .image_job {
+              height: 70px;
+              border-radius: 100%;
+              
+              &:hover {
+                transform: scale(1.05);
+                background: transparent;
+                box-shadow: vars.$shadow_icons;
+                transition: transform 0.3s ease-in-out;
+              }
+            }
+          }
+        }
+
+        .description_container {
+          .url_image_job {
+            display: none;
+          }
+
+          .description {
+            width: auto;
+            font-size: 16px;
+            padding: 16px 0 0;
+          }
+        }
+      }
+    }
+  }
+
 }

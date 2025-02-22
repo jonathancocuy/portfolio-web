@@ -129,3 +129,32 @@
   }
 }
 
+@media (max-width: 500px) {
+  .contact_container {
+    .contact_title {
+      padding: 0 0 50px;
+    }
+
+    .contact_description {
+      width: 90%;
+      font-size: 20px;
+    }
+
+    .contact_section {
+      flex-direction: column;
+
+      .contact_info {
+        width: 90%;
+
+        .image_info {
+          width: 200px;
+        }
+      }
+
+      .contact_form {
+        width: 90%;
+      }
+    }
+  }
+}
+
