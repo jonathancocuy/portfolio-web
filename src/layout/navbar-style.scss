@@ -32,6 +32,10 @@
     justify-content: start;
     gap: 10px;
 
+    .container_title {
+      display: none;
+    }
+
     .logo_container {
       padding-left: 15%;
       padding-right: 10%;
@@ -92,10 +96,11 @@
     }
 
     .menu_toggle_close {
+      width: 75%;
       z-index: 10000;
-      right: 250px;
       display: flex;
-      justify-content: end;
+      justify-content: start;
+      animation: displacementLeft 1s ease;
     }
 
     .navbar_list {
@@ -111,30 +116,49 @@
       background-color: #0760c5;
       align-items: start;
       flex-direction: column;
-      justify-content: space-evenly;
+
+      .container_title {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+
+        .navbar_list_title {
+          width: 90%;
+          font-size: 3em;
+          color: vars.$white;
+          text-align: center;
+          margin-bottom: 30px;
+          padding: 30px 0 15px;
+          border-bottom: 1px solid vars.$light_purple;
+        }
+      }
+
 
       &.open {
         right: 0;
       }
 
       .list {
-        width: 90%;
-        height: 20%;
-
+        width: 100%;
+        height: 3rem;
+        
         .option {
-          height: 100%;
-
+          padding: 0;
+          
           &:hover, &.active {
             width: 100%;
             height: 100%;
+            border-radius: 8px;
+            margin: 2rem;
           }
         }
       }
+
+      .logo_container {
+        display: none;
+      }
     }
       
-    .logo_container {
-      display: none;
-    }
     
     .contact_list {
       min-height: 20%;

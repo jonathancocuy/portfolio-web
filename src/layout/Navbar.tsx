@@ -43,11 +43,18 @@ export const Navbar = () => {
   
   return (
     <div className="navbar_container">
-      <div className={isMenuOpen ? "menu_toggle_close" : "menu_toggle_open"} onClick={sideBar}>{ isMenuOpen ? "✖" : "☰" }</div>
+      <div className={isMenuOpen ? "menu_toggle_close" : "menu_toggle_open"} onClick={sideBar}>
+        <span className="toggle">
+          { isMenuOpen ? "✖" : "☰" }
+        </span>
+      </div>
       <ul className="navbar_list">
         <a href="/" className="logo_container">
           <img src={PortfolioLogo} alt="Portfolio Logo" className="logo" />
         </a>
+        <div className="container_title"> 
+          <p className="navbar_list_title">{data.header_title}</p>
+        </div>
         {header.map((text, index) => (
           <li className={`list ${isMenuOpen ? "open" : ""}`} key={index}>
             <Link
@@ -56,7 +63,7 @@ export const Navbar = () => {
               onClick={() => itemClick(text.content)}
               to={getNavLink(text.content)}
             >
-              {text.content.toUpperCase()}
+              {text.content}
             </Link>
           </li>
         ))}

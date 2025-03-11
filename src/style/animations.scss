@@ -22,39 +22,48 @@
   }
 }
 
+@keyframes displacementLeft {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 75%;
+  }
+}
+
 @keyframes zoomWhatsApp {
   0%,
   100% {
-    transform: scale(1);
-    box-shadow: 0 0 10px #128c7e;
     border: none;
+    transform: scale(1);
     border-radius: 100%;
+    box-shadow: 0 0 10px #128c7e;
   }
   50% {
+    border: none;
+    border-radius: 100%;
     transform: scale(1.1);
     box-shadow: 0 0 10px #074d44;
-    border-radius: 100%;
-    border: none;
   }
 }
 
 @keyframes zoomForm {
   0% {
-    transform: scale(1);
-    box-shadow: 0 0 1px #3223dd;
     border: none;
+    transform: scale(1);
     border-radius: 100%;
+    box-shadow: 0 0 1px #3223dd;
   }
   50% {
-    box-shadow: 0 0 10px #4c41c6;
-    border-radius: 100%;
     border: none;
+    border-radius: 100%;
+    box-shadow: 0 0 10px #4c41c6;
   }
   100% {
-    transform: scale(1);
-    box-shadow: 0 0 1px #4c41c6;
-    border-radius: 100%;
     border: none;
+    transform: scale(1);
+    border-radius: 100%;
+    box-shadow: 0 0 1px #4c41c6;
   }
 }
 
