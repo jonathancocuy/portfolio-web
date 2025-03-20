@@ -1,13 +1,12 @@
 import React, { useState, useEffect } from "react";
 import "./about-style.scss";
-import AboutIMG from "../../images/neymar.webp"
-import data from "../../translation/translate-es.json";
+import ABOUT_IMAGE from "../../images/neymar.webp"
+import DATA from "../../translation/translate-es.json";
 
 export const About = () => {
-  const about = data.about[0];
+  const ABOUT = DATA.about[0];
   const [age, setAge] = useState(0);
 
-  // Function for CalculateAge
   const calculateAge = (birthDate: any) => {
     const today = new Date();
     const birthDateObj = new Date(birthDate);
@@ -19,8 +18,8 @@ export const About = () => {
   };
 
   useEffect(() => {
-    setAge(calculateAge(about.birthDate));
-  }, [about.birthDate]);
+    setAge(calculateAge(ABOUT.birthDate));
+  }, [ABOUT.birthDate]);
 
   function lineBreak(text: string) {
     const parts = text.split("<br>");
@@ -60,22 +59,22 @@ export const About = () => {
 
   return (
     <div className="about_container">
-      <img className="image_about" src={AboutIMG} alt="Jonathan Cocuy" />
+      <img className="image_about" src={ABOUT_IMAGE} alt="Jonathan Cocuy" />
       <div className="text_container">
         <div className="text">
-          <h3 className="title">{about.title}</h3>
-          <h5 className="subtitle">{about.subtitle}</h5>
-          <p className="paragraph">{lineBreak(about.paragraph)}</p>
+          <h3 className="title">{ABOUT.title}</h3>
+          <h5 className="subtitle">{ABOUT.subtitle}</h5>
+          <p className="paragraph">{lineBreak(ABOUT.paragraph)}</p>
           <hr />
           <div className="items_container">
-            <p className="item">{textBold(about.item1)}</p>
-            <p className="item">{textBold(about.item2)}</p>
-            <p className="item">{textBold(about.item3)}<span>{age}</span></p>
-            <p className="item">{textBold(about.item4)}</p>
+            <p className="item">{textBold(ABOUT.item1)}</p>
+            <p className="item">{textBold(ABOUT.item2)}</p>
+            <p className="item">{textBold(ABOUT.item3)}<span>{age}</span></p>
+            <p className="item">{textBold(ABOUT.item4)}</p>
           </div>
         </div>
         <div className="button_container">
-          <button className="button" onClick={downloadCV}>{about.button}</button>
+          <button className="button" onClick={downloadCV}>{ABOUT.button}</button>
         </div>
       </div>
     </div>

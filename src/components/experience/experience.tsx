@@ -1,14 +1,14 @@
 import React from "react";
-import data from "../../translation/translate-es.json";
+import DATA from "../../translation/translate-es.json";
 import { imageMap } from "../image";
 import "./experience-style.scss";
 
-import Kuepa from "../../images/kuepa.webp"
-import DapMarket from "../../images/dapmarket.webp"
-import Valemas from "../../images/valemas.webp"
+import KUEPA from "../../images/kuepa.webp"
+import DAPMARKET from "../../images/dapmarket.webp"
+import VALEMAS from "../../images/valemas.webp"
 
 export const Experience = () => {
-  const experience = data.experience.jobs;
+  const EXPERIENCE = DATA.experience.jobs;
 
   function formatText(text: string) {
     const parts = text.split("<br>");
@@ -41,21 +41,21 @@ export const Experience = () => {
 
   const imgJobs = (id: number) => {
     switch (id) {
-      case 0: return Kuepa;
-      case 1: return DapMarket;
-      case 2: return Valemas;
+      case 0: return KUEPA;
+      case 1: return DAPMARKET;
+      case 2: return VALEMAS;
       default: return undefined;
     }
   };
 
   const urlJob = (id: number) => {
-    return experience[id]?.urlJob || "#";
+    return EXPERIENCE[id]?.urlJob || "#";
   };
   
   return (
     <div className="experience_container">
       <div className="knowledge_container">
-        <h2 className="knowledge_title">{data.experience.title1}</h2>
+        <h2 className="knowledge_title">{DATA.experience.title1}</h2>
         <div className="knowledge_items_container">
           {imageMap.map((item, index) => (
             <div key={index} className="items_container">
@@ -67,8 +67,8 @@ export const Experience = () => {
       </div>
   
       <div className="job_experience_container">
-        <h2 className="experience_title">{data.experience.title2}</h2>
-        {experience.map((text, id) => (
+        <h2 className="experience_title">{DATA.experience.title2}</h2>
+        {EXPERIENCE.map((text, id) => (
           <div key={id} className="jobs_container">
             <div className="title_container">
             <a className="url_title" href={urlJob(id)} target="_blank" rel="noopener noreferrer">

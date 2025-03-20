@@ -1,13 +1,12 @@
 import React from "react";
 import "./contact-style.scss";
-/* import sweetAlert from "sweetalert"; */
-import data from "../../translation/translate-es.json";
-import ContactSection from "../../images/contact-section.webp"
+import DATA from "../../translation/translate-es.json";
+import CONTACT_SECTION from "../../images/contact-section.webp"
 
 export const Contact = () => {
-  const contact = data.contact;
-  const formData = contact.gmail;
-  const formInfo = contact.info;
+  const CONTACT = DATA.contact;
+  const FORM_DATA = CONTACT.gmail;
+  const FORM_INFO = CONTACT.info;
 
   function lineBreak(text: string) {
     const parts = text.split("<br>");
@@ -48,28 +47,28 @@ export const Contact = () => {
 
   return (
     <div className="contact_container">
-      <h1 className="contact_title">{contact.title}</h1>
-      <h3 className="contact_description">{lineBreak(contact.description)}</h3>
+      <h1 className="contact_title">{CONTACT.title}</h1>
+      <h3 className="contact_description">{lineBreak(CONTACT.description)}</h3>
       <div className="contact_section">
         <div className="contact_info">
-          <img className="image_info" src={ContactSection} alt={contact.title_info} />
-          <h3 className="contact_title_info">{contact.title_info}</h3> 
+          <img className="image_info" src={CONTACT_SECTION} alt={CONTACT.title_info} />
+          <h3 className="contact_title_info">{CONTACT.title_info}</h3> 
           <div className="contact_form_info">
             <hr /> 
-            {formInfo.map((info, id) => (
+            {FORM_INFO.map((info, id) => (
               <ul className="list_container" key={id}>
                 <li className="list">{spanStyle(info.data)}</li>
               </ul>
             ))}
           </div>
         </div>
-        {formData.map((text, id) => (
+        {FORM_DATA.map((text, id) => (
           <form key={id} className="contact_form">
             <input className="input_form" id="name" type="text" placeholder={text.name} required />
             <input className="input_form" id="email" type="email" placeholder={text.email} required />
             <input className="input_form" id="number" type="number" placeholder={text.number} required />
             <textarea className="input_form" id="message" placeholder={text.message} required />
-            <button className="button">{ contact.send }</button>
+            <button className="button">{ CONTACT.send }</button>
           </form>
         ))}
       </div>

@@ -1,12 +1,12 @@
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import { Navbar } from "./layout/Navbar";
+import { Footer } from "./layout/Footer";
 import { Home } from "./components/home/home";
 import { About } from "./components/about/about";
+import { Contact } from "./components/contact/contact";
+import { NotFound } from "./components/notfound/notfound";
 import { Projects } from "./components/projects/projects";
 import { Experience } from "./components/experience/experience";
-import { Contact } from "./components/contact/contact";
-import { Navbar } from "./layout/Navbar";
-import { NotFound } from "./components/notfound/notfound";
-import { Footer } from "./layout/Footer";
 
 function App () { 
   return (

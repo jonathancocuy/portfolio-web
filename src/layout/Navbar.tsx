@@ -1,18 +1,19 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 
-import data from "../translation/translate-es.json";
-import PortfolioLogo from "../images/portfolio-logo.webp"
+import DATA from "../translation/translate-es.json";
+import PORTFOLIO_LOGO from "../images/portfolio-logo.webp"
 import "./navbar-style.scss";
 
 export const Navbar = () => { 
-  const header = data.header
+  const HEADER = DATA.header;
+  const HEADER_TITLE = DATA.header_title;
   const location = useLocation();
   const [ active, setActive ] = useState("");
   const [ isMenuOpen, setIsMenuOpen ] = useState(false);
   
   useEffect(() => {
-    const activeItem = data.header.find(item => getNavLink(item.content) === location.pathname);
+    const activeItem = DATA.header.find(item => getNavLink(item.content) === location.pathname);
     setActive(activeItem ? activeItem.content : "/");
   }, [location.pathname]);
 
@@ -50,12 +51,12 @@ export const Navbar = () => {
       </div>
       <ul className="navbar_list">
         <a href="/" className="logo_container">
-          <img src={PortfolioLogo} alt="Portfolio Logo" className="logo" />
+          <img src={PORTFOLIO_LOGO} alt="Portfolio Logo" className="logo" />
         </a>
         <div className="container_title"> 
-          <p className="navbar_list_title">{data.header_title}</p>
+          <p className="navbar_list_title">{HEADER_TITLE}</p>
         </div>
-        {header.map((text, index) => (
+        {HEADER.map((text, index) => (
           <li className={`list ${isMenuOpen ? "open" : ""}`} key={index}>
             <Link
               id={text.content === "Contacto" ? "contact" : text.content === "Contact" ? "contact" : ""}

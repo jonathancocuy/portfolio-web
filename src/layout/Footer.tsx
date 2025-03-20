@@ -1,35 +1,36 @@
-import data from "../translation/translate-es.json";
 import "./footer-style.scss";
 import { Icons } from "../components/home/home";
-import PhoneIcon from "../images/phone.webp";
-import EmailIcon from "../images/email.webp";
-import LocationIcon from "../images/location.webp";
-import PortfolioLogo from "../images/portfolio-logo.webp";
+
+import DATA from "../translation/translate-es.json";
+import PHONE_ICON from "../images/phone.webp";
+import EMAIL_ICON from "../images/email.webp";
+import LOCATION_ICON from "../images/location.webp";
+import PORFOLIO_ICON from "../images/portfolio-logo.webp";
 
 export function Footer() {
-  const footer = data.footer;
+  const FOOTER = DATA.footer;
 
   return (
     <div className="container_footer">
-      {footer.map((text, index) => (
+      {FOOTER.map((text, index) => (
         <div key={index} className="footer_content">
           <div className="phrase">
-            <img src={PortfolioLogo} alt="Portfolio Logo" className="logo" />
+            <img src={PORFOLIO_ICON} alt="Portfolio Logo" className="logo" />
             <p className="text">{text.phrase}</p>
           </div>
           <div className="contact">
             <h3 className="title">{text.contact.title}</h3>
             <div className="contact_text">
               <p className="text">
-                <img src={PhoneIcon} alt="Phone Icon" className="icon" />
+                <img src={PHONE_ICON} alt="Phone Icon" className="icon" />
                 {text.contact.phone_number}
               </p>
               <p className="text">
-                <img src={EmailIcon} alt="Email Icon" className="icon" />
+                <img src={EMAIL_ICON} alt="Email Icon" className="icon" />
                 {text.contact.email}
               </p>
               <p className="text">
-                <img src={LocationIcon} alt="Location Icon" className="icon" />
+                <img src={LOCATION_ICON} alt="Location Icon" className="icon" />
                 {text.contact.location}
               </p>
             </div>
@@ -42,7 +43,7 @@ export function Footer() {
       ))}
       <div className="copyright">
         <p className="text">
-          &copy;{new Date().getFullYear()} &nbsp; {footer[0].description}
+          &copy;{new Date().getFullYear()} &nbsp; {FOOTER[0].description}
         </p>
       </div>
     </div>

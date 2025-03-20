@@ -13,13 +13,13 @@
     position: absolute;
     top: 10px;
     right: 10px;
-    font-size: 35px;
     border: none;
     display: none;
     color: white;
-    cursor: pointer;
-    background: none;
     transition: 1s;
+    cursor: pointer;
+    font-size: 35px;
+    background: none;
   }
   
   .navbar_list {
@@ -75,8 +75,8 @@
 @media (max-width: 500px) {
   .navbar_container {
     width: 100%;
-    min-height: 75px;
     z-index: 10000;
+    min-height: 75px;
     align-items: start;
   
     &::before {
@@ -133,7 +133,6 @@
         }
       }
 
-
       &.open {
         right: 0;
       }
@@ -158,7 +157,6 @@
         display: none;
       }
     }
-      
     
     .contact_list {
       min-height: 20%;
