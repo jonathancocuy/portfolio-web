@@ -114,6 +114,12 @@
             border-radius: 100%;
             background-color: vars.$white;
           }
+
+          .preview_image {
+            width: 15px;
+            border: none;
+            border-radius: 100%;
+          }
         }
       }
     }
@@ -181,13 +187,13 @@
   
         .link {
           width: 100%;
-          padding: 4px;
           border: none;
+          padding: 4px;
           font-size: 16px;
           margin-top: 10px;
           color: vars.$white;
-          border-radius: 8px;
           text-align: center;
+          border-radius: 8px;
           text-decoration: underline;
           background-color: vars.$box_purple;
           display: flex;
@@ -197,8 +203,8 @@
   
           &:hover {
             cursor: pointer;
-            transition: 0.5s ease;
-            transform: scale(1.03);
+            transition: 0.1s ease;
+            transform: scale(1.01);
           }
   
           .link_image {

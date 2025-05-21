@@ -1,8 +1,9 @@
 import React, { useRef, useState } from "react";
 import "./contact-style.scss";
+import emailjs from "@emailjs/browser";
 import DATA from "../../translation/translate-es.json";
 import CONTACT_SECTION from "../../images/contact-section.webp";
-import emailjs from "@emailjs/browser";
+import Swal from 'sweetalert2'
 
 export const Contact = () => {
   const CONTACT = DATA.contact;
@@ -11,7 +12,7 @@ export const Contact = () => {
 
   const [name, setName] = useState<string>("");
   const [email, setEmail] = useState<string>("");
-  const [number, setNumber] = useState<number>();
+  const [number, setNumber] = useState<string>("");
   const [message, setMessage] = useState<string>("");
 
   function lineBreak(text: string) {
@@ -65,8 +66,17 @@ export const Contact = () => {
       })
       .then(
         () => {
-          console.log("SUCCESS");
-          alert("mE")
+          Swal.fire({
+            title: "Mensaje enviado",
+            text: "Me contactaré lo más pronto posible",
+            showConfirmButton: false,
+            timer: 1250,
+            icon: "success"
+          });
+          setName("");
+          setEmail("")
+          setNumber("")
+          setMessage("")
         },
         (error) => {
           console.log("FAILED", error.text);
@@ -124,19 +134,19 @@ export const Contact = () => {
               className="input_form"
               value={number}
               placeholder={text.number}
-              onChange={(e) => setNumber(Number(e.target.value))}
+              onChange={(e) => setNumber((e.target.value))}
               required
             />
             <textarea
               id="message"
-              name="message"
+              name="user_message"
               className="input_form"
               value={message}
               placeholder={text.message}
               onChange={(e) => setMessage(e.target.value)}
               required
             />
-            <button className="button" type="button">{ CONTACT.send }</button>
+            <button className="button" type="submit">{ CONTACT.send }</button>
           </form>
         ))}
       </div>

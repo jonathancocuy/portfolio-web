@@ -1,5 +1,7 @@
 import "./projects-style.scss";
+import DND_GAME from "../../images/drag-and-drop-game.webp"
 import GAME_EDU from "../../images/gameEdutech.jpg"
+import PREVIEW from "../../images/preview.webp"
 import DATA from "../../translation/translate-es.json";
 import GH_BOX_ICON from "../../images/github-boxicon.webp"
 
@@ -17,7 +19,7 @@ export const Projects = () => {
       link.click();
     }
   };
-  
+
   return (
     <div className="projects_container">
       <h1 className="title">{DATA.projects.title}</h1>
@@ -27,12 +29,16 @@ export const Projects = () => {
         <div className="projects_grid">
           {GAMES.map((text) => (
             <div className="projects">
-              <img className="project_image" src={GAME_EDU} alt={text.title} />
+              <img className="project_image" src={DND_GAME} alt={text.title} />
               <h2 className="project_title">{text.title}</h2>
               <p className="project_description">{text.description}</p>
               <button className="link" onClick={() => linkGitHub(text.link)}>
                 <img className="link_image" src={GH_BOX_ICON} alt={text.title_link}/>
                 {text.title_link}
+              </button>
+              <button className="link" onClick={() => linkGitHub(text.link_preview)}>
+                <img className="preview_image" src={PREVIEW} alt={text.preview}/>
+                {text.preview }
               </button>
             </div>
           ))}
@@ -49,6 +55,10 @@ export const Projects = () => {
               <button className="link" onClick={() => linkGitHub(text.link)}>
                 <img className="link_image" src={GH_BOX_ICON} alt={text.title_link}/>
                 {text.title_link}
+              </button>
+              <button className="link" onClick={() => linkGitHub(text.link_preview)}>
+                <img className="preview_image" src={PREVIEW} alt={text.preview}/>
+                {text.preview }
               </button>
             </div>
           ))}

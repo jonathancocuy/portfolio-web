@@ -84,31 +84,9 @@
         "title": "Arrastre",
         "description": "Juego interactivo que desafía a los usuarios a arrastrar y soltar elementos en posiciones específicas.",
         "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/DragGame"
-      },
-      {
-        "title": "Selección",
-        "description": "Juego interactivo donde los usuarios deben seleccionar opciones correctas entre varias alternativas.",
-        "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/SelectionGame"
-      },
-      {
-        "title": "Relacionar",
-        "description": "Juego interactivo que desafía a los usuarios a relacionar elementos entre dos grupos, como imágenes, palabras o conceptos.",
-        "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/RelationshipGame"
-      },
-      {
-        "title": "Sopa de letras",
-        "description": "Juego clásico que consiste en encontrar palabras ocultas dentro de una cuadrícula de letras.",
-        "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/WordSearchGame"
-      },
-      {
-        "title": "Memoria",
-        "description": "Juego interactivo donde los usuarios deben encontrar pares de elementos iguales ocultos tras tarjetas.",
-        "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/MemoryGame"
+        "link": "https://github.com/jonathanCocuy/DragAndDropGame",
+        "preview": "Previsualización",
+        "link_preview": "https://drag-and-drop-game-khaki.vercel.app/"
       }
     ],
     "devs": [
@@ -116,7 +94,9 @@
         "title": "Chat Socket",
         "description": "Juego interactivo que desafía a los usuarios a arrastrar y soltar elementos en posiciones específicas.",
         "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/DragGame"
+        "link": "https://github.com/jonathanCocuy/DragGame",
+        "preview": "Previsualización",
+        "link_preview": ""
       }
     ]
   },
