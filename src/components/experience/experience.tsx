@@ -2,6 +2,7 @@ import React from "react";
 import DATA from "../../translation/translate-es.json";
 import { imageMap } from "../image";
 import "./experience-style.scss";
+import { SpotlightCard } from "../ui/SpotlightCard"; // Importamos el nuevo componente
 
 import KUEPA from "../../images/kuepa.webp"
 import DAPMARKET from "../../images/dapmarket.webp"
@@ -9,35 +10,6 @@ import VALEMAS from "../../images/valemas.webp"
 
 export const Experience = () => {
   const EXPERIENCE = DATA.experience.jobs;
-
-  function formatText(text: string) {
-    const parts = text.split("<br>");
-    const formattedParts = parts.map((part: string, index: number) => {
-      if (!part.includes("<b>")) {
-        return (
-          <React.Fragment key={index}>
-            {part}
-            <br />
-          </React.Fragment>
-        );
-      } else {
-        const boldIndex = part.indexOf("<b>");
-        const textBeforeBold = part.slice(0, boldIndex);
-        const boldText = part.slice(boldIndex + 3, part.indexOf("</b>"));
-        const textAfterBold = part.slice(part.indexOf("</b>") + 4);
-        return (
-          <React.Fragment key={index}>
-            {textBeforeBold}
-            <span style={{ fontWeight: "600", color: "#C184FC" }}>{boldText}</span>
-            {textAfterBold}
-            <br />
-          </React.Fragment>
-        );
-      }
-    });
-
-    return formattedParts;
-  }
 
   const imgJobs = (id: number) => {
     switch (id) {
@@ -54,40 +26,60 @@ export const Experience = () => {
   
   return (
     <div className="experience_container">
-      <div className="knowledge_container">
-        <h2 className="knowledge_title">{DATA.experience.title1}</h2>
-        <div className="knowledge_items_container">
+      <section className="skills_section">
+        <h2 className="section_title">
+          <span className="accent_line"></span>
+          {DATA.experience.title1}
+        </h2>
+        <div className="skills_grid">
           {imageMap.map((item, index) => (
-            <div key={index} className="items_container">
-              <img src={item.image}  alt={item.text} className="image_logo" style={{ borderRadius: item.borderRadius }} />
-              <p className="item_text">{item.text}</p>
+            // Usamos SpotlightCard en lugar de un div normal
+            <SpotlightCard key={index} className="skill_card_wrapper">
+               <div className="skill_content">
+                <div className="icon_wrapper">
+                  <img src={item.image} alt={item.text} className="skill_icon" style={{ borderRadius: item.borderRadius }} />
+                </div>
+                <p className="skill_name">{item.text}</p>
+               </div>
+            </SpotlightCard>
+          ))}
+        </div>
+      </section>
+  
+      <section className="timeline_section">
+        <h2 className="section_title">
+          <span className="accent_line"></span>
+          {DATA.experience.title2}
+        </h2>
+        
+        <div className="timeline">
+          {EXPERIENCE.map((job, id) => (
+            <div key={id} className="timeline_item">
+              <div className="timeline_dot"></div>
+              {/* Envolvemos el contenido del timeline también */}
+              <SpotlightCard className="timeline_content">
+                <div className="job_header">
+                  <div className="company_info">
+                    <a href={urlJob(id)} target="_blank" rel="noopener noreferrer" className="company_logo_link">
+                      <img className="company_logo" src={imgJobs(id)} alt={job.titleJob} />
+                    </a>
+                    <div className="title_wrapper">
+                      <a href={urlJob(id)} target="_blank" rel="noopener noreferrer" className="job_title">
+                        {job.titleJob}
+                      </a>
+                      <span className="job_date">{job.dateJob}</span>
+                    </div>
+                  </div>
+                </div>
+                
+                <div className="job_description">
+                  <span dangerouslySetInnerHTML={{ __html: job.textJob }} />
+                </div>
+              </SpotlightCard>
             </div>
           ))}
         </div>
-      </div>
-  
-      <div className="job_experience_container">
-        <h2 className="experience_title">{DATA.experience.title2}</h2>
-        {EXPERIENCE.map((text, id) => (
-          <div key={id} className="jobs_container">
-            <div className="title_container">
-            <a className="url_title" href={urlJob(id)} target="_blank" rel="noopener noreferrer">
-              <h3 className="job_title">{text.titleJob}</h3>  
-            </a>
-              <p className="job_date">{text.dateJob}</p>
-              <a className="url_image_job" href={urlJob(id)} target="_blank" rel="noopener noreferrer">
-                <img className="image_job" src={imgJobs(id)} alt={text.titleJob} />
-              </a>
-            </div>
-            <div className="description_container">
-              <a className="url_image_job" href={urlJob(id)} target="_blank" rel="noopener noreferrer">
-                <img className="image_job" src={imgJobs(id)} alt={text.titleJob} />
-              </a>
-              <p className="description">{formatText(text.textJob)}</p>
-            </div>
-          </div>
-        ))}
-      </div>
+      </section>
     </div>
   );
 };

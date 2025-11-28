@@ -1,263 +1,281 @@
 @use "../../style/styles.scss" as vars;
 
 .projects_container {
+  padding: 120px 20px;
+  background-color: vars.$very_dark_purple;
+  min-height: 100vh;
   width: 100%;
-  height: auto;
-  padding-top: 70px;
-  background: linear-gradient(to bottom left, vars.$very_dark_purple, vars.$purple);
-  display: flex;
-  align-items: center;
-  flex-direction: column;
-  gap: 2%;
+  position: relative;
+  overflow-x: hidden;
 
-  .title {
-    padding: 82px;
-    font-size: 32px;
-    font-weight: 600;
-    color: vars.$white;
+  .projects_header {
     text-align: center;
-  }
+    margin-bottom: 100px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
 
-  .description {
-    width: 50%;
-    font-size: 20px;
-    line-height: 1.5;
-    color: vars.$white;
-    text-align: center;
-  }
-
-  .games_section {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    justify-content: center;
-
-    .games_title {
-      width: 55%;
-      font-size: 32px;
-      font-weight: 600;
-      text-align: start;
-      padding: 30px 0 30px 0;
-      color: vars.$heart_purple;
-    }
-
-    .projects_grid {
-      padding: 10px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-  
-      .projects {
-        width: 300px;
-        padding: 10px;
-        border-radius: 8px;
-        border: none;
-        box-shadow: vars.$shadow_box;
-        background: vars.$light_purple;
-        display: flex;
-        text-align: start;
-        align-items: center;
-        flex-direction: column;
-        justify-content: space-between;
-        gap: 5px;
-  
-        .project_image {
-          width: 280px;
-          border-radius: 8px;
-        }
-  
-        .project_title {
-          width: 100%;
-          font-weight: 600;
-          text-align: start;
-          padding: 5px 0 5px 0;
-          color: vars.$box_purple;
-        }
-  
-        .description_image {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 2%;
-  
-          .project_description {
-            color: vars.$white;
-          }
-        }
-  
-        .link {
-          width: 100%;
-          padding: 4px;
-          border: none;
-          font-size: 16px;
-          margin-top: 10px;
-          color: vars.$white;
-          border-radius: 8px;
-          text-align: center;
-          text-decoration: underline;
-          background-color: vars.$box_purple;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 10px;
-  
-          &:hover {
-            cursor: pointer;
-            transition: 0.5s ease;
-            transform: scale(1.03);
-          }
-  
-          .link_image {
-            width: 15px;
-            border: none;
-            border-radius: 100%;
-            background-color: vars.$white;
-          }
-
-          .preview_image {
-            width: 15px;
-            border: none;
-            border-radius: 100%;
-          }
-        }
-      }
-    }
-  }
-
-  .other_projects {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-    justify-content: center;
-
-    .other_projects_title {
-      width: 55%;
-      font-size: 32px;
-      font-weight: 600;
-      text-align: start;
-      padding: 30px 0 30px 0;
-      color: vars.$heart_purple;
-    }
-
-    .projects_grid {
-      padding: 10px;
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-  
-      .projects {
-        width: 300px;
-        padding: 10px;
-        border-radius: 8px;
-        border: none;
-        box-shadow: vars.$shadow_box;
-        background: vars.$light_purple;
-        display: flex;
-        text-align: start;
-        align-items: center;
-        flex-direction: column;
-        justify-content: space-between;
-        gap: 5px;
-  
-        .project_image {
-          width: 280px;
-          border-radius: 8px;
-        }
-  
-        .project_title {
-          width: 100%;
-          font-weight: 600;
-          text-align: start;
-          padding: 5px 0 5px 0;
-          color: vars.$box_purple;
-        }
-  
-        .description_image {
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 2%;
-  
-          .project_description {
-            color: vars.$white;
-          }
-        }
-  
-        .link {
-          width: 100%;
-          border: none;
-          padding: 4px;
-          font-size: 16px;
-          margin-top: 10px;
-          color: vars.$white;
-          text-align: center;
-          border-radius: 8px;
-          text-decoration: underline;
-          background-color: vars.$box_purple;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          gap: 10px;
-  
-          &:hover {
-            cursor: pointer;
-            transition: 0.1s ease;
-            transform: scale(1.01);
-          }
-  
-          .link_image {
-            width: 15px;
-            border: none;
-            border-radius: 100%;
-            background-color: vars.$white;
-          }
-
-          .preview_image {
-            width: 15px;
-            border: none;
-            border-radius: 100%;
-            background-color: vars.$white;
-          }
-        }
-      }
-    }
-  }
-}
-
-@media (max-width: 500px) {
-  .projects_container {
     .title {
-      padding: 24px;
+      font-size: 3.5rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      background: linear-gradient(to right, vars.$white, vars.$purple);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
     }
 
     .description {
-      width: 90%;
+      font-size: 1.2rem;
+      color: rgba(vars.$white, 0.7);
+      line-height: 1.6;
+    }
+  }
+
+  .section_title {
+    font-size: 2rem;
+    color: vars.$white;
+    margin-bottom: 60px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-left: 5%;
+
+    .title_accent {
+      width: 40px;
+      height: 4px;
+      background: vars.$purple;
+      border-radius: 2px;
+    }
+  }
+
+  .projects_list {
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-bottom: 120px;
+  }
+
+  .project_item {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    position: relative;
+
+    // Efecto Zig-Zag
+    &:nth-child(even) {
+      flex-direction: row-reverse;
+      
+      .project_content {
+        text-align: right;
+        align-items: flex-end;
+        
+        .project_actions {
+            justify-content: flex-end;
+        }
+      }
     }
 
-    .games_section {
-      .games_title {
-        width: 100%;
-        padding-top: 50px;
-        text-align: center;
+    .project_image_wrapper {
+      flex: 1.2;
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+      transition: transform 0.5s ease;
+      aspect-ratio: 16/9;
+
+      &::after {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(to bottom, transparent 0%, rgba(vars.$very_dark_purple, 0.2) 100%);
+        pointer-events: none;
       }
 
-      .projects_grid {
-        grid-template-columns: repeat(1, 1fr);
+      .project_image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.7s ease;
+      }
+
+      .image_glow {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        width: 120%;
+        height: 120%;
+        background: radial-gradient(circle, rgba(vars.$purple, 0.15) 0%, transparent 70%);
+        filter: blur(40px);
+        z-index: -1;
+        pointer-events: none;
+      }
+
+      &:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 30px 60px rgba(vars.$purple, 0.2);
+
+        .project_image {
+          transform: scale(1.05);
+        }
       }
     }
 
-    .other_projects {
-      .other_projects_title {
-        width: 100%;
-        padding-top: 50px;
-        text-align: center;
+    .project_content {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      z-index: 2;
+
+      .project_title {
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: vars.$white;
+        line-height: 1.2;
+        background: linear-gradient(to right, vars.$white, vars.$light_purple);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
       }
 
-      .projects_grid {
-        grid-template-columns: repeat(1, 1fr)
-      };
+      .project_description {
+        font-size: 1.1rem;
+        color: rgba(vars.$white, 0.8);
+        line-height: 1.7;
+      }
+
+      .project_actions {
+        display: flex;
+        gap: 16px;
+        margin-top: 10px;
+        flex-wrap: wrap;
+
+        .action_button {
+            flex: unset;
+            min-width: 140px;
+            padding: 14px 24px;
+            border: none;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+            line-height: 1;
+  
+            .button_icon {
+                width: 18px;
+                height: 18px;
+                display: block;
+                object-fit: contain;
+                transition: transform 0.3s ease;
+            }
+
+            &.primary {
+                background: vars.$white;
+                color: vars.$very_dark_purple;
+                
+                &:hover {
+                    transform: translateY(-3px);
+                    box-shadow: 0 10px 20px rgba(255, 255, 255, 0.2);
+                    background: vars.$light_purple;
+                }
+            }
+
+            &.secondary {
+                background: rgba(255, 255, 255, 0.05);
+                color: vars.$white;
+                border: 1px solid rgba(255, 255, 255, 0.1);
+                backdrop-filter: blur(10px);
+
+                &:hover:not(.disabled) {
+                    background: rgba(255, 255, 255, 0.1);
+                    border-color: vars.$white;
+                    transform: translateY(-3px);
+                }
+            }
+
+            &.disabled {
+                opacity: 0.5;
+                cursor: not-allowed;
+            }
+        }
+      }
+    }
+  }
+
+  // Responsive Design
+  @media (max-width: 1024px) {
+    .projects_list {
+        gap: 80px;
+    }
+    
+    .project_item {
+        gap: 40px;
+        
+        .project_image_wrapper {
+            flex: 1;
+        }
+        
+        .project_title {
+            font-size: 2rem;
+        }
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 80px 20px;
+
+    .projects_header {
+        .title {
+            font-size: 2.5rem;
+        }
+    }
+
+    .projects_list {
+        gap: 60px;
+    }
+
+    .project_item {
+        flex-direction: column !important; // Forzar columna siempre
+        align-items: flex-start;
+        gap: 30px;
+
+        .project_image_wrapper {
+            width: 100%;
+            aspect-ratio: 16/10;
+        }
+
+        .project_content {
+            width: 100%;
+            text-align: left !important;
+            align-items: flex-start !important;
+
+            .project_title {
+                font-size: 1.8rem;
+            }
+
+            .project_description {
+                font-size: 1rem;
+            }
+
+            .project_actions {
+                justify-content: flex-start !important;
+                width: 100%;
+
+                .action_button {
+                    flex: 1;
+                }
+            }
+        }
     }
   }
 }

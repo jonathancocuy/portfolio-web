@@ -1,146 +1,189 @@
 @use "../style/styles.scss" as vars;
 
-.container_footer {
+.footer_container {
   width: 100%;
-  text-align: center;
-  align-content: center;
-  background-color: vars.$heart_purple;
+  background-color: #050208; // Even darker than very_dark_purple
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 
-  .footer_content {
+  .footer_content_wrapper {
     width: 100%;
-    padding: 10px;
+    max-width: 1200px;
+    padding: 0 20px 60px;
     display: grid;
-    text-align: center;
-    align-content: center;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
 
-    .phrase {
+    .brand_column {
       display: flex;
-      align-items: center;
       flex-direction: column;
-      justify-content: center;
+      gap: 20px;
 
-      .logo {
-        height: 50px;
+      .logo_wrapper {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+
+        .brand_logo {
+          height: 40px;
+          width: auto;
+        }
+
+        .brand_name {
+          font-size: 1.5rem;
+          font-weight: 700;
+          color: vars.$white;
+        }
       }
 
-      .text {
-        width: 60%;
-        font-size: 18px;
+      .brand_phrase {
+        color: rgba(vars.$white, 0.7);
+        font-size: 1.1rem;
+        line-height: 1.6;
+        font-style: italic;
+        max-width: 300px;
       }
     }
 
-    .contact {
-      display: flex;
-      align-items: center;
-      flex-direction: column;
-      justify-content: center;
-      gap: 10px;
+    .column_title {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: vars.$white;
+      margin-bottom: 24px;
+      position: relative;
+      display: inline-block;
 
-      .title {
-        font-size: 20px;
-        font-weight: bold;
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: -8px;
+        left: 0;
+        width: 40px;
+        height: 2px;
+        background: vars.$heart_purple;
       }
+    }
 
-      .text {
+    .contact_column {
+      .contact_list {
+        list-style: none;
         display: flex;
-        align-items: center;
-        justify-content: left;
-        gap: 5px;
+        flex-direction: column;
+        gap: 16px;
 
-        .icon {
-          width: 25px;
+        .contact_item {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          color: rgba(vars.$white, 0.8);
+          font-size: 1rem;
+          transition: color 0.3s ease;
+
+          .contact_icon {
+            width: 20px;
+            height: 20px;
+            filter: brightness(0) invert(1);
+            opacity: 0.7;
+          }
+
+          &:hover {
+            color: vars.$heart_purple;
+            
+            .contact_icon {
+              opacity: 1;
+            }
+          }
         }
       }
     }
 
-    .follow {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-
-      .title {
-        font-size: 20px;
-        font-weight: bold;
-      }
-
-      .icons_container {
-        width: 100%;
-        height: 40px;
+    .social_column {
+      .social_icons_wrapper {
+        // Asegurar que el dock se alinee correctamente
         display: flex;
-        justify-content: center;
-        gap: 20px;
-
-        .url_icon {
-          border-radius: 100%;
-          background: transparent;
-          display: flex;
-          align-items: center;
-          justify-content: start;
-
-          &:hover {
-            transform: scale(1.1);
-            background: transparent;
-            box-shadow: vars.$shadow_icons;
-            transition: transform 0.3s ease-in-out;
-          }
-
-          .icon {
-            width: 40px;
-            border-radius: 100%;
+        justify-content: flex-start;
+        
+        .social-dock {
+          padding: 8px 12px; 
+          height: auto; // Dejar que crezca según contenido
+          min-height: 60px; // Altura mínima para no cortar animaciones
+          align-items: center; // Centrar verticalmente los items
+          
+          .dock-item {
+             width: 40px; 
+             height: 40px;
+             margin-bottom: 0; // Quitar márgenes extraños si los hubiera
+             
+             .dock-icon-wrapper {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                height: 100%;
+                
+                svg {
+                  width: 20px;
+                  height: 20px;
+                  display: block; // Evitar hacks inline
+                }
+             }
           }
         }
       }
     }
   }
 
-  .copyright {
-    height: 30px;
-    color: vars.$white;
-    background-color: vars.$dark_purple;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+  .copyright_bar {
+    width: 100%;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+
+    .copyright_text {
+      color: rgba(vars.$white, 0.5);
+      font-size: 0.9rem;
+    }
   }
 }
 
-/* 
-? Smartphones
-*/
-@media (max-width: 500px) {
-  .container_footer {
-    .footer_content {
+// Responsive
+@media (max-width: 900px) {
+  .footer_container {
+    .footer_content_wrapper {
       grid-template-columns: 1fr;
-      gap: 15px;
+      text-align: center;
+      gap: 40px;
 
-      .phrase {
-        .logo {
-          height: 30px;
-        }
-
-        .text {
-          width: 90%;
-          font-size: 16px;
+      .brand_column {
+        align-items: center;
+        
+        .brand_phrase {
+          text-align: center;
         }
       }
 
-      .follow {
-        display: none;
-      }
-
-      .contact {
-        .title {
-          font-size: 18px;
-        }
-
-        .text {
-          font-size: 14px;
+      .column_title {
+        &::after {
+          left: 50%;
+          transform: translateX(-50%);
         }
       }
-    }
 
-    .copyright {
-      font-size: 12px;
+      .contact_column {
+        .contact_list {
+          align-items: center;
+        }
+      }
+
+      .social_column {
+        .social_icons_wrapper {
+          justify-content: center; // Centrar en móvil
+        }
+      }
     }
   }
 }

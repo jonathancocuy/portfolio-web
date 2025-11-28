@@ -81,12 +81,12 @@
     },
     "games": [
       {
-        "title": "Arrastre",
-        "description": "Juego interactivo que desafía a los usuarios a arrastrar y soltar elementos en posiciones específicas.",
+        "title": "Playnetic",
+        "description": "Plataforma web educativa con múltiples juegos interactivos. Desarrollada con React, TypeScript y Redux, incluye 7 categorías de juegos (selección, drag & drop, inglés, sopa de letras, crucigrama, escritura y relaciones), sistema de puntos y niveles, animaciones con GSAP y Framer Motion, y diseño responsive. Proyecto en desarrollo activo (frontend y backend).",
         "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/DragAndDropGame",
+        "link": "https://github.com/jonathanCocuy/playnetic",
         "preview": "Previsualización",
-        "link_preview": "https://drag-and-drop-game-khaki.vercel.app/"
+        "link_preview": "https://playnetic.vercel.app/"
       }
     ],
     "devs": [

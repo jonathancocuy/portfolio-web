@@ -1,165 +1,291 @@
 @use "../../style/styles.scss" as vars;
 
-@import url(../../style/animations.scss);
-
 .contact_container {
   width: 100%;
-  height: auto;
-  padding-top: 70px;
-  background: linear-gradient(to bottom left, vars.$very_dark_purple, vars.$purple);
+  min-height: 100vh;
+  padding: 100px 20px;
+  background: vars.$very_dark_purple;
   display: flex;
-  align-items: center;
-  flex-direction: column;
   justify-content: center;
-  gap: 4%;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
 
-  .contact_title {
-    font-size: 32px;
-    font-weight: 600;
-    color: vars.$white;
-    text-align: center;
-    padding: 82px 82px 20px 82px;
+  &::before {
+    content: '';
+    position: absolute;
+    bottom: -10%;
+    left: -10%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(124, 58, 237, 0.1) 0%, transparent 70%);
+    pointer-events: none;
   }
 
-  .contact_description {
-    font-size: 26px;
-    text-align: center;
-    color: vars.$other_purple;
-  }
-
-  .contact_subtitle {
-    width: 50%;
-    font-size: 20px;
-    color: vars.$white;
-    text-align: center;
-    padding-bottom: 30px;
-  }
-
-  .contact_section {
+  .contact_wrapper {
     width: 100%;
-    padding: 20px 0 20px 0;
+    max-width: 1200px;
     display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6%;
+    flex-direction: column;
+    gap: 60px;
+    z-index: 1;
 
-    .contact_info {
-      padding: 30px;
+    .header_section {
+      text-align: center;
       display: flex;
-      align-items: center;
       flex-direction: column;
+      align-items: center;
+      gap: 20px;
 
-      .image_info {
-        width: 300px;
+      .section_title {
+        font-size: clamp(2rem, 4vw, 3rem);
+        color: vars.$white;
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        
+        .accent_line {
+          width: 4px;
+          height: 40px;
+          background: linear-gradient(to bottom, vars.$purple, vars.$heart_purple);
+          border-radius: 2px;
+        }
       }
 
-      .contact_title_info {
-        padding: 20px;
-        font-size: 26px;
-        color: vars.$light_purple;
+      .section_description {
+        font-size: 1.2rem;
+        color: rgba(vars.$white, 0.8);
+        max-width: 600px;
+        line-height: 1.6;
       }
+    }
 
-      .contact_form_info {
+    .content_grid {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 40px;
+      
+      .info_card {
+        background: linear-gradient(145deg, vars.$purple, vars.$box_purple);
+        padding: 40px;
+        border-radius: 30px;
+        position: relative;
+        overflow: hidden;
         display: flex;
         flex-direction: column;
-        gap: 15px;
+        justify-content: center;
+        box-shadow: 0 20px 40px rgba(80, 43, 132, 0.3);
 
-        .list_container {
-          list-style-type: none;
+        .card_title {
+          font-size: 2rem;
+          color: vars.$white;
+          margin-bottom: 40px;
+          position: relative;
+          z-index: 2;
+        }
 
-          .list {
-            font-size: 18px;
+        .contact_methods {
+          display: flex;
+          flex-direction: column;
+          gap: 30px;
+          position: relative;
+          z-index: 2;
+
+          .method_item {
+            .method_content {
+              display: flex;
+              align-items: center;
+              gap: 16px;
+              color: vars.$white;
+              font-size: 1.1rem;
+
+              span {
+                width: 50px;
+                height: 50px;
+                background: rgba(255, 255, 255, 0.1);
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 1.5rem;
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                transition: transform 0.3s ease;
+              }
+
+              &:hover span {
+                transform: scale(1.1) rotate(10deg);
+                background: vars.$white;
+                color: vars.$purple;
+              }
+            }
+          }
+        }
+
+        .decorative_circle {
+          position: absolute;
+          bottom: -50px;
+          right: -50px;
+          width: 200px;
+          height: 200px;
+          border-radius: 50%;
+          background: rgba(255, 255, 255, 0.1);
+          z-index: 1;
+        }
+      }
+
+      .form_card {
+        background: rgba(255, 255, 255, 0.03);
+        backdrop-filter: blur(10px);
+        padding: 40px;
+        border-radius: 30px;
+        border: 1px solid rgba(255, 255, 255, 0.05);
+
+        .modern_form {
+          display: flex;
+          flex-direction: column;
+          gap: 24px;
+
+          .input_group {
+            position: relative;
+            
+            &.textarea_group {
+              margin-bottom: 10px;
+            }
+
+            .form_input {
+              width: 100%;
+              padding: 16px 20px;
+              background: rgba(255, 255, 255, 0.03);
+              border: 1px solid rgba(255, 255, 255, 0.1);
+              border-radius: 12px;
+              color: vars.$white;
+              font-size: 1rem;
+              transition: all 0.3s ease;
+              outline: none;
+
+              &:focus {
+                border-color: vars.$heart_purple;
+                background: rgba(255, 255, 255, 0.05);
+                box-shadow: 0 0 0 4px rgba(193, 132, 252, 0.1);
+              }
+
+              &:not(:placeholder-shown) + .form_label,
+              &:focus + .form_label {
+                top: -10px;
+                left: 10px;
+                font-size: 0.85rem;
+                padding: 0 8px;
+                background: vars.$very_dark_purple;
+                color: vars.$heart_purple;
+              }
+            }
+
+            textarea.form_input {
+              min-height: 150px;
+              resize: vertical;
+            }
+
+            .form_label {
+              position: absolute;
+              top: 18px;
+              left: 20px;
+              color: rgba(vars.$white, 0.5);
+              pointer-events: none;
+              transition: all 0.3s ease;
+              font-size: 1rem;
+            }
+          }
+
+          .submit_btn {
+            align-self: flex-start;
+            padding: 16px 32px;
+            background: linear-gradient(135deg, vars.$purple, vars.$medium_purple);
             color: vars.$white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
             display: flex;
             align-items: center;
-            justify-content: start;
+            gap: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(129, 33, 208, 0.4);
+
+            svg {
+              transition: transform 0.3s ease;
+            }
+
+            &:hover {
+              transform: translateY(-2px);
+              box-shadow: 0 8px 25px rgba(129, 33, 208, 0.6);
+
+              svg {
+                transform: translateX(4px) translateY(-4px);
+              }
+            }
           }
         }
       }
     }
-
-    .contact_form {
-      width: 20%;
-      padding: 30px;
-      border-radius: 8px;
-      border: 1px solid #000;
-      background: vars.$light_purple;
-      display: flex;
-      align-items: center;
-      flex-direction: column;
-      gap: 20px;
-
-      .input_form {
-        width: 100%;
-        height: 50px;
-        border: none;
-        padding: 20px;
-        outline: none;
-        font-size: 16px;
-        border-radius: 8px;
-
-        &:focus {
-          transition: ease 1s;
-          border: 1px solid vars.$other_purple;
-        }
-      }
-
-      #number::-webkit-inner-spin-button,
-      #number::-webkit-outer-spin-button {
-        margin: 0;
-        -webkit-appearance: none;
-      }
-
-      #message {
-        resize: none;
-        height: 180px;
-      }
-
-      .button {
-        width: 90%;
-        height: 40px;
-        border: none;
-        padding: 4px;
-        font-size: 18px;
-        color: vars.$white;
-        border-radius: 8px;
-        background-color: vars.$box_purple;
-
-        &:hover {
-          transition: 0.3s ease-in-out;
-          background-color: vars.$other_purple;
-        }
-      }
-    }
   }
 }
 
-@media (max-width: 500px) {
+// Responsive
+@media (max-width: 1024px) {
   .contact_container {
-    .contact_title {
-      padding: 0 0 50px;
-    }
+    padding: 80px 20px;
+    height: auto; // Permitir scroll
 
-    .contact_description {
-      width: 90%;
-      font-size: 20px;
-    }
-
-    .contact_section {
-      flex-direction: column;
-
-      .contact_info {
-        width: 90%;
-
-        .image_info {
-          width: 200px;
+    .contact_wrapper {
+      .content_grid {
+        grid-template-columns: 1fr; // Stack vertical en tablets
+        gap: 40px;
+        
+        .info_card, .form_card {
+          width: 100%;
+          max-width: 600px;
+          margin: 0 auto; // Centrar las tarjetas
         }
-      }
-
-      .contact_form {
-        width: 90%;
       }
     }
   }
 }
 
+@media (max-width: 600px) {
+  .contact_container {
+    padding: 60px 16px;
+
+    .contact_wrapper {
+      gap: 40px;
+
+      .header_section {
+        .section_title {
+          font-size: 2rem;
+        }
+      }
+
+      .content_grid {
+        .info_card {
+          padding: 30px;
+          
+          .card_title {
+            font-size: 1.5rem;
+            text-align: center;
+          }
+        }
+
+        .form_card {
+          padding: 24px;
+
+          .modern_form {
+            .submit_btn {
+              width: 100%;
+              justify-content: center;
+            }
+          }
+        }
+      }
+    }
+  }
+}

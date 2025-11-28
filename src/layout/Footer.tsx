@@ -1,6 +1,5 @@
 import "./footer-style.scss";
-import { Icons } from "../components/home/home";
-
+import { SocialDock } from "../components/ui/SocialDock";
 import DATA from "../translation/translate-es.json";
 import PHONE_ICON from "../images/phone.webp";
 import EMAIL_ICON from "../images/email.webp";
@@ -8,44 +7,50 @@ import LOCATION_ICON from "../images/location.webp";
 import PORFOLIO_ICON from "../images/portfolio-logo.webp";
 
 export function Footer() {
-  const FOOTER = DATA.footer;
+  const FOOTER = DATA.footer[0]; // Access the first object directly
 
   return (
-    <div className="container_footer">
-      {FOOTER.map((text, index) => (
-        <div key={index} className="footer_content">
-          <div className="phrase">
-            <img src={PORFOLIO_ICON} alt="Portfolio Logo" className="logo" />
-            <p className="text">{text.phrase}</p>
+    <footer className="footer_container">
+      <div className="footer_content_wrapper">
+        <div className="brand_column">
+          <div className="logo_wrapper">
+            <img src={PORFOLIO_ICON} alt="Jonathan Cocuy" className="brand_logo" />
+            <span className="brand_name">Jonathan Cocuy</span>
           </div>
-          <div className="contact">
-            <h3 className="title">{text.contact.title}</h3>
-            <div className="contact_text">
-              <p className="text">
-                <img src={PHONE_ICON} alt="Phone Icon" className="icon" />
-                {text.contact.phone_number}
-              </p>
-              <p className="text">
-                <img src={EMAIL_ICON} alt="Email Icon" className="icon" />
-                {text.contact.email}
-              </p>
-              <p className="text">
-                <img src={LOCATION_ICON} alt="Location Icon" className="icon" />
-                {text.contact.location}
-              </p>
-            </div>
-          </div>
-          <div className="follow">
-            <h3 className="title">{text.follow}</h3>
-            <Icons />
+          <p className="brand_phrase">{FOOTER.phrase}</p>
+        </div>
+
+        <div className="contact_column">
+          <h3 className="column_title">{FOOTER.contact.title}</h3>
+          <ul className="contact_list">
+            <li className="contact_item">
+              <img src={PHONE_ICON} alt="Phone" className="contact_icon" />
+              <span>{FOOTER.contact.phone_number}</span>
+            </li>
+            <li className="contact_item">
+              <img src={EMAIL_ICON} alt="Email" className="contact_icon" />
+              <span>{FOOTER.contact.email}</span>
+            </li>
+            <li className="contact_item">
+              <img src={LOCATION_ICON} alt="Location" className="contact_icon" />
+              <span>{FOOTER.contact.location}</span>
+            </li>
+          </ul>
+        </div>
+
+        <div className="social_column">
+          <h3 className="column_title">{FOOTER.follow}</h3>
+          <div className="social_icons_wrapper">
+            <SocialDock />
           </div>
         </div>
-      ))}
-      <div className="copyright">
-        <p className="text">
-          &copy;{new Date().getFullYear()} &nbsp; {FOOTER[0].description}
+      </div>
+
+      <div className="copyright_bar">
+        <p className="copyright_text">
+          &copy; {new Date().getFullYear()} Jonathan Cocuy. Todos los derechos reservados.
         </p>
       </div>
-    </div>
+    </footer>
   );
 }

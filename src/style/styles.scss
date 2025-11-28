@@ -1,22 +1,52 @@
 /* 
-? Colors
+? Colors - Modern & Vibrant Palette
 */
-$very_dark_purple: #120B1B;
-$dark_purple: #291C3A;
-$box_purple: #502b84;
-$medium_purple: #602ea5;
-$purple: #8121D0;
-$other_purple: #874dd0;
-$heart_purple: #C184FC;
-$light_purple: #D1C8FD;
-$white_light_purple: #E1EBED;
+$very_dark_purple: #0F0814;
+$dark_purple: #1E122B;
+$box_purple: #5B2C96;
+$medium_purple: #7C3AED;
+$purple: #9333EA;
+$other_purple: #A855F7;
+$heart_purple: #C084FC;
+$light_purple: #D8B4FE;
+$white_light_purple: #F3E8FF;
+
+/* Accents */
+$accent_pink: #EC4899;
+$accent_blue: #3B82F6;
+$accent_cyan: #06B6D4;
 
 $white: #FFFFFF;
-$black: #000;
+$black: #000000;
+$gray_text: #D1D5DB;
 
 /* 
-? Shadows
+? Gradients 
 */
-$shadow_text: 0 3px 5px rgba(0, 0, 0, 0.7); 
-$shadow_box: 0px 0px 15px 5px rgba(0,0,0,0.3);
-$shadow_icons: rgba(0, 0, 0, 0.3) 0px 19px 38px, rgba(0, 0, 0, 0.22) 0px 15px 12px;
+$gradient_main: linear-gradient(135deg, #1E122B 0%, #2D1B4E 100%);
+$gradient_card: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+$gradient_text: linear-gradient(to right, #C084FC, #818CF8);
+$gradient_primary: linear-gradient(to right, $purple, $accent_pink);
+
+/* 
+? Shadows & Effects
+*/
+$shadow_text: 0 4px 12px rgba(0, 0, 0, 0.5); 
+$shadow_box: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+$shadow_card: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+$shadow_glow: 0 0 20px rgba(124, 58, 237, 0.3);
+
+/* 
+? Glassmorphism
+*/
+$glass_bg: rgba(30, 18, 43, 0.7);
+$glass_border: 1px solid rgba(255, 255, 255, 0.1);
+$glass_blur: blur(12px);
+
+/*
+? Layout
+*/
+$container_width: 1200px;
+$border_radius_lg: 24px;
+$border_radius_md: 16px;
+$border_radius_sm: 8px;

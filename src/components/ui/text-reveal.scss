@@ -1,0 +1,25 @@
+.text-reveal {
+  display: flex;
+  flex-wrap: wrap;
+  overflow: hidden;
+  font-size: clamp(2.5rem, 5vw, 4.5rem); 
+  line-height: 1.1;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+  gap: 0.3em; // Espacio horizontal entre palabras
+  row-gap: 0.1em; // Espacio vertical si salta de línea
+
+  .word {
+    display: inline-block;
+    background: linear-gradient(to right, #fff, #D1C8FD);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    
+    // Un toque sutil de púrpura en palabras alternas
+    &:nth-child(2) { 
+        color: #C184FC; 
+        -webkit-text-fill-color: #C184FC; 
+    }
+  }
+}

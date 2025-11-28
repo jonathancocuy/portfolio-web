@@ -2,8 +2,8 @@ import React, { useRef, useState } from "react";
 import "./contact-style.scss";
 import emailjs from "@emailjs/browser";
 import DATA from "../../translation/translate-es.json";
-import CONTACT_SECTION from "../../images/contact-section.webp";
 import Swal from 'sweetalert2'
+// Eliminamos FadeIn
 
 export const Contact = () => {
   const CONTACT = DATA.contact;
@@ -14,43 +14,6 @@ export const Contact = () => {
   const [email, setEmail] = useState<string>("");
   const [number, setNumber] = useState<string>("");
   const [message, setMessage] = useState<string>("");
-
-  function lineBreak(text: string) {
-    const parts = text.split("<br>");
-    const formattedParts = parts.map((part: string, index: number) => (
-      <div key={index}>
-        {part}
-        <br />
-      </div>
-    ));
-    return formattedParts;
-  }
-
-  function spanStyle(text: string) {
-    const part = text.split("<span>");
-    const style = {
-      padding: "6px",
-      fontSize: "25px",
-      marginRight: "16px",
-      borderRadius: "100%",
-      border: "2px solid #C184FC",
-    };
-    const partSpan = part.map((part: string, id: number) => {
-      if (id !== 0) {
-        const txt = part.split("</span>")[0];
-        return (
-          <div key={id}>
-            <span style={style}>{txt}</span>
-            {part.slice(txt.length + 7)}
-          </div>
-        );
-      }
-
-      return part;
-    });
-
-    return partSpan;
-  }
 
   const FORM = useRef<HTMLFormElement>(null);
   const SERVICE_ID = "service_jmrx9rp";
@@ -67,11 +30,14 @@ export const Contact = () => {
       .then(
         () => {
           Swal.fire({
-            title: "Mensaje enviado",
-            text: "Me contactaré lo más pronto posible",
-            showConfirmButton: false,
-            timer: 1250,
-            icon: "success"
+            title: "¡Mensaje Enviado!",
+            text: "Me pondré en contacto contigo pronto.",
+            icon: "success",
+            background: "#1E122B",
+            color: "#fff",
+            confirmButtonColor: "#9333EA",
+            timer: 2000,
+            showConfirmButton: false
           });
           setName("");
           setEmail("")
@@ -80,75 +46,115 @@ export const Contact = () => {
         },
         (error) => {
           console.log("FAILED", error.text);
+          Swal.fire({
+            title: "Error",
+            text: "Hubo un problema al enviar el mensaje.",
+            icon: "error",
+            background: "#1E122B",
+            color: "#fff"
+          });
         }
       );
   };
 
   return (
-    <div className="contact_container">
-      <h1 className="contact_title">{CONTACT.title}</h1>
-      <h3 className="contact_description">{lineBreak(CONTACT.description)}</h3>
-      <div className="contact_section">
-        <div className="contact_info">
-          <img
-            className="image_info"
-            src={CONTACT_SECTION}
-            alt={CONTACT.title_info}
-          />
-          <h3 className="contact_title_info">{CONTACT.title_info}</h3>
-          <div className="contact_form_info">
-            <hr />
-            {FORM_INFO.map((info, id) => (
-              <ul className="list_container" key={id}>
-                <li className="list">{spanStyle(info.data)}</li>
-              </ul>
-            ))}
+    <div className="contact_container" id="contact">
+      <div className="contact_wrapper">
+        <div className="header_section">
+          <h2 className="section_title">
+            <span className="accent_line"></span>
+            {CONTACT.title}
+          </h2>
+          <p className="section_description" dangerouslySetInnerHTML={{__html: CONTACT.description}} />
+        </div>
+
+        <div className="content_grid">
+          <div className="info_card_wrapper">
+            <div className="info_card">
+              <h3 className="card_title">{CONTACT.title_info}</h3>
+              <div className="contact_methods">
+                {FORM_INFO.map((info, id) => (
+                  <div className="method_item" key={id}>
+                     <div className="method_content" dangerouslySetInnerHTML={{__html: info.data}} />
+                  </div>
+                ))}
+              </div>
+              
+              <div className="decorative_circle"></div>
+            </div>
+          </div>
+
+          <div className="form_card_wrapper">
+            <div className="form_card">
+              {FORM_DATA.map((text, id) => (
+                <form ref={FORM} key={id} className="modern_form" onSubmit={sendEmail}>
+                  <div className="input_group">
+                    <input
+                      id="name"
+                      type="text"
+                      name="user_name"
+                      className="form_input"
+                      value={name}
+                      onChange={(e) => setName(e.target.value)}
+                      required
+                      placeholder=" "
+                    />
+                    <label htmlFor="name" className="form_label">{text.name}</label>
+                  </div>
+
+                  <div className="input_group">
+                    <input
+                      id="email"
+                      type="email"
+                      name="user_email"
+                      className="form_input"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      required
+                      placeholder=" "
+                    />
+                    <label htmlFor="email" className="form_label">{text.email}</label>
+                  </div>
+
+                  <div className="input_group">
+                    <input
+                      id="number"
+                      type="number"
+                      name="user_number"
+                      className="form_input"
+                      value={number}
+                      onChange={(e) => setNumber((e.target.value))}
+                      required
+                      placeholder=" "
+                    />
+                    <label htmlFor="number" className="form_label">{text.number}</label>
+                  </div>
+
+                  <div className="input_group textarea_group">
+                    <textarea
+                      id="message"
+                      name="user_message"
+                      className="form_input"
+                      value={message}
+                      onChange={(e) => setMessage(e.target.value)}
+                      required
+                      placeholder=" "
+                    />
+                    <label htmlFor="message" className="form_label">{text.message}</label>
+                  </div>
+
+                  <button className="submit_btn" type="submit">
+                    <span>{CONTACT.send}</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <line x1="22" y1="2" x2="11" y2="13"></line>
+                      <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                  </button>
+                </form>
+              ))}
+            </div>
           </div>
         </div>
-        {FORM_DATA.map((text, id) => (
-          <form ref={FORM} key={id} className="contact_form" onSubmit={sendEmail} >
-            <input
-              id="name"
-              type="text"
-              name="user_name"
-              className="input_form"
-              value={name}
-              placeholder={text.name}
-              onChange={(e) => setName(e.target.value)}
-              required
-            />
-            <input
-              id="email"
-              type="email"
-              name="user_email"
-              className="input_form"
-              value={email}
-              placeholder={text.email}
-              onChange={(e) => setEmail(e.target.value)}
-              required
-            />
-            <input
-              id="number"
-              type="number"
-              name="user_number"
-              className="input_form"
-              value={number}
-              placeholder={text.number}
-              onChange={(e) => setNumber((e.target.value))}
-              required
-            />
-            <textarea
-              id="message"
-              name="user_message"
-              className="input_form"
-              value={message}
-              placeholder={text.message}
-              onChange={(e) => setMessage(e.target.value)}
-              required
-            />
-            <button className="button" type="submit">{ CONTACT.send }</button>
-          </form>
-        ))}
       </div>
     </div>
   );

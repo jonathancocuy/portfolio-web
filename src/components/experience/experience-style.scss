@@ -1,206 +1,354 @@
 @use "../../style/styles.scss" as vars;
-@import url("https://fonts.googleapis.com/css2?family=Russo+One&display=swap");
 
 .experience_container {
   width: 100%;
-  height: auto;
-  padding-top: 70px;
-  background: linear-gradient(to top right, vars.$dark_purple, vars.$other_purple);
+  min-height: 100vh;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, vars.$dark_purple, vars.$very_dark_purple);
   display: flex;
-  align-items: center;
   flex-direction: column;
-  justify-content: center;
-  gap: 4%;
+  align-items: center;
+  gap: 100px;
+  position: relative;
 
-  .knowledge_container {
-    width: 90%;
+  .section_title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: vars.$white;
+    margin-bottom: 50px;
     display: flex;
     align-items: center;
-    flex-direction: column;
-    justify-content: center;
+    gap: 16px;
     
-    .knowledge_title {
-      padding: 82px;
-      font-size: 32px;
-      font-weight: 600;
-      text-align: center;
-      color: vars.$white;
+    .accent_line {
+      width: 4px;
+      height: 40px;
+      background: linear-gradient(to bottom, vars.$purple, vars.$heart_purple);
+      border-radius: 2px;
     }
+  }
 
-    .knowledge_items_container {
-      width: 80%;
+  .skills_section {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .skills_grid {
       display: grid;
-      row-gap: 50px;
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 30px;
+      width: 100%;
+      padding: 20px;
 
-      .items_container {
-        display: flex;
-        align-items: center;
-        flex-direction: column;
-        justify-content: center;
-        gap: 12px;
+      // Estilos para el wrapper del SpotlightCard
+      .skill_card_wrapper {
+        border-radius: 20px;
+        transition: transform 0.3s ease;
+        
+        .skill_content {
+          padding: 24px 16px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 16px;
+          height: 100%;
+        }
 
-        .image_logo {
-          width: 100px;
+        .icon_wrapper {
+          width: 60px;
+          height: 60px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          transition: transform 0.3s ease;
 
-          &:hover {
-            transform: scale(1.1);
-            transition: .5s ease-in-out;
+          .skill_icon {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
           }
         }
 
-        .item_text {
-          font-size: 20px;
-          color: vars.$white;
+        .skill_name {
+          color: rgba(vars.$white, 0.8);
+          font-weight: 500;
+          font-size: 1rem;
+          text-align: center;
+        }
+
+        &:hover {
+          transform: translateY(-5px);
+          // El borde y el fondo ya los maneja SpotlightCard, pero podemos agregar sombras
+          box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+          border-color: vars.$purple; // Opcional: reforzar el borde al hover
+
+          .icon_wrapper {
+            transform: scale(1.1);
+          }
+
+          .skill_name {
+            color: vars.$white;
+          }
         }
       }
     }
   }
 
-  .job_experience_container {
+  .timeline_section {
+    width: 100%;
+    max-width: 1000px;
     display: flex;
-    align-items: center;
     flex-direction: column;
-    justify-content: center;
-    gap: 4%;
+    align-items: center;
 
-    .experience_title {
-      padding: 82px;
-      font-size: 32px;
-      font-weight: 600;
-      color: vars.$white;
-    }
+    .timeline {
+      width: 100%;
+      position: relative;
+      padding-left: 50px;
 
-    .jobs_container {
-      display: flex;
-      flex-direction: column;
-      padding-bottom: 50px;
-
-      .title_container {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-
-        .url_title {
-          text-decoration: none;
-
-          .job_title {
-            font-size: 24px;
-            font-weight: 600;
-            color: vars.$light_purple;
-          }
-        }
-
-        .job_date {
-          font-size: 18px;
-          font-weight: 600;
-          color: vars.$white;
-        }
-
-        .url_image_job {
-          display: none;
-        }
+      &::before {
+        content: '';
+        position: absolute;
+        left: 19px;
+        top: 0;
+        bottom: 0;
+        width: 2px;
+        background: linear-gradient(to bottom, vars.$purple, transparent);
       }
 
-      .description_container {
-        display: flex;
-        align-items: center;
-        gap: 30px;
+      .timeline_item {
+        position: relative;
+        margin-bottom: 60px;
+        
+        &:last-child {
+          margin-bottom: 0;
+        }
 
-        .image_job {
-          height: 70px;
-          border-radius: 100%;
-          
-          &:hover {
-            transform: scale(1.05);
-            background: transparent;
-            box-shadow: vars.$shadow_icons;
-            transition: transform 0.3s ease-in-out;
+        .timeline_dot {
+          position: absolute;
+          left: -39px;
+          top: 0;
+          width: 20px;
+          height: 20px;
+          background: vars.$very_dark_purple;
+          border: 4px solid vars.$heart_purple;
+          border-radius: 50%;
+          z-index: 2;
+          box-shadow: 0 0 0 4px rgba(193, 132, 252, 0.2);
+          transition: all 0.3s ease;
+        }
+
+        // SpotlightCard wrapper
+        .timeline_content {
+          padding: 30px;
+          transition: all 0.3s ease;
+
+          .job_header {
+            margin-bottom: 20px;
+
+            .company_info {
+              display: flex;
+              align-items: center;
+              gap: 20px;
+
+              .company_logo_link {
+                flex-shrink: 0;
+                
+                .company_logo {
+                  width: 60px;
+                  height: 60px;
+                  border-radius: 12px;
+                  object-fit: cover;
+                  background: vars.$white;
+                }
+              }
+
+              .title_wrapper {
+                display: flex;
+                flex-direction: column;
+                gap: 4px;
+
+                .job_title {
+                  font-size: 1.5rem;
+                  font-weight: 700;
+                  color: vars.$heart_purple;
+                  text-decoration: none;
+                  transition: color 0.3s ease;
+
+                  &:hover {
+                    color: vars.$white;
+                  }
+                }
+
+                .job_date {
+                  font-size: 0.9rem;
+                  color: rgba(vars.$white, 0.6);
+                  font-weight: 500;
+                  text-transform: uppercase;
+                  letter-spacing: 1px;
+                }
+              }
+            }
+          }
+
+          .job_description {
+            color: rgba(vars.$white, 0.8);
+            line-height: 1.7;
+            font-size: 1.05rem;
+
+            b {
+              color: vars.$heart_purple;
+              font-weight: 600;
+            }
+            
+            br {
+              display: block;
+              content: "";
+              margin-top: 10px;
+            }
           }
         }
 
-        .description {
-          width: 1200px;
-          padding: 16px;
-          font-size: 18px;
-          color: vars.$white_light_purple;
+        &:hover {
+          .timeline_dot {
+            background: vars.$heart_purple;
+            box-shadow: 0 0 20px rgba(193, 132, 252, 0.6);
+          }
+
+          .timeline_content {
+            transform: translateX(10px);
+          }
         }
       }
     }
   }
 }
 
-@media (max-width: 500px) {
+// Responsive
+@media (max-width: 900px) {
   .experience_container {
-    .knowledge_container {
-      .knowledge_title {
-        padding: 0 0 50px;
-      }
+    padding: 80px 20px;
+    gap: 60px;
 
-      .knowledge_items_container {
-        width: 90%;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 20px;
+    .skills_section {
+      .skills_grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); // Grid más flexible
+        gap: 16px;
 
-        .items_container {
-          .image_logo {
-            width: 70px;
+        .skill_card_wrapper {
+          .skill_content {
+             padding: 16px;
+             gap: 10px;
           }
-
-          .item_text {
-            font-size: 16px;
+          
+          .icon_wrapper {
+            width: 40px;
+            height: 40px;
+          }
+          
+          .skill_name {
+            font-size: 0.9rem;
           }
         }
       }
     }
 
-    .job_experience_container {
+    .timeline_section {
       width: 100%;
-
-      .experience_title {
-        width: 100%;
-        padding: 50px 0;
-        font-size: 26px;
-        text-align: center;
-      }
       
-      .jobs_container {
-        width: 90%;
+      .timeline {
+        padding-left: 0; // Quitar padding izquierdo para centrar o ajustar
 
-        .title_container {
-          flex-direction: column;
-
-          .url_image_job {
-            padding-top: 20px;
-            display: block;
-
-            .image_job {
-              height: 70px;
-              border-radius: 100%;
-              
-              &:hover {
-                transform: scale(1.05);
-                background: transparent;
-                box-shadow: vars.$shadow_icons;
-                transition: transform 0.3s ease-in-out;
-              }
-            }
-          }
+        &::before {
+          left: 20px; // Mover línea a la izquierda
         }
 
-        .description_container {
-          .url_image_job {
-            display: none;
+        .timeline_item {
+          margin-bottom: 40px;
+          padding-left: 50px; // Espacio para la línea y puntos
+
+          .timeline_dot {
+            left: 11px; // Alinear con la línea
+            width: 18px;
+            height: 18px;
           }
 
-          .description {
-            width: auto;
-            font-size: 16px;
-            padding: 16px 0 0;
+          .timeline_content {
+            padding: 24px;
+
+            .job_header {
+              .company_info {
+                .company_logo_link {
+                  .company_logo {
+                    width: 50px;
+                    height: 50px;
+                  }
+                }
+
+                .title_wrapper {
+                  .job_title {
+                    font-size: 1.25rem;
+                  }
+                }
+              }
+            }
           }
         }
       }
     }
   }
+}
 
+@media (max-width: 480px) {
+  .experience_container {
+    padding: 60px 16px;
+
+    .section_title {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .timeline_section {
+      .timeline {
+        &::before {
+          display: none; // Ocultar línea en móviles muy pequeños para ganar espacio
+        }
+
+        .timeline_item {
+          padding-left: 0; // Resetear padding
+          
+          .timeline_dot {
+            display: none;
+          }
+
+          .timeline_content {
+            padding: 20px;
+            
+            .job_header {
+              margin-bottom: 15px;
+              
+              .company_info {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+                
+                .company_logo_link {
+                    margin-bottom: 4px;
+                }
+              }
+            }
+            
+            .job_description {
+                font-size: 0.95rem;
+            }
+          }
+          
+          &:hover .timeline_content {
+            transform: none;
+          }
+        }
+      }
+    }
+  }
 }
