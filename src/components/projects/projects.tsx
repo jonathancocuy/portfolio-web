@@ -100,7 +100,7 @@ export const Projects = () => {
         </div>
       </div>
       
-      <div className="other_projects">
+      {/* <div className="other_projects">
         <h2 className="section_title">
           <span className="title_accent"></span>
           {TITLES.devs}
@@ -143,7 +143,7 @@ export const Projects = () => {
             </motion.div>
           ))}
         </div>
-      </div>
+      </div> */}
     </div>
   );
 };
