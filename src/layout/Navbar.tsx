@@ -72,7 +72,7 @@ export const Navbar = () => {
         {/* Botón de idioma visible solo en responsive (entre logo y hamburguesa) */}
         <div className="mobile_lang_switch">
           <button onClick={toggleLanguage} className="lang_btn">
-            {language === 'es' ? 'EN' : 'ES'}
+            {language === 'es' ? 'ES' : 'EN'}
           </button>
         </div>
 
@@ -100,7 +100,7 @@ export const Navbar = () => {
           ))}
           <li className="nav_item language_switch desktop_only">
             <button onClick={toggleLanguage} className="lang_btn">
-              {language === 'es' ? 'EN' : 'ES'}
+              {language === 'es' ? 'ES' : 'EN'}
             </button>
           </li>
         </ul>
