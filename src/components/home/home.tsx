@@ -1,14 +1,13 @@
 import React from "react";
 import { useLanguage } from "../../hooks/useLanguage";
 import IMAGE_PRINCIPAL from "../../images/image-principal.webp"
-import { TextReveal } from "../ui/TextReveal";
 import { StarBackground } from "../ui/StarBackground";
 import { SocialDock } from "../ui/SocialDock";
 import "./home-style.scss";
 import { motion } from "framer-motion";
 
 export const Home = () => {
-  const { translations: t, language } = useLanguage();
+  const { translations: t } = useLanguage();
   const HOME = t.home;
   
   return (

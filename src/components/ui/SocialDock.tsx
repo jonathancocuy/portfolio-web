@@ -18,13 +18,6 @@ const LinkedinIcon = () => (
   </svg>
 );
 
-const TwitterIcon = () => (
-  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M4 4l11.733 16h4.429l-11.733-16z" fill="currentColor" stroke="none"></path>
-    <path d="M4 20l6.768-6.768m2.46-2.46L20 4" ></path>
-  </svg>
-);
-
 const XIcon = () => (
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
     <path d="M4 4l11.733 16h4.429l-11.733-16z" fill="currentColor" stroke="none"></path>
