@@ -7,10 +7,12 @@ import { Contact } from "./components/contact/contact";
 import { NotFound } from "./components/notfound/notfound";
 import { Projects } from "./components/projects/projects";
 import { Experience } from "./components/experience/experience";
+import { MetaTags } from "./components/MetaTags";
 
 function App () { 
   return (
     <Router>
+      <MetaTags />
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />

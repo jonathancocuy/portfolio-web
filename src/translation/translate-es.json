@@ -5,6 +5,11 @@
     "x": "https://x.com/CocuyPorra83924?t=rpCs1F1YioQ29XVINVsZMA&s=09"
   },
 
+  "meta": {
+    "title": "Portfolio de Jonathan Cocuy",
+    "description": "Portfolio de Jonathan Cocuy - Desarrollador Frontend con experiencia en React, TypeScript y Angular. Especializado en crear aplicaciones web dinámicas y optimizadas."
+  },
+
   "header": [
     {
       "content": "Inicio"
@@ -37,7 +42,7 @@
     {
       "title": "Quién soy?",
       "subtitle": "Yo soy Jonathan Cocuy, un Desarrollador de Software Junior enfocado en el Front-End",
-      "paragraph": "Frontend Developer con más de dos años de experiencia construyendo aplicaciones web dinámicas, juegos educativos y sitios optimizados para alto rendimiento. Destaco por mi capacidad para trabajar en equipo, mi atención al detalle y mi facilidad para aprender nuevas tecnologías. Manejo sólido de React, TypeScript y Angular, con conocimientos en backend básico (Node.js / Express). Combino habilidades técnicas y comunicativas para entregar soluciones eficientes, escalables y alineadas con los objetivos del negocio.",
+      "paragraph": "Desarrollador Frontend con más de dos años de experiencia creando aplicaciones web dinámicas, juegos educativos y sitios optimizados para alto rendimiento. Manejo sólido de React y TypeScript, con conocimientos en backend (Node.js / Express) aplicados en proyectos personales. Me destaco por el trabajo en equipo, la atención al detalle y la rápida adaptación a nuevas tecnologías. Entrego soluciones eficientes, escalables y alineadas con los objetivos del negocio.",
       "item1": "<b>Nombre: </b> Jonathan Cocuy Porras",
       "item2": "<b>De: </b>Bogotá, Colombia",
       "item3": "<b>Edad: </b>",

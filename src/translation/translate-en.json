@@ -5,6 +5,11 @@
     "x": "https://x.com/CocuyPorra83924?t=rpCs1F1YioQ29XVINVsZMA&s=09"
   },
 
+  "meta": {
+    "title": "Jonathan Cocuy Portfolio",
+    "description": "Jonathan Cocuy Portfolio - Frontend Developer with experience in React, TypeScript, and Angular. Specialized in creating dynamic and optimized web applications."
+  },
+
   "header": [
     {
       "content": "Home"
@@ -37,7 +42,7 @@
     {
       "title": "Who am I?",
       "subtitle": "I am Jonathan Cocuy, a Junior Software Developer focused on Front-End",
-      "paragraph": "Frontend Developer with over two years of experience building dynamic web applications, educational games, and high-performance optimized sites. I stand out for my teamwork skills, attention to detail, and ability to quickly learn new technologies. Solid proficiency in React, TypeScript, and Angular, with basic backend knowledge (Node.js / Express). I combine technical and communication skills to deliver efficient, scalable solutions aligned with business goals.",
+      "paragraph": "Frontend Developer with over two years of experience creating dynamic web applications, educational games, and high-performance optimized websites. Strong command of React and TypeScript, with backend knowledge (Node.js / Express) applied in personal projects. I stand out for teamwork, attention to detail, and quick adaptation to new technologies. I deliver efficient, scalable solutions aligned with business objectives.",
       "item1": "<b>Name: </b> Jonathan Cocuy Porras",
       "item2": "<b>From: </b>Bogotá, Colombia",
       "item3": "<b>Age: </b>",

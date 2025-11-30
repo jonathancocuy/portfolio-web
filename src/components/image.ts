@@ -6,10 +6,9 @@ import MySQL from "../images/mysql.webp";
 import React from "../images/react.webp";
 import Next from "../images/nextjs.webp";
 import Ts from "../images/typescript.webp";
-import Sql from "../images/sql-server.webp";
 import Node from "../images/node-logo.webp";
-import Angular from "../images/angular.webp";
 import Express from "../images/expressjs.webp"
+import Supabase from "../images/supabase.webp";
 import GitHub from "../images/github-logo.webp";
 import Wordpress from "../images/wordpress.webp";
 
@@ -17,11 +16,6 @@ export const imageMap = [
   {
     image: Js,
     text: "JavaScript",
-    borderRadius: "none",
-  },
-  {
-    image: Angular,
-    text: "Angular JS",
     borderRadius: "none",
   },
   {
@@ -75,9 +69,9 @@ export const imageMap = [
     borderRadius: "none",
   },
   {
-    image: Sql,
-    text: "SQL Server",
-    borderRadius: "none",
+    image: Supabase,
+    text: "Supabase",
+    borderRadius: "none"
   },
   {
     image: Wordpress,
