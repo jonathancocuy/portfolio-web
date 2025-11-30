@@ -24,12 +24,12 @@ export const About = () => {
 
   const downloadCV = () => {
     const cvFile = language === 'en' 
-      ? '/Jonathan Cocuy CVH-EN.pdf' 
+      ? '/Jonathan Cocuy CV-EN.pdf' 
       : '/Jonathan Cocuy CV-ES.pdf';
       
     const link = document.createElement('a');
     link.href = cvFile;
-    link.download = language === 'en' ? 'Jonathan_Cocuy_CV_EN.pdf' : 'Jonathan_Cocuy_CV_ES.pdf';
+    link.download = language === 'en' ? 'JonathanCocuyCV-EN.pdf' : 'JonathanCocuyCV-ES.pdf';
     link.click();
   };
 
@@ -58,8 +58,8 @@ export const About = () => {
               <div className="info_item" dangerouslySetInnerHTML={{__html: ABOUT.item2}} />
               <div className="info_item">
                  {/* Combinamos el label del JSON con el cálculo dinámico */}
-                 <span dangerouslySetInnerHTML={{__html: ABOUT.item3}} />
-                 <span style={{marginLeft: '5px'}}>{age} {language === 'en' ? 'Years' : 'Años'}</span>
+                  <span dangerouslySetInnerHTML={{__html: ABOUT.item3}} />
+                  <span style={{marginLeft: '5px'}}>{age} {language === 'en' ? 'Years' : 'Años'}</span>
               </div>
               <div className="info_item" dangerouslySetInnerHTML={{__html: ABOUT.item4}} />
             </div>
