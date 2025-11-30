@@ -73,7 +73,7 @@
   },
 
   "projects": {
-    "title": "Mis proyectos",
+    "title": "Mis Proyectos",
     "description": "En esta sección muestro proyectos que reflejan mi experiencia como desarrollador frontend, creando interfaces funcionales, atractivas y optimizadas.",
     "titles": {
       "games": "Juegos:",
