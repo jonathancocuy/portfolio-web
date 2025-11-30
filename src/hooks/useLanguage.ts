@@ -10,7 +10,7 @@ export const useLanguage = () => {
     dispatch(toggleLanguage());
   };
 
-  const handleChangeLanguage = (lang: 'es' | 'en') => {
+  const handleChangeLanguage = (lang: 'en' | 'es') => {
     dispatch(setLanguage(lang));
   };
 

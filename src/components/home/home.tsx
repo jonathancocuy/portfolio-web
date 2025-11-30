@@ -8,7 +8,7 @@ import "./home-style.scss";
 import { motion } from "framer-motion";
 
 export const Home = () => {
-  const { translations: t } = useLanguage();
+  const { translations: t, language } = useLanguage();
   const HOME = t.home;
   
   return (
@@ -35,12 +35,9 @@ export const Home = () => {
                 {text.title}
               </motion.span>
               
-              {/* Componente de Texto Animado estilo React Bits */}
-              <TextReveal 
-                text={text.subtitle} 
-                className="main_title"
-                delay={0.2}
-              />
+              <h1 className="main_title">
+                {text.subtitle}
+              </h1>
               
               <motion.p 
                 className="description"

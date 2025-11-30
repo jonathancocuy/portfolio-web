@@ -1,8 +1,8 @@
 .text-reveal {
   display: flex;
   flex-wrap: wrap;
-  overflow: hidden;
-  font-size: clamp(2.5rem, 5vw, 4.5rem); 
+  /* overflow: hidden; Eliminado para evitar cortes al cambiar idioma */
+  font-size: clamp(2.5rem, 5vw, 4.5rem);  
   line-height: 1.1;
   font-weight: 700;
   color: #fff;
