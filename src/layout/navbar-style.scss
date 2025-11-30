@@ -32,6 +32,8 @@
       .logo {
         height: 45px;
         width: auto;
+        border-radius: 50%;
+        background: #1E0C2D;
         transition: transform 0.3s ease;
 
         &:hover {
