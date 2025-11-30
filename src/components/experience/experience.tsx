@@ -1,5 +1,5 @@
 import React from "react";
-import DATA from "../../translation/translate-es.json";
+import { useLanguage } from "../../hooks/useLanguage";
 import { imageMap } from "../image";
 import "./experience-style.scss";
 import { SpotlightCard } from "../ui/SpotlightCard"; // Importamos el nuevo componente
@@ -9,7 +9,8 @@ import DAPMARKET from "../../images/dapmarket.webp"
 import VALEMAS from "../../images/valemas.webp"
 
 export const Experience = () => {
-  const EXPERIENCE = DATA.experience.jobs;
+  const { translations: t } = useLanguage();
+  const EXPERIENCE = t.experience.jobs;
 
   const imgJobs = (id: number) => {
     switch (id) {
@@ -29,7 +30,7 @@ export const Experience = () => {
       <section className="skills_section">
         <h2 className="section_title">
           <span className="accent_line"></span>
-          {DATA.experience.title1}
+          {t.experience.title1}
         </h2>
         <div className="skills_grid">
           {imageMap.map((item, index) => (
@@ -49,7 +50,7 @@ export const Experience = () => {
       <section className="timeline_section">
         <h2 className="section_title">
           <span className="accent_line"></span>
-          {DATA.experience.title2}
+          {t.experience.title2}
         </h2>
         
         <div className="timeline">

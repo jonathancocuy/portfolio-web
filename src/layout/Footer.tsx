@@ -1,13 +1,14 @@
 import "./footer-style.scss";
 import { SocialDock } from "../components/ui/SocialDock";
-import DATA from "../translation/translate-es.json";
+import { useLanguage } from "../hooks/useLanguage";
 import PHONE_ICON from "../images/phone.webp";
 import EMAIL_ICON from "../images/email.webp";
 import LOCATION_ICON from "../images/location.webp";
 import PORFOLIO_ICON from "../images/portfolio-logo.webp";
 
 export function Footer() {
-  const FOOTER = DATA.footer[0]; // Access the first object directly
+  const { translations: t } = useLanguage();
+  const FOOTER = t.footer[0]; // Access the first object directly
 
   return (
     <footer className="footer_container">
@@ -48,7 +49,7 @@ export function Footer() {
 
       <div className="copyright_bar">
         <p className="copyright_text">
-          &copy; {new Date().getFullYear()} Jonathan Cocuy. Todos los derechos reservados.
+          &copy; {new Date().getFullYear()} {FOOTER.description}
         </p>
       </div>
     </footer>

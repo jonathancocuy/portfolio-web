@@ -42,6 +42,10 @@
       }
     }
 
+    .mobile_lang_switch {
+      display: none; // Oculto por defecto en desktop
+    }
+
     .nav_menu {
       display: flex;
       align-items: center;
@@ -90,6 +94,29 @@
             }
           }
         }
+        
+        &.language_switch {
+          margin-left: 0.5rem;
+
+          .lang_btn {
+            background: transparent;
+            border: 1px solid rgba(vars.$white, 0.3);
+            color: vars.$white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            font-family: inherit;
+
+            &:hover {
+              background: vars.$white;
+              color: vars.$very_dark_purple;
+              border-color: vars.$white;
+            }
+          }
+        }
       }
     }
 
@@ -132,6 +159,34 @@
       padding: 0 1.5rem;
       height: 70px;
 
+      // Mostrar botón móvil
+      .mobile_lang_switch {
+        display: block;
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 1002;
+
+        .lang_btn {
+          background: rgba(255, 255, 255, 0.1);
+          backdrop-filter: blur(5px);
+          border: 1px solid rgba(vars.$white, 0.2);
+          color: vars.$white;
+          padding: 6px 14px;
+          border-radius: 20px;
+          cursor: pointer;
+          font-weight: 600;
+          font-size: 0.9rem;
+          font-family: inherit;
+          transition: all 0.3s ease;
+
+          &:active {
+            transform: scale(0.95);
+            background: rgba(255, 255, 255, 0.2);
+          }
+        }
+      }
+
       .menu_toggle {
         display: block; // Mostrar hamburguesa antes (en tablets)
       }
@@ -150,6 +205,11 @@
         transition: all 0.4s ease;
         z-index: 1001;
         gap: 2.5rem;
+
+        // Ocultar el botón dentro del menú en responsive
+        .desktop_only {
+            display: none;
+        }
 
         &.active {
           right: 0;

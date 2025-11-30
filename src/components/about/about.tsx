@@ -1,11 +1,11 @@
 import React, { useState, useEffect } from "react";
+import { useLanguage } from "../../hooks/useLanguage";
 import "./about-style.scss";
 import ABOUT_IMAGE from "../../images/neymar.webp"
-import DATA from "../../translation/translate-es.json";
-// Eliminamos importaciones de componentes que causaron problemas (TiltBox, FadeIn, TextReveal en About)
 
 export const About = () => {
-  const ABOUT = DATA.about[0];
+  const { translations: t, language } = useLanguage();
+  const ABOUT = t.about[0];
   const [age, setAge] = useState(0);
 
   const calculateAge = (birthDate: any) => {
@@ -23,10 +23,13 @@ export const About = () => {
   }, [ABOUT.birthDate]);
 
   const downloadCV = () => {
-    const url = '/Jonathan Cocuy CVH.pdf';
+    const cvFile = language === 'en' 
+      ? '/Jonathan Cocuy CVH-EN.pdf' 
+      : '/Jonathan Cocuy CV-ES.pdf';
+      
     const link = document.createElement('a');
-    link.href = url;
-    link.download = 'Jonathan_Cocuy_CV.pdf';
+    link.href = cvFile;
+    link.download = language === 'en' ? 'Jonathan_Cocuy_CV_EN.pdf' : 'Jonathan_Cocuy_CV_ES.pdf';
     link.click();
   };
 
@@ -51,22 +54,14 @@ export const About = () => {
             </div>
             
             <div className="info_grid">
+              <div className="info_item" dangerouslySetInnerHTML={{__html: ABOUT.item1}} />
+              <div className="info_item" dangerouslySetInnerHTML={{__html: ABOUT.item2}} />
               <div className="info_item">
-                <span className="info_label">Nombre:</span>
-                <span className="info_value">Jonathan Cocuy Porras</span>
+                 {/* Combinamos el label del JSON con el cálculo dinámico */}
+                 <span dangerouslySetInnerHTML={{__html: ABOUT.item3}} />
+                 <span style={{marginLeft: '5px'}}>{age} {language === 'en' ? 'Years' : 'Años'}</span>
               </div>
-              <div className="info_item">
-                <span className="info_label">De:</span>
-                <span className="info_value">Bogotá, Colombia</span>
-              </div>
-              <div className="info_item">
-                <span className="info_label">Edad:</span>
-                <span className="info_value">{age} Años</span>
-              </div>
-              <div className="info_item">
-                <span className="info_label">Email:</span>
-                <span className="info_value">jonathancp145@gmail.com</span>
-              </div>
+              <div className="info_item" dangerouslySetInnerHTML={{__html: ABOUT.item4}} />
             </div>
 
             <button className="download_btn" onClick={downloadCV}>

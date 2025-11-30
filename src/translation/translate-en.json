@@ -17,16 +17,19 @@
     },
     {
       "content": "Experience"
+    },
+    { 
+      "content": "Contact Me" 
     }
   ],
 
-  "contact_navbar": [{ "content": "Contact Me" }],
+  "header_title": "Welcome",
 
   "home": [
     {
       "title": "Hello👋,",
-      "subtitle": "I'm a Software Developer",
-      "paragraph": "“Passionate about creating innovative solutions that enhance user experience.”"
+      "subtitle": "I am a Software Developer",
+      "paragraph": "“Passionate about creating innovative solutions that improve the user experience.”"
     }
   ],
 
@@ -34,7 +37,7 @@
     {
       "title": "Who am I?",
       "subtitle": "I am Jonathan Cocuy, a Junior Software Developer focused on Front-End",
-      "paragraph": "I am a developer with over a year of experience in web development, focused on creating intuitive and functional interfaces that deliver an exceptional user experience. My passion for design and technology drives me to stay up to date with the latest industry trends, constantly improving my technical skills and ability to tackle complex problems.<br><br> I am known for my meticulous attention to detail, ability to quickly learn new tools and languages, and my teamwork skills. These qualities have allowed me to adapt and contribute effectively to collaborative projects. My professional goal is to continue growing and adding value to innovative projects that challenge my creativity and technical knowledge.",
+      "paragraph": "I am a developer with over a year of experience in web development, focused on creating intuitive and functional interfaces that provide an exceptional user experience. My passion for design and technology motivates me to stay updated with the latest industry trends, constantly improving my technical skills and my ability to address complex problems.<br><br> I am characterized by meticulous attention to detail, ease of quickly learning new tools and languages, and my ability to work in a team. These qualities have allowed me to adapt and contribute effectively in collaborative projects. My professional goal is to continue growing and adding value to innovative projects that challenge my creativity and technical knowledge.",
       "item1": "<b>Name: </b> Jonathan Cocuy Porras",
       "item2": "<b>From: </b>Bogotá, Colombia",
       "item3": "<b>Age: </b>",
@@ -45,26 +48,76 @@
   ],
 
   "experience": {
-    "title": "Professional Experience",
+    "title1": "Skills",
+    "title2": "Professional Experience",
     "jobs": [
       {
         "titleJob": "Kuepa Edutech",
         "dateJob": "February 2024 - Present",
-        "textJob": "<b>Development of educational games: </b> Creation of interactive games for primary education, such as matching, selecting, dragging, and memory games, using React, TypeScript, and SCSS. <br><br> <b>Design and implementation: </b> Development of game logic and attractive interfaces to enhance the educational experience. <br><br> <b>Bug fixing: </b> Identification and resolution of errors, ensuring a seamless user experience. <br><br> <b>Optimization and maintenance: </b>Continuous improvement of performance and code maintenance to ensure efficiency and scalability.",
+        "textJob": "<b>Educational Game Development: </b> Creation of interactive games for primary education, such as matching, selection, drag and drop, and memory games, using React, TypeScript, and SASS. <br><br> <b>Design and Implementation: </b> Development of game logic and attractive interfaces to improve the educational experience. <br><br> <b>Functionality Fixes: </b> Identification and resolution of bugs, ensuring a smooth user experience. <br><br> <b>Optimization and Maintenance: </b>Continuous improvement of performance and code maintenance to guarantee efficiency and scalability.",
         "urlJob": "https://www.kuepa.com/"
       },
       {
         "titleJob": "DapMarket",
         "dateJob": "December 2023 - February 2024",
-        "textJob": "<b>Website creation: </b> Development of websites using WordPress and Elementor, ensuring attractive, functional, and client-specific designs. <br><br> <b>SEO implementation and UX diagnostics: </b> Optimization for search engines and user experience analysis, enhancing site usability and accessibility. <br><br> <b>Server and email management: </b> Administration of servers, email accounts, and passwords, ensuring system operability and security. <br><br> <b>Hosting and domain management: </b> Configuration and management of hosting, domains, and subdomains to optimize web infrastructure. <br><br> <b>Website optimization: </b> Performance and speed improvements, providing a smooth and efficient user experience.",
+        "textJob": "<b>Web Page Creation: </b>Development of websites using WordPress and Elementor, ensuring attractive, functional designs adapted to client needs. <br><br> <b>SEO Implementation and UX Diagnostics: </b>Search engine optimization and user experience analysis, improving site usability and accessibility. <br><br> <b>Server and Email Administration: </b>Management of servers, emails, and passwords, guaranteeing system operability and security. <br><br> <b>Hosting and Domain Management: </b>Configuration and administration of hosting, domains, and subdomains to optimize web infrastructure. <br><br> <b>Website Optimization: </b>Improvement of site performance and speed, providing a smooth and efficient user experience.",
         "urlJob": "https://dapmarket.com.co/"
       },
       {
         "titleJob": "Valemas",
         "dateJob": "January 2023 - July 2023",
-        "textJob": "<b>Bug fixing: </b> Identification and resolution of technical errors in applications developed with Angular, improving system performance and stability. <br><br> <b>Feature and style development: </b> Implementation of new features and styles using Angular, TypeScript, and CSS, meeting project requirements. <br><br> <b>Data and tools management: </b> Administration of databases and data uploads via SQL Server, cloud storage management with AWS (S3), and WordPress solutions. Use of Flipsnack for creating and distributing interactive content. <br><br> <b>Technical documentation: </b> Writing and maintaining documentation in Word to facilitate understanding and maintenance of implemented features.",
+        "textJob": "<b>Bug Fixing: </b>Identification and resolution of technical errors in applications developed with Angular, improving system performance and stability. <br><br> <b>Functionality and Style Development: </b>Implementation of new functionalities and styles using Angular, TypeScript, and CSS, meeting project requirements. <br><br> <b>Data and Tool Management: </b> Database administration and input loading using SQL Server, cloud storage management with AWS (S3), and WordPress solutions. Use of Flipsnack for creating and distributing interactive content. <br><br> <b>Technical Documentation: </b>Writing and maintaining documentation in Word to facilitate understanding and maintenance of implemented functionalities.",
         "urlJob": "https://www.valemas.com/"
       }
+    ]
+  },
+
+  "projects": {
+    "title": "My Projects",
+    "description": "In this section, I showcase projects that reflect my experience as a frontend developer, creating functional, attractive, and optimized interfaces.",
+    "titles": {
+      "games": "Games:",
+      "devs": "Other Projects:"
+    },
+    "games": [
+      {
+        "title": "Playnetic",
+        "description": "Educational web platform with multiple interactive games. Developed with React, TypeScript, and Redux, it includes 7 game categories (selection, drag & drop, English, word search, crossword, writing, and relations), a points and levels system, animations with GSAP and Framer Motion, and responsive design. Project in active development (frontend and backend).",
+        "title_link": "View Code",
+        "link": "https://github.com/jonathanCocuy/playnetic",
+        "preview": "Preview",
+        "link_preview": "https://playnetic.vercel.app/"
+      }
+    ],
+    "devs": [
+      {
+        "title": "Chat Socket",
+        "description": "Interactive game that challenges users to drag and drop elements into specific positions.",
+        "title_link": "View Code",
+        "link": "https://github.com/jonathanCocuy/DragGame",
+        "preview": "Preview",
+        "link_preview": ""
+      }
+    ]
+  },
+
+  "contact": {
+    "title": "Let's Talk!",
+    "description": "Do you have a project in mind or need help with web development? <br> Don't hesitate to write to me. I'm ready to collaborate with you!",
+    "gmail": [
+      {
+        "name": "👤 Your Name",
+        "email": "✉️ Your Email",
+        "number": "☎️ Your Phone Number",
+        "message": "💬 Your Message..."
+      }
+    ],
+    "send": "Send",
+    "title_info": "Get in Touch",
+    "info": [
+      { "data": "<span>📧</span> jonathancp145@gmail.com" },
+      { "data": "<span>📞</span> +57 3058754602" },
+      { "data": "<span>📍</span> Bogotá, Colombia" }
     ]
   },
 

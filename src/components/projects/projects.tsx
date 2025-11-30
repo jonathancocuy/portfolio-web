@@ -1,14 +1,15 @@
 import "./projects-style.scss";
 import DND_GAME from "../../images/playnetic.webp"
 import PREVIEW from "../../images/preview.webp"
-import DATA from "../../translation/translate-es.json";
+import { useLanguage } from "../../hooks/useLanguage";
 import GH_BOX_ICON from "../../images/github-boxicon.webp"
 import { motion, Variants } from "framer-motion";
 
 export const Projects = () => {
-  /* const DEVS = DATA.projects.devs; */
-  const GAMES = DATA.projects.games;
-  const TITLES = DATA.projects.titles;
+  const { translations: t } = useLanguage();
+  /* const DEVS = t.projects.devs; */
+  const GAMES = t.projects.games;
+  const TITLES = t.projects.titles;
 
   const linkGitHub = (url:string) => {
     if (url) {
@@ -41,7 +42,7 @@ export const Projects = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
         >
-          {DATA.projects.title}
+          {t.projects.title}
         </motion.h1>
         <motion.p 
           className="description"
@@ -50,7 +51,7 @@ export const Projects = () => {
           transition={{ delay: 0.2 }}
           viewport={{ once: true }}
         >
-          {DATA.projects.description}
+          {t.projects.description}
         </motion.p>
       </div>
       

@@ -1,11 +1,12 @@
 import { Link, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
-import DATA from "../translation/translate-es.json";
+import { useLanguage } from "../hooks/useLanguage";
 import PORTFOLIO_LOGO from "../images/portfolio-logo.webp";
 import "./navbar-style.scss";
 
 export const Navbar = () => {
-  const HEADER = DATA.header;
+  const { translations: t, language, toggleLanguage } = useLanguage();
+  const HEADER = t.header;
   const location = useLocation();
   const [active, setActive] = useState("/");
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -23,14 +24,17 @@ export const Navbar = () => {
 
   useEffect(() => {
     const path = location.pathname;
-    const activeItem = HEADER.find(item => {
-      const link = getNavLink(item.content);
-      return link === path;
-    });
+    // Lógica simplificada basada en ruta para activar el item
+    // Ya que el texto del header cambia, es mejor confiar en la ruta
+    let activeContent = "";
+    if (path === "/") activeContent = HEADER[0].content; // Home
+    else if (path === "/about") activeContent = HEADER[1].content; // About
+    else if (path === "/projects") activeContent = HEADER[2].content; // Projects
+    else if (path === "/experience") activeContent = HEADER[3].content; // Experience
+    else if (path === "/contact") activeContent = HEADER[4].content; // Contact
     
-    if (path === "/") setActive("Inicio");
-    else if (activeItem) setActive(activeItem.content);
-  }, [location.pathname, HEADER]);
+    if (activeContent) setActive(activeContent);
+  }, [location.pathname, HEADER, language]);
 
   const toggleMenu = () => {
     setIsMenuOpen(!isMenuOpen);
@@ -47,22 +51,30 @@ export const Navbar = () => {
     setActive(itemName);
   };
 
-  const getNavLink = (content: string) => {
-    const lowerContent = content.toLowerCase();
-    if (lowerContent.includes("inicio") || lowerContent.includes("home")) return "/";
-    if (lowerContent.includes("sobre") || lowerContent.includes("about")) return "/about";
-    if (lowerContent.includes("contact") || lowerContent.includes("contáctame")) return "/contact";
-    if (lowerContent.includes("proyectos") || lowerContent.includes("projects")) return "/projects";
-    if (lowerContent.includes("experiencia") || lowerContent.includes("experience")) return "/experience";
-    return "/";
+  const getNavLink = (index: number) => {
+    switch(index) {
+      case 0: return "/";
+      case 1: return "/about";
+      case 2: return "/projects";
+      case 3: return "/experience";
+      case 4: return "/contact";
+      default: return "/";
+    }
   };
 
   return (
     <nav className={`navbar_container ${scrolled ? "scrolled" : ""}`}>
       <div className="navbar_content">
-        <Link to="/" className="logo_link" onClick={() => closeMenu("Inicio")}>
+        <Link to="/" className="logo_link" onClick={() => closeMenu(HEADER[0].content)}>
           <img src={PORTFOLIO_LOGO} alt="Portfolio Logo" className="logo" />
         </Link>
+
+        {/* Botón de idioma visible solo en responsive (entre logo y hamburguesa) */}
+        <div className="mobile_lang_switch">
+          <button onClick={toggleLanguage} className="lang_btn">
+            {language === 'es' ? 'EN' : 'ES'}
+          </button>
+        </div>
 
         <button 
           className={`menu_toggle ${isMenuOpen ? "is-active" : ""}`} 
@@ -78,7 +90,7 @@ export const Navbar = () => {
           {HEADER.map((item, index) => (
             <li className="nav_item" key={index}>
               <Link
-                to={getNavLink(item.content)}
+                to={getNavLink(index)}
                 className={`nav_link ${active === item.content ? "active" : ""}`}
                 onClick={() => closeMenu(item.content)}
               >
@@ -86,6 +98,11 @@ export const Navbar = () => {
               </Link>
             </li>
           ))}
+          <li className="nav_item language_switch desktop_only">
+            <button onClick={toggleLanguage} className="lang_btn">
+              {language === 'es' ? 'EN' : 'ES'}
+            </button>
+          </li>
         </ul>
       </div>
     </nav>

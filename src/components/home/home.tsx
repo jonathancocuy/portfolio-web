@@ -1,8 +1,5 @@
 import React from "react";
-import X_IMG from "../../images/x.webp"
-import GITHUB_IMG from "../../images/github.webp";
-import LINKEDIN_IMG from "../../images/linkedin.webp";
-import DATA from "../../translation/translate-es.json";
+import { useLanguage } from "../../hooks/useLanguage";
 import IMAGE_PRINCIPAL from "../../images/image-principal.webp"
 import { TextReveal } from "../ui/TextReveal";
 import { StarBackground } from "../ui/StarBackground";
@@ -10,10 +7,10 @@ import { SocialDock } from "../ui/SocialDock";
 import "./home-style.scss";
 import { motion } from "framer-motion";
 
-const HOME = DATA.home;
-const URL = DATA.urls;
-
 export const Home = () => {
+  const { translations: t } = useLanguage();
+  const HOME = t.home;
+  
   return (
     <div className="home_container">
       {/* Nuevo fondo 3D de partículas */}
@@ -60,7 +57,7 @@ export const Home = () => {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 1.2 }}
               >
-                <a href="#contact" className="primary_btn">Contáctame</a>
+                <a href="/contact" className="primary_btn">{t.header[4].content}</a>
                 <SocialDock />
               </motion.div>
             </div>

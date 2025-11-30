@@ -1,12 +1,13 @@
 import React, { useRef, useState } from "react";
+import { useLanguage } from "../../hooks/useLanguage";
 import "./contact-style.scss";
 import emailjs from "@emailjs/browser";
-import DATA from "../../translation/translate-es.json";
 import Swal from 'sweetalert2'
 // Eliminamos FadeIn
 
 export const Contact = () => {
-  const CONTACT = DATA.contact;
+  const { translations: t } = useLanguage();
+  const CONTACT = t.contact;
   const FORM_DATA = CONTACT.gmail;
   const FORM_INFO = CONTACT.info;
 
@@ -56,7 +57,7 @@ export const Contact = () => {
         }
       );
   };
-
+  
   return (
     <div className="contact_container" id="contact">
       <div className="contact_wrapper">
