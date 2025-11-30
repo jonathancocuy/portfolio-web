@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { useLanguage } from "../../hooks/useLanguage";
 import "./about-style.scss";
-import ABOUT_IMAGE from "../../images/neymar.webp"
+import ABOUT_IMAGE from "../../images/potrait.jpg"
 
 export const About = () => {
   const { translations: t, language } = useLanguage();
