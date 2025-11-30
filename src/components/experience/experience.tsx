@@ -35,12 +35,12 @@ export const Experience = () => {
           {imageMap.map((item, index) => (
             // Usamos SpotlightCard en lugar de un div normal
             <SpotlightCard key={index} className="skill_card_wrapper">
-               <div className="skill_content">
-                <div className="icon_wrapper">
-                  <img src={item.image} alt={item.text} className="skill_icon" style={{ borderRadius: item.borderRadius }} />
+                <div className="skill_content">
+                  <div className="icon_wrapper">
+                    <img src={item.image} alt={item.text} className="skill_icon" style={{ borderRadius: item.borderRadius }} />
+                  </div>
+                  <p className="skill_name">{item.text}</p>
                 </div>
-                <p className="skill_name">{item.text}</p>
-               </div>
             </SpotlightCard>
           ))}
         </div>

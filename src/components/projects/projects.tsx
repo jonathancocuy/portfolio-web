@@ -1,13 +1,12 @@
 import "./projects-style.scss";
 import DND_GAME from "../../images/playnetic.webp"
-import GAME_EDU from "../../images/gameEdutech.jpg"
 import PREVIEW from "../../images/preview.webp"
 import DATA from "../../translation/translate-es.json";
 import GH_BOX_ICON from "../../images/github-boxicon.webp"
 import { motion, Variants } from "framer-motion";
 
 export const Projects = () => {
-  const DEVS = DATA.projects.devs;
+  /* const DEVS = DATA.projects.devs; */
   const GAMES = DATA.projects.games;
   const TITLES = DATA.projects.titles;
 
