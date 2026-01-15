@@ -8,7 +8,8 @@ import Next from "../images/nextjs.webp";
 import Ts from "../images/typescript.webp";
 import Node from "../images/node-logo.webp";
 import Express from "../images/expressjs.webp"
-import Supabase from "../images/supabase.webp";
+import Tailwind from "../images/tailwind.webp";
+import Redux from "../images/redux.webp";
 import GitHub from "../images/github-logo.webp";
 import Wordpress from "../images/wordpress.webp";
 
@@ -64,15 +65,25 @@ export const imageMap = [
     borderRadius: "none",
   },
   {
+    image: Tailwind,
+    text: "Tailwind CSS",
+    borderRadius: "100%",
+  },
+  {
+    image: Redux,
+    text: "Redux",
+    borderRadius: "100%",
+  },
+  {
     image: MySQL,
     text: "MySQL",
     borderRadius: "none",
   },
-  {
+/*   {
     image: Supabase,
     text: "Supabase",
     borderRadius: "none"
-  },
+  }, */
   {
     image: Wordpress,
     text: "Wordpress",
