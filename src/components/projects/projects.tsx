@@ -38,7 +38,6 @@ export const Projects = () => {
     switch (image) {
       case 0: return PLAYNETIC;
       case 1: return ON_SHOP;
-      case 1: return PREVIEW;
       default: return undefined;
     }
   };
