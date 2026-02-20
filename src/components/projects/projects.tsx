@@ -1,5 +1,6 @@
 import "./projects-style.scss";
-import DND_GAME from "../../images/playnetic.webp"
+import PLAYNETIC from "../../images/playnetic.webp";
+import ON_SHOP from "../../images/OnShop.webp";
 import PREVIEW from "../../images/preview.webp"
 import { useLanguage } from "../../hooks/useLanguage";
 import GH_BOX_ICON from "../../images/github-boxicon.webp"
@@ -33,6 +34,15 @@ export const Projects = () => {
     }
   };
 
+  const imageProjects = (image: number) => {
+    switch (image) {
+      case 0: return PLAYNETIC;
+      case 1: return ON_SHOP;
+      case 1: return PREVIEW;
+      default: return undefined;
+    }
+  };
+
   return (
     <div className="projects_container">
       <div className="projects_header">
@@ -58,7 +68,7 @@ export const Projects = () => {
       <div className="games_section">
         <h2 className="section_title">
           <span className="title_accent"></span>
-          {TITLES.games}
+          {TITLES}
         </h2>
         <div className="projects_list">
           {GAMES.map((text, index) => (
@@ -71,7 +81,7 @@ export const Projects = () => {
               viewport={{ once: true, margin: "-100px" }}
             >
               <div className="project_image_wrapper">
-                <img className="project_image" src={DND_GAME} alt={text.title} />
+                <img className="project_image" src={imageProjects(text.image)} alt={text.title} />
                 <div className="image_glow"></div>
               </div>
               <div className="project_content">

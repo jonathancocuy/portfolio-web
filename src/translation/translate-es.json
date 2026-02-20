@@ -86,18 +86,25 @@
   "projects": {
     "title": "Mis Proyectos",
     "description": "En esta sección muestro proyectos que reflejan mi experiencia como desarrollador frontend, creando interfaces funcionales, atractivas y optimizadas.",
-    "titles": {
-      "games": "Juegos:",
-      "devs": "Otros proyectos:"
-    },
+    "titles": "Proyectos:",
     "games": [
+      {
+        "title": "On-Shop",
+        "description": "Tienda online full-stack desarrollada con Next.js (App Router) en el frontend y Express.js + MySQL en el backend. Permite explorar categorías y productos, gestionar favoritos y carrito, y realizar flujos completos de compra mediante una API propia protegida con autenticación JWT y validación con Zod. Incluye interfaz responsive con estados de carga, filtros dinámicos y animaciones visuales, junto a una arquitectura basada en controladores, servicios y middleware, uso de variables de entorno y despliegue independiente (frontend y API). Proyecto ideal para portafolio por integrar experiencia de usuario moderna y lógica backend robusta.",
+        "title_link": "Ver código",
+        "link": "https://github.com/jonathanCocuy/online-shop",
+        "preview": "Previsualización",
+        "link_preview": "https://playnetic.vercel.app/",
+        "image": 1
+      },
       {
         "title": "Playnetic",
         "description": "Plataforma web educativa con múltiples juegos interactivos. Desarrollada con React, TypeScript y Redux, incluye 7 categorías de juegos (selección, drag & drop, inglés, sopa de letras, crucigrama, escritura y relaciones), sistema de puntos y niveles, animaciones con GSAP y Framer Motion, y diseño responsive. Proyecto en desarrollo activo (frontend y backend).",
         "title_link": "Ver código",
         "link": "https://github.com/jonathanCocuy/playnetic",
         "preview": "Previsualización",
-        "link_preview": "https://playnetic.vercel.app/"
+        "link_preview": "https://playnetic.vercel.app/",
+        "image": 0
       }
     ],
     "devs": [
