@@ -90,7 +90,7 @@
     "games": [
       {
         "title": "On-Shop",
-        "description": "Full-stack online store built with Next.js (App Router) on the frontend and Express.js + MySQL on the backend. It allows users to browse categories and products, manage favorites and cart, and complete full purchase flows through a custom API secured with JWT authentication and Zod validation. It includes a responsive interface with loading states, dynamic filters, and visual animations, along with an architecture based on controllers, services, and middleware, environment variable usage, and independent deployment (frontend and API). Ideal portfolio project that showcases both modern user experience design and robust backend logic.",
+        "description": "Full-stack online store built with Next.js (App Router) on the frontend and Express.js + MySQL on the backend. It allows users to browse categories and products, manage favorites and cart, and complete full purchase flows through a custom API secured with JWT authentication and Zod validation. It includes a responsive interface with loading states, dynamic filters, and visual animations, along with an architecture based on controllers, services, and middleware, environment variable usage, and independent deployment (frontend and API). The deploy for the frontend is in Vercel and the backend in AWS EC2.",
         "title_link": "View Code",
         "link": "https://github.com/jonathanCocuy/online-shop",
         "preview": "Preview",
