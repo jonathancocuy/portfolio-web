@@ -42,7 +42,7 @@
     {
       "title": "Quién soy?",
       "subtitle": "Yo soy Jonathan Cocuy, un Desarrollador de Software Junior enfocado en el Front-End",
-      "paragraph": "Construyo aplicaciones web modernas, escalables e inteligentes.Con más de dos años de experiencia como Frontend Developer, me especializo en React y TypeScript, creando interfaces dinámicas, juegos educativos y experiencias digitales optimizadas. También desarrollo soluciones backend utilizando Node.js / Express, lo que me permite abordar los proyectos desde una perspectiva full-stack. Implemento activamente funcionalidades impulsadas por Inteligencia Artificial, trabajando con prompt engineering e integraciones de LLM para crear experiencias de usuario más inteligentes e interactivas. Me enfoco en el rendimiento, la arquitectura limpia y en entregar valor real a través de la tecnología.",
+      "paragraph": "Construyo aplicaciones web modernas, escalables e inteligentes. Con más de dos años de experiencia como Frontend Developer, me especializo en React y TypeScript, creando interfaces dinámicas, juegos educativos y experiencias digitales optimizadas. También desarrollo soluciones backend utilizando Node.js / Express, lo que me permite abordar los proyectos desde una perspectiva full-stack. Implemento activamente funcionalidades impulsadas por Inteligencia Artificial, trabajando con prompt engineering e integraciones de LLM para crear experiencias de usuario más inteligentes e interactivas. Me enfoco en el rendimiento, la arquitectura limpia y en entregar valor real a través de la tecnología.",
       "item1": "<b>Nombre: </b> Jonathan Cocuy Porras",
       "item2": "<b>De: </b>Bogotá, Colombia",
       "item3": "<b>Edad: </b>",
@@ -94,7 +94,7 @@
         "title_link": "Ver código",
         "link": "https://github.com/jonathanCocuy/online-shop",
         "preview": "Previsualización",
-        "link_preview": "https://playnetic.vercel.app/",
+        "link_preview": "https://online-shop-bay.vercel.app/",
         "image": 1
       },
       {
