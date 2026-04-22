@@ -89,6 +89,15 @@
     "titles": "Projects:",
     "games": [
       {
+        "title": "FinTracker",
+        "description": "Full-stack financial assistant developed with Next.js (App Router) on the frontend and Supabase (PostgreSQL) on the backend. It allows users to track transactions and manage multiple accounts with independent balances, utilizing an architecture based on SQL Triggers for automatic balance synchronization and database-level business logic. The platform features an interactive dashboard with KPI visualization, dynamic charts, and a high-fidelity responsive interface secured by robust authentication and Row Level Security (RLS) policies to ensure total data privacy. The project integrates strict Zod validation, optimized loading states, and a minimalist design focused on performance and scalability, fully deployed on the Vercel infrastructure.",
+        "title_link": "View Code",
+        "link": "https://github.com/jonathanCocuy/FinTracker",
+        "preview": "Preview",
+        "link_preview": "https://fintracker.jonathancocuy-dev.online/",
+        "image": 2
+      },
+      {
         "title": "On-Shop",
         "description": "Full-stack online store built with Next.js (App Router) on the frontend and Express.js + MySQL on the backend. It allows users to browse categories and products, manage favorites and cart, and complete full purchase flows through a custom API secured with JWT authentication and Zod validation. It includes a responsive interface with loading states, dynamic filters, and visual animations, along with an architecture based on controllers, services, and middleware, environment variable usage, and independent deployment (frontend and API). The deploy for the frontend is in Vercel and the backend in AWS EC2.",
         "title_link": "View Code",

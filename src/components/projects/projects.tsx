@@ -1,7 +1,8 @@
 import "./projects-style.scss";
 import PLAYNETIC from "../../images/playnetic.webp";
 import ON_SHOP from "../../images/OnShop.webp";
-import PREVIEW from "../../images/preview.webp"
+import PREVIEW from "../../images/preview.webp";
+import FIN_TRACKER from "../../images/FinTracker.png";
 import { useLanguage } from "../../hooks/useLanguage";
 import GH_BOX_ICON from "../../images/github-boxicon.webp"
 import { motion, Variants } from "framer-motion";
@@ -38,6 +39,7 @@ export const Projects = () => {
     switch (image) {
       case 0: return PLAYNETIC;
       case 1: return ON_SHOP;
+      case 2: return FIN_TRACKER;
       default: return undefined;
     }
   };
