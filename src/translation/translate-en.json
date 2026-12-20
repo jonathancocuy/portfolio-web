@@ -79,45 +79,44 @@
 
   "projects": {
     "title": "My Projects",
-    "description": "In this section, I showcase projects that reflect my experience as a frontend developer, creating functional, attractive, and optimized interfaces.",
+    "description": "In this section, I showcase projects that reflect my experience as a Full-Stack Developer, building functional, attractive, and optimized web and mobile products from front to back.",
     "titles": "Projects:",
     "games": [
       {
-        "title": "FinTracker",
-        "description": "Full-stack financial assistant developed with Next.js (App Router) on the frontend and Supabase (PostgreSQL) on the backend. It allows users to track transactions and manage multiple accounts with independent balances, utilizing an architecture based on SQL Triggers for automatic balance synchronization and database-level business logic. The platform features an interactive dashboard with KPI visualization, dynamic charts, and a high-fidelity responsive interface secured by robust authentication and Row Level Security (RLS) policies to ensure total data privacy. The project integrates strict Zod validation, optimized loading states, and a minimalist design focused on performance and scalability, fully deployed on the Vercel infrastructure.",
+        "title": "HaruX",
+        "description": "Full-stack financial assistant developed with Next.js (App Router) on the frontend and Supabase (PostgreSQL) on the backend. It includes both a web client and a mobile client built with Expo and React Native, sharing the same Supabase backend. It allows users to track transactions and manage multiple accounts with independent balances, utilizing an architecture based on SQL Triggers for automatic balance synchronization and database-level business logic. The platform features an interactive dashboard with KPI visualization, dynamic charts, and a high-fidelity responsive interface secured by robust authentication and Row Level Security (RLS) policies to ensure total data privacy. The project integrates strict Zod validation, optimized loading states, and a minimalist design focused on performance and scalability, fully deployed on the Vercel infrastructure.",
         "title_link": "View Code",
-        "link": "https://github.com/jonathanCocuy/FinTracker",
+        "link": "",
         "preview": "Preview",
-        "link_preview": "https://fintracker.jonathancocuy-dev.online/",
+        "link_preview": "https://harux.jonathancocuy-dev.online/",
         "image": 2
       },
       {
         "title": "On-Shop",
         "description": "Full-stack online store built with Next.js (App Router) on the frontend and Express.js + MySQL on the backend. It allows users to browse categories and products, manage favorites and cart, and complete full purchase flows through a custom API secured with JWT authentication and Zod validation. It includes a responsive interface with loading states, dynamic filters, and visual animations, along with an architecture based on controllers, services, and middleware, environment variable usage, and independent deployment (frontend and API). The deploy for the frontend is in Vercel and the backend in AWS EC2.",
         "title_link": "View Code",
-        "link": "https://github.com/jonathanCocuy/online-shop",
+        "link": "https://github.com/jonathancocuy/on-shop-web",
         "preview": "Preview",
         "link_preview": "https://online-shop-bay.vercel.app/",
         "image": 1
       },
       {
-        "title": "Playnetic",
-        "description": "Educational web platform with multiple interactive games. Developed with React, TypeScript, and Redux, it includes 7 game categories (selection, drag & drop, English, word search, crossword, writing, and relations), a points and levels system, animations with GSAP and Framer Motion, and responsive design. Project in active development (frontend and backend).",
+        "title": "PitchX",
+        "description": "Mobile app for football coaches built with Expo, React Native, TypeScript, and Supabase. It manages players and teams, attendance, tactical boards, and categories, with a complete authentication flow.",
         "title_link": "View Code",
-        "link": "https://github.com/jonathanCocuy/playnetic",
+        "link": "",
         "preview": "Preview",
-        "link_preview": "https://playnetic.vercel.app/",
-        "image": 0
-      }
-    ],
-    "devs": [
+        "link_preview": "",
+        "image": -1
+      },
       {
-        "title": "Chat Socket",
-        "description": "Interactive game that challenges users to drag and drop elements into specific positions.",
+        "title": "PenziX",
+        "description": "Management app for small businesses (daily cash closing, Nequi/Bold payments, voice orders), built with Expo, React Native, and Supabase. Currently in development.",
         "title_link": "View Code",
-        "link": "https://github.com/jonathanCocuy/DragGame",
+        "link": "",
         "preview": "Preview",
-        "link_preview": ""
+        "link_preview": "",
+        "image": -1
       }
     ]
   },

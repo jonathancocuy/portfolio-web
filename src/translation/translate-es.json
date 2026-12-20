@@ -79,45 +79,44 @@
 
   "projects": {
     "title": "Mis Proyectos",
-    "description": "En esta sección muestro proyectos que reflejan mi experiencia como desarrollador frontend, creando interfaces funcionales, atractivas y optimizadas.",
+    "description": "En esta sección muestro proyectos que reflejan mi experiencia como Desarrollador Full-Stack, construyendo productos web y móviles funcionales, atractivos y optimizados de principio a fin.",
     "titles": "Proyectos:",
     "games": [
       {
-        "title": "FinTracker",
-        "description": "Asistente financiero full-stack desarrollado con Next.js (App Router) en el frontend y Supabase (PostgreSQL) en el backend. Permite registrar transacciones y gestionar múltiples cuentas con balances independientes, utilizando una arquitectura basada en SQL Triggers para la sincronización automática de saldos y lógica de negocio directamente en la base de datos. Incluye un dashboard interactivo con visualización de KPIs, gráficas dinámicas y una interfaz responsive de alta fidelidad protegida mediante autenticación robusta y políticas de Row Level Security (RLS) para garantizar la privacidad total de los datos. El proyecto integra validación estricta con Zod, manejo de estados de carga y un diseño minimalista optimizado para el rendimiento y la escalabilidad, desplegado íntegramente en la infraestructura de Vercel.",
+        "title": "HaruX",
+        "description": "Asistente financiero full-stack desarrollado con Next.js (App Router) en el frontend y Supabase (PostgreSQL) en el backend. Incluye un cliente web y un cliente móvil construido con Expo y React Native, compartiendo el mismo backend de Supabase. Permite registrar transacciones y gestionar múltiples cuentas con balances independientes, utilizando una arquitectura basada en SQL Triggers para la sincronización automática de saldos y lógica de negocio directamente en la base de datos. Incluye un dashboard interactivo con visualización de KPIs, gráficas dinámicas y una interfaz responsive de alta fidelidad protegida mediante autenticación robusta y políticas de Row Level Security (RLS) para garantizar la privacidad total de los datos. El proyecto integra validación estricta con Zod, manejo de estados de carga y un diseño minimalista optimizado para el rendimiento y la escalabilidad, desplegado íntegramente en la infraestructura de Vercel.",
         "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/FinTracker",
+        "link": "",
         "preview": "Previsualización",
-        "link_preview": "https://fintracker.jonathancocuy-dev.online/",
+        "link_preview": "https://harux.jonathancocuy-dev.online/",
         "image": 2
       },
       {
         "title": "On-Shop",
         "description": "Tienda online full-stack desarrollada con Next.js (App Router) en el frontend y Express.js + MySQL en el backend. Permite explorar categorías y productos, gestionar favoritos y carrito, y realizar flujos completos de compra mediante una API propia protegida con autenticación JWT y validación con Zod. Incluye interfaz responsive con estados de carga, filtros dinámicos y animaciones visuales, junto a una arquitectura basada en controladores, servicios y middleware, uso de variables de entorno y despliegue independiente (frontend y API). El despliegue para el frontend es en Vercel y el backend en AWS EC2.",
         "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/online-shop",
+        "link": "https://github.com/jonathancocuy/on-shop-web",
         "preview": "Previsualización",
         "link_preview": "https://onshop.jonathancocuy-dev.online/",
         "image": 1
       },
       {
-        "title": "Playnetic",
-        "description": "Plataforma web educativa con múltiples juegos interactivos. Desarrollada con React, TypeScript y Redux, incluye 7 categorías de juegos (selección, drag & drop, inglés, sopa de letras, crucigrama, escritura y relaciones), sistema de puntos y niveles, animaciones con GSAP y Framer Motion, y diseño responsive. Proyecto en desarrollo activo (frontend y backend).",
+        "title": "PitchX",
+        "description": "Aplicación móvil para entrenadores de fútbol, construida con Expo, React Native, TypeScript y Supabase. Gestiona jugadores y equipos, asistencia, pizarras tácticas y categorías, con un flujo de autenticación completo.",
         "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/playnetic",
+        "link": "",
         "preview": "Previsualización",
-        "link_preview": "https://playnetic.vercel.app/",
-        "image": 0
-      }
-    ],
-    "devs": [
+        "link_preview": "",
+        "image": -1
+      },
       {
-        "title": "Chat Socket",
-        "description": "Juego interactivo que desafía a los usuarios a arrastrar y soltar elementos en posiciones específicas.",
+        "title": "PenziX",
+        "description": "Aplicación de gestión para pequeños negocios (cierre de caja diario, pagos Nequi/Bold, pedidos por voz), construida con Expo, React Native y Supabase. Actualmente en desarrollo.",
         "title_link": "Ver código",
-        "link": "https://github.com/jonathanCocuy/DragGame",
+        "link": "",
         "preview": "Previsualización",
-        "link_preview": ""
+        "link_preview": "",
+        "image": -1
       }
     ]
   },
