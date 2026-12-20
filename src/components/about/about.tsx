@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React from "react";
 import { useLanguage } from "../../hooks/useLanguage";
 import "./about-style.scss";
 import ABOUT_IMAGE from "../../images/potrait.jpg"
@@ -6,21 +6,6 @@ import ABOUT_IMAGE from "../../images/potrait.jpg"
 export const About = () => {
   const { translations: t, language } = useLanguage();
   const ABOUT = t.about[0];
-  const [age, setAge] = useState(0);
-
-  const calculateAge = (birthDate: any) => {
-    const today = new Date();
-    const birthDateObj = new Date(birthDate);
-    let age = today.getFullYear() - birthDateObj.getFullYear();
-    const monthDifference = today.getMonth() - birthDateObj.getMonth();
-
-    if (monthDifference < 0 || (monthDifference === 0 && today.getDate() < birthDateObj.getDate())) { age-- }
-    return age;
-  };
-
-  useEffect(() => {
-    setAge(calculateAge(ABOUT.birthDate));
-  }, [ABOUT.birthDate]);
 
   const downloadCV = () => {
     const cvFile = language === 'en' 
@@ -56,12 +41,7 @@ export const About = () => {
             <div className="info_grid">
               <div className="info_item" dangerouslySetInnerHTML={{__html: ABOUT.item1}} />
               <div className="info_item" dangerouslySetInnerHTML={{__html: ABOUT.item2}} />
-              <div className="info_item">
-                 {/* Combinamos el label del JSON con el cálculo dinámico */}
-                  <span dangerouslySetInnerHTML={{__html: ABOUT.item3}} />
-                  <span style={{marginLeft: '5px'}}>{age} {language === 'en' ? 'Years' : 'Años'}</span>
-              </div>
-              <div className="info_item" dangerouslySetInnerHTML={{__html: ABOUT.item4}} />
+              <div className="info_item info_item_full" dangerouslySetInnerHTML={{__html: ABOUT.item4}} />
             </div>
 
             <button className="download_btn" onClick={downloadCV}>

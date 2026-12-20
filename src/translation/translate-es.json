@@ -43,12 +43,10 @@
       "title": "Quién soy?",
       "subtitle": "Yo soy Jonathan Cocuy, un Desarrollador Full-Stack",
       "paragraph": "Construyo productos modernos, escalables e inteligentes de principio a fin. Con más de dos años de experiencia, trabajo en todo el stack: React, TypeScript y Next.js en el frontend, y Supabase y Node.js en el backend, construyendo productos web y móviles de principio a fin. Utilizo activamente herramientas de Inteligencia Artificial para optimizar mi flujo de desarrollo, generar código limpio y eficiente, mejorar procesos de depuración y acelerar la resolución de problemas. Me enfoco en el rendimiento, la arquitectura limpia y en entregar valor real a través de la tecnología.",
-      "item1": "<b>Nombre: </b> Jonathan Cocuy Porras",
+      "item1": "<b>Nombre: </b> Jonathan Cocuy",
       "item2": "<b>De: </b>Bogotá, Colombia",
-      "item3": "<b>Edad: </b>",
       "item4": "<b>Email :</b> jonathancp145@gmail.com",
-      "button": "Descargar CV",
-      "birthDate": "2002-04-03"
+      "button": "Descargar CV"
     }
   ],
 
@@ -136,7 +134,6 @@
     "title_info": "Ponte en contacto",
     "info": [
       { "data": "<span>📧</span> jonathancp145@gmail.com" },
-      { "data": "<span>📞</span> +57 3058754602" },
       { "data": "<span>📍</span> Bogotá, Colombia" }
     ]
   },
@@ -146,7 +143,6 @@
       "phrase": "“Construyendo el futuro, una línea de código a la vez”",
       "contact": {
         "title": "Contáctame",
-        "phone_number": "+57 3058754602",
         "email": "jonathancp145@gmail.com",
         "location": "Bogotá, Colombia"
       },

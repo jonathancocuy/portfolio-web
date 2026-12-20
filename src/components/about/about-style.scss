@@ -127,6 +127,10 @@
           gap: 20px;
           margin-bottom: 32px;
 
+          .info_item_full {
+            grid-column: 1 / -1;
+          }
+
           .info_item {
             display: flex;
             flex-direction: column;

@@ -1,7 +1,6 @@
 import "./footer-style.scss";
 import { SocialDock } from "../components/ui/SocialDock";
 import { useLanguage } from "../hooks/useLanguage";
-import PHONE_ICON from "../images/phone.webp";
 import EMAIL_ICON from "../images/email.webp";
 import LOCATION_ICON from "../images/location.webp";
 import PORFOLIO_ICON from "../images/portfolio-logo.webp";
@@ -24,10 +23,6 @@ export function Footer() {
         <div className="contact_column">
           <h3 className="column_title">{FOOTER.contact.title}</h3>
           <ul className="contact_list">
-            <li className="contact_item">
-              <img src={PHONE_ICON} alt="Phone" className="contact_icon" />
-              <span>{FOOTER.contact.phone_number}</span>
-            </li>
             <li className="contact_item">
               <img src={EMAIL_ICON} alt="Email" className="contact_icon" />
               <span>{FOOTER.contact.email}</span>
