@@ -18,14 +18,6 @@ const LinkedinIcon = () => (
   </svg>
 );
 
-const XIcon = () => (
-  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <path d="M4 4l11.733 16h4.429l-11.733-16z" fill="currentColor" stroke="none"></path>
-    <path d="M4 20l6.768-6.768m2.46-2.46L20 4"></path>
-  </svg>
-);
-
-
 function DockItem({ mouseX, children, href, label }: { mouseX: any, children: React.ReactNode, href: string, label: string }) {
   const ref = useRef<HTMLAnchorElement>(null);
 
@@ -72,9 +64,6 @@ export const SocialDock = () => {
       </DockItem>
       <DockItem mouseX={mouseX} href={URL.linkedin} label="LinkedIn">
         <LinkedinIcon />
-      </DockItem>
-      <DockItem mouseX={mouseX} href={URL.x} label="X (Twitter)">
-        <XIcon />
       </DockItem>
     </motion.div>
   );
