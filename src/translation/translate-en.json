@@ -7,7 +7,7 @@
 
   "meta": {
     "title": "Jonathan Cocuy Portfolio",
-    "description": "Jonathan Cocuy Portfolio - Frontend Developer with experience in React, TypeScript, and Angular. Specialized in creating dynamic and optimized web applications."
+    "description": "Jonathan Cocuy - Full-Stack Developer. React, Next.js, TypeScript, Supabase and React Native. Building web and mobile products end to end."
   },
 
   "header": [
@@ -33,7 +33,7 @@
   "home": [
     {
       "title": "Hello👋,",
-      "subtitle": "I am a Software Developer",
+      "subtitle": "I am a Full-Stack Developer",
       "paragraph": "“Passionate about creating innovative solutions that improve the user experience.”"
     }
   ],
@@ -41,8 +41,8 @@
   "about": [
     {
       "title": "Who am I?",
-      "subtitle": "I am Jonathan Cocuy, a Junior Software Developer focused on Front-End",
-      "paragraph": "I build modern, scalable, and intelligent web applications. With over two years of experience as a Frontend Developer, I specialize in React and TypeScript, creating dynamic interfaces, educational games, and optimized digital experiences. I also develop backend solutions using Node.js and Express, allowing me to approach projects from a full-stack perspective. I actively leverage AI tools to enhance my development workflow, generate clean and efficient code, improve debugging processes, and accelerate problem-solving. I focus on performance, clean architecture, and delivering real value through technology.",
+      "subtitle": "I am Jonathan Cocuy, a Full-Stack Developer",
+      "paragraph": "I build modern, scalable, and intelligent products from front to back. With over two years of experience, I work across the stack: React, TypeScript, and Next.js on the frontend, and Supabase and Node.js on the backend, building web and mobile products end to end. I actively leverage AI tools to enhance my development workflow, generate clean and efficient code, improve debugging processes, and accelerate problem-solving. I focus on performance, clean architecture, and delivering real value through technology.",
       "item1": "<b>Name: </b> Jonathan Cocuy Porras",
       "item2": "<b>From: </b>Bogotá, Colombia",
       "item3": "<b>Age: </b>",

@@ -7,7 +7,7 @@
 
   "meta": {
     "title": "Portfolio de Jonathan Cocuy",
-    "description": "Portfolio de Jonathan Cocuy - Desarrollador Frontend con experiencia en React, TypeScript y Angular. Especializado en crear aplicaciones web dinámicas y optimizadas."
+    "description": "Jonathan Cocuy - Desarrollador Full-Stack. React, Next.js, TypeScript, Supabase y React Native. Construyendo productos web y móviles de principio a fin."
   },
 
   "header": [
@@ -33,7 +33,7 @@
   "home": [
     {
       "title": "Hola👋,",
-      "subtitle": "Soy Desarrollador de Software",
+      "subtitle": "Soy Desarrollador Full-Stack",
       "paragraph": "“Apasionado por crear soluciones innovadoras que mejoren la experiencia del usuario.”"
     }
   ],
@@ -41,8 +41,8 @@
   "about": [
     {
       "title": "Quién soy?",
-      "subtitle": "Yo soy Jonathan Cocuy, un Desarrollador de Software Junior enfocado en el Front-End",
-      "paragraph": "Construyo aplicaciones web modernas, escalables e inteligentes. Con más de dos años de experiencia como Frontend Developer, me especializo en React y TypeScript, creando interfaces dinámicas, juegos educativos y experiencias digitales optimizadas. También desarrollo soluciones backend utilizando Node.js y Express, lo que me permite abordar los proyectos desde una perspectiva full-stack. Utilizo activamente herramientas de Inteligencia Artificial para optimizar mi flujo de desarrollo, generar código limpio y eficiente, mejorar procesos de depuración y acelerar la resolución de problemas. Me enfoco en el rendimiento, la arquitectura limpia y en entregar valor real a través de la tecnología.",
+      "subtitle": "Yo soy Jonathan Cocuy, un Desarrollador Full-Stack",
+      "paragraph": "Construyo productos modernos, escalables e inteligentes de principio a fin. Con más de dos años de experiencia, trabajo en todo el stack: React, TypeScript y Next.js en el frontend, y Supabase y Node.js en el backend, construyendo productos web y móviles de principio a fin. Utilizo activamente herramientas de Inteligencia Artificial para optimizar mi flujo de desarrollo, generar código limpio y eficiente, mejorar procesos de depuración y acelerar la resolución de problemas. Me enfoco en el rendimiento, la arquitectura limpia y en entregar valor real a través de la tecnología.",
       "item1": "<b>Nombre: </b> Jonathan Cocuy Porras",
       "item2": "<b>De: </b>Bogotá, Colombia",
       "item3": "<b>Edad: </b>",
