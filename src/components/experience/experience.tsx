@@ -3,7 +3,6 @@ import { imageMap } from "../image";
 import "./experience-style.scss";
 import { SpotlightCard } from "../ui/SpotlightCard"; // Importamos el nuevo componente
 
-import ENSO from "../../images/enso-learning.webp"
 import KUEPA from "../../images/kuepa.webp"
 import DAPMARKET from "../../images/dapmarket.webp"
 import VALEMAS from "../../images/valemas.webp"
@@ -14,10 +13,9 @@ export const Experience = () => {
 
   const imgJobs = (id: number) => {
     switch (id) {
-      case 0: return ENSO;
-      case 1: return KUEPA;
-      case 2: return DAPMARKET;
-      case 3: return VALEMAS;
+      case 0: return KUEPA;
+      case 1: return DAPMARKET;
+      case 2: return VALEMAS;
       default: return undefined;
     }
   };

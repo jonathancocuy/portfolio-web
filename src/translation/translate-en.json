@@ -57,12 +57,6 @@
     "title2": "Professional Experience",
     "jobs": [
       {
-        "titleJob": "EnsoLearning",
-        "dateJob": "September 2025 - Present",
-        "textJob": "<b>Frontend development:</b> Development of an interactive educational platform using Next.js, React, and TypeScript, focused on academic management, activities, and educational games. <br><br> <b>Architecture and integration:</b> Consumption of a Laravel backend using Next.js native fetch, JWT authentication (jose), shared HTTP services, and multi-tenant support through request headers. <br><br> <b>State management and user experience:</b> Global state management with Redux Toolkit and redux-persist, and development of custom educational panels and games using reusable components and specialized libraries. <br><br> <b>Quality and maintenance:</b> Data validation with Zod, testing with Jest and Testing Library, performance optimization, and continuous maintenance of code and styles using Tailwind CSS.",
-        "urlJob": ""
-      },      
-      {
         "titleJob": "Kuepa Edutech",
         "dateJob": "February 2024 - Present",
         "textJob": "<b>Educational Game Development: </b> Creation of interactive games for primary education, such as matching, selection, drag and drop, and memory games, using React, TypeScript, and SASS. <br><br> <b>Design and Implementation: </b> Development of game logic and attractive interfaces to improve the educational experience. <br><br> <b>Functionality Fixes: </b> Identification and resolution of bugs, ensuring a smooth user experience. <br><br> <b>Optimization and Maintenance: </b>Continuous improvement of performance and code maintenance to guarantee efficiency and scalability.",
